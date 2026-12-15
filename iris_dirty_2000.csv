@@ -1,0 +1,2111 @@
+sample_id,sepal_length_cm,sepal_width_cm,petal_length_cm,petal_width_cm,species,collection_date,site,measured_by
+IR-00545,7.1,3.1,6.0,2.1,Virginica,2023-02-03,,Team C
+IR-01987,7.8,3.0,6.1,2.3,virginica,,Lahore,Team A
+IR-00421,4.8,3.1,1.4,0.1,stosa,2024-11-14,Karachi,Team C
+IR-00528,99.9,3.0,1.5,0.3,setosa,04-04-2024,Karachi,Team C
+IR-00197,6.7,2.9,4.5,1.3,versicolor,2024-06-05,Peshawar,Team B
+IR-00745,,3.0,1.4,0.2,setosa,2024-10-04,Islamabd,Team C
+IR-01827,5.5,2.6,4.3,1.2,,08/08/2023,Quetta,Team A
+IR-00325,5.0,2.5 cm,3.3,1.0,versicolor,06.08.2024,Lahore,Team B
+IR-01450,5.1,2.5,3.0,1.1,versicolor,2024-06-07,Islamabad,Team B
+IR-00635,5.0,3.6,1.4,0.2,setosa,06-29-2024,Karachi,Team C
+IR-01443,6.3,2.8,5.7,2.2,virginica,08.05.2024,Peshawar,Team B
+IR-01757,7.2,?,6.3,1.8,virginica,2023-04-01,Quetta,Team C
+IR-01673,6.5,null,5.6,2.2,virginica,12-30-2023,Lahore,Team B
+IR-01582,6.7,3.0,5.5,2.1,virginca,2024-06-08,Peshawar,Team A
+IR-00252,4.6,3.3,1.4,0.2,setosa,2023-01-26,Karachi,Team B
+IR-00071,,2.5,4.6,1.7,,2023-04-15,Islamabad,
+IR-01902,5.6,2.4,3.9,1.3,versicolor,2024-05-17,Lahore,Team A
+IR-01563,6.1,2.9,4.5,1.5,versicolor,28/02/2023,Karchi,Team A
+IR-01412,4.4,2.9,45.0,0.2,setosa,2023-05-13,Karachi,Team A
+IR-01041,5.6,2.4,3.7,1.0,versicolor,2024-05-01,Lahore,
+IR-01455,6.3,3.4,5.5,2.4,virginica,2023-07-13,Lahore,Team C
+IR-00783,5.1,3.8,1.9,0.4 cm,stosa,2023-12-04,Peshawar,Team B
+IR-02016,6.9,3.2,5.7,2.4,virginica,2023-09-02,Peshawar,Team C
+IR-01359,4.9,3.1,1.5,unknown,setosa,28.09.2023,LHR,Team B
+IR-00212,5.2,99.9,1.5 cm,0.2,setosa,2024-05-08,Karachi,Team B
+IR-01045,4.9 cm,2.5,3.4,1.0,versicolor,2024-02-13,,Team B
+IR-01164,4.7,?,1.4,0.3,setosa,10.11.2023,Islamabad,Team A
+IR-01826,5.7,2.6,4.0,1.2,versicolor,11/11/2023,Karachi,Team A
+IR-01685,5.8,2.7,4.0,1.0,versicolor,,Peshawar,Team A
+IR-00681,7.2,3.0,5.8,,virginica,2024-03-19,Karachi,Team A
+IR-02004,8.0,unknown,6.4cm,?,virginca,12.08.2023,Quetta,Team A
+IR-00788,6.7,3.1,4.3,1.4,Versicolor,2023-12-07,Quetta,Team A
+IR-01088,5.8,0.0,3.9,1.3,VERSICOLOR,2024-07-03,Karachi,Team B
+IR-00255,6.5,3.1,59.0,2.3,virginica,2024-10-14,Karachi,Team C
+IR-00603,5.3,34.0,1.4,0.2,setosa,2023-01-09,Lahore,Team C
+IR-01873,null,2.7,3.9,1.2,Iris-versicolor,2023-01-30,Karachi,Team A
+IR-01492,6.7,2.5,5.9,1.8,virginica,2023-04-07,Peshawar,Team B
+IR-00459,5.9,N/A,5.1,1.9,virginica,2023-04-14,,Team C
+IR-00276,6.1,3.4,5.5,2.4,virginica,2023-02-26,Islamabad,Team B
+IR-00479,4.9,3.1,1.5,0.2,setosa,21.08.2024,Karachi,Team A
+IR-00238,6.5,3.1,4.6,1.5cm,versicolor,04.08.2023,Islamabad,Team A
+IR-01652,5.4,3.4,1.5,0.4,setosa,2023-08-01,Islamabad,Team A
+IR-00333,6.4,N/A,6.0,2.4,virginica,2024-05-06,Lahore,Team C
+IR-00290,unknown,3.2,1.3,0.2,stosa,2024-05-28,Islamabad,Team A
+IR-00753,7.0,3.1,5.5,2.1,virginca,2024-05-19,Lahore,Team A
+IR-00583,6.3,3.2,6.0,2.5,virginica,26/12/2023,Islamabad,Team A
+IR-01564,6.1,2.6,5.6,1.4,virginca,2023-01-23,Quetta,Team A
+IR-00410,5.0,2.5,3.0,1.1,versicolor,2024-07-11,Lahor,Team C
+IR-00472,5.0,3.5,1.3,0.3,setosa,2023-01-06,Quetta,Team A
+IR-01615,5.5,4.3,1.4,0.2,setosa,27.01.2023,Queta,Team C
+IR-00030,5.3,3.7,1.5,0.2,setosa,2024-11-03,Lahor,Team A
+IR-00308,6.3,2.3,4.4,1.4,versicolor,2023-01-17,Islamabad,Team B
+IR-00486,5.9,3.0,4.3,1.5,versicolor,13/07/2024,Islamabad,Team A
+IR-00185,5.6,2.9,4.5,?,versicolor,2023-09-30,Lahore,Team C
+IR-00731,5.4,3.9,1.2,0.4,stosa,2024-09-19,Quetta,
+IR-00234,7.9,3.8,6.2,2.0,virginica,2023-08-10,,Team B
+IR-01655,4.9,3.2,1.6,0.2,setosa,2024-03-01,Karachi,Team B
+IR-01616,6.7,2.9,5.2,2.1,virginica,2023-12-09,Karachi,Team A
+IR-00417,5.3,4.1,null,0.1,setosa,31/12/2023,Islamabad,Team A
+IR-01709,6.2,2.8,4.7,1.2cm,,2024-04-08,Karachi,Team B
+IR-00433,6.9,3.1,?,,versicolor,2023-04-09,Karchi,Team A
+IR-01988,4.6,3.2,1.4,0.2,setosa,2024-06-11,Islamabad,Team A
+IR-01002,5.0,3.1,1.5,0.1,setosa,09.12.2023,Lahore,Team C
+IR-00582,6.7,3.1,5.6,2.4,,09/08/2024,Lahore,Team B
+IR-01543,5.7,2.9,4.1,1.3,versicolor,2024-10-19,,Team C
+IR-00068,6.3 cm,?,4.7,1.8,virginica ,10-26-2024,Islamabad,Team C
+IR-00129,5.6,2.7,4.2,1.3 cm,versicolor,2023-01-07,Islamabad,Team A
+IR-01981,5.0,3.6,1.5,0.4, Iris-setosa,2023-03-31,Karachi,Team C
+IR-00711,6.5,null,4.5,1.3,versicolour,2023-08-23,Islamabad,Team B
+IR-00052,5.2,3.4,1.4,0.2,setosa,2023-08-06,Karachi,Team B
+IR-01092,5.7,2.6,null,1.2,versicolor,2023-01-06,Peshawar,
+IR-00369,5.0,2.2,3.2,1.0,versicolor,2023-09-29,Islamabad,Team A
+IR-00515,7.7,2.8,6.5,,virginica,2024-11-08,Islamabad,Team C
+IR-00568,6.0cm,3.2,4.9,1.8,versicolor,2023-07-16,Islamabad,Team C
+IR-00860,6.0,2.2,5.0,1.6,virginica,2023-08-29,Peshawar,Team C
+IR-01595,6.3,3.5,5.6,2.3,virginica,2024-08-03,Lahore,Team B
+IR-01840,6.1,3.4,5.4,2.2,virginica,2023-10-31,Peshawar,Team B
+IR-00232,5.5,3.6,1.3,nan,setosa,2024-09-18,,Team B
+IR-01570,5.0,2.0,3.4,1.0,VERSICOLOR,2024-03-13,Islamabad,Team C
+IR-01524,N/A cm,2.9,4.3,1.3,versicolour,2024-04-16,Lahore,Team C
+IR-00307,6.3,2.3,4.4,1.3,versicolor,2023-05-12,Islamabad,Team B
+IR-01394,5.9,2.7,5.1,1.6,versicolor,,Lahore,Team A
+IR-00793,5.9,3.1,4.3,1.2,versicolor,12.02.2024,Peshawar,Team A
+IR-01780,6.2,3.3,5.6,2.5,virginica,2023-01-18,Islamabad,Team C
+IR-01243,6.2,3.4,5.4,2.4,VIRGINICA,2024-01-01,Quetta,Team A
+IR-01318,4.7,3.6,1.0,,setosa ,2024-02-23,Lahore,Team C
+IR-00112,5.5,2.5,5.0,2.0,virginica,2023-10-04,Peshawar,Team B
+IR-01001,4.9,3.5,1.6,0.6,setosa,2024-02-12,Quetta,Team B
+IR-00383,5.2,3.5,1.5,0.2,setosa,2023-04-04,Islamabad,Team A
+IR-00252,4.6,3.3,1.4,0.2,setosa,2023-01-26,Karachi,Team B
+IR-00298,7.6,,6.9,2.3,virginica,2023-09-06,Peshawar,Team A
+IR-01782,6.5,3.0,5.3,1.8,virginica,2023-03-07,KHI ,Team C
+IR-00553,4.7,3.4,null,0.3,setosa,2023-06-10,Peshawar,Team C
+IR-00121,,2.8,6.1,1.9,virginica,2024-06-10,,Team C
+IR-00384,6.3,2.9,5.6,1.8,,2024-11-12,Lahore,
+IR-00565,5.6,4.4,1.5,0.4,setosa,2023-11-16,Lahore,Team C
+IR-00300,5.2,3.7,,0.4,setosa,2024-08-05,Lahore,Team C
+IR-00110,5.0,3.5,1.6,0.6,setosa,06/02/2023,Lahore,Team B
+IR-00299,5.9,2.8,5.2,1.9,virginica,2024-01-22,Islamabad,Team A
+IR-01624,6.1,2.6,5.6,1.4cm,virginica,03-24-2023,Lahore,Team A
+IR-01453,5.2,3.7,1.5,0.2,setosa,2024-04-11,peshawar,Team C
+IR-01352,5.3,3.9,1.7,0.4,setosa,2024-01-20,Islamabad,Team A
+IR-01905,6.9,3.2,5.8,unknown,virginica,09/07/2023,Karachi,Team C
+IR-01495,5.9,3.3,4.8,1.8,Versicolor,2023-08-01,Queta,Team B
+IR-00994,5.5,2.6,4.4,1.2,versicolor,2023-08-17,Lahore,Team C
+IR-01356,N/A,3.5,N/A,2.5,virginica,2023-01-12,Quetta,Team C
+IR-00481,6.4,3.0,5.1,2.0,virginca,2024-03-31,Lahore,Team C
+IR-02001,5.1,3.3,1.5,0.2,setosaa,2023-11-25,Islamabad,Team B
+IR-01890,6.7,2.9,4.9,1.4,versicolor,2023-04-13,Karachi,Team C
+IR-01531,5.0,3.5,1.6,0.6,,2023-10-16,Quetta,Team A
+IR-01395,6.7,3.0,5.4,1.9,virginica ,2024-05-07,Islamabad,Team B
+IR-00101,5.1,?,3.0,1.1,versicolor,2023-09-09,Karachi,Team A
+IR-01235,7.0,3.1,4.8,1.4,versicolor,2023-08-31,ISB,Team C
+IR-00434,4.9,3.3,1.6,0.2,setosa,17.12.2023,Quetta,Team A
+IR-00549,6.7,3.0 cm,5.5,1.8,virginica,2024-06-13,Islamabad,Team A
+IR-01507,5.5,2.2,4.0,1.3,versicolor,28.09.2023,Karachi,Team B
+IR-01222,7.6,2.9,6.6,2.1,VIRGINICA,,Karachi,Team C
+IR-01755,6.8,3.2,5.9,2.3,virginica,2024-04-20,Lahore,Team B
+IR-01103,5.0,3.6,,0.4,setosa,2024-05-02,Karachi,Team C
+IR-00057,5.8,2.7,4.2,1.0,versicolor,2023-03-17,Karachi,Team C
+IR-01865,4.9,3.6,1.4,0.1,setosa,2023-09-06,Lahore,Team A
+IR-01753,6.2cm,2.9,4.9,1.8,virginica,2023-02-18,PEW,Team C
+IR-01226,6.8,3.3,5.8,2.4,virginica,07-05-2024,Lahore,Team B
+IR-01006,5.6,99.9,1.7,0.3,setosa,08.09.2023,Islamabad,Team B
+IR-00322,7.3,3.2,,1.8,virginica,2024-07-11,Peshawar,Team A
+IR-01922,7.3,3.2,unknown,1.8,virginica,2024-10-02,Lahore,Team A
+IR-01432,6.0,3.4,4.5,1.6,versicolor,2023-09-15,Lahore,Team C
+IR-01234,5.1,3.5,1.4,0.2,setosa,2024-11-25,Karachi,Team B
+IR-01698,6.3,3.0,5.5,1.8,virginca,2024-03-01,Peshawar,Team A
+IR-01542,7.0,3.1,5.4,99.9,virginica,2023-04-28,Karachi,Team A
+IR-01969,5.5,3.0cm,4.2,1.3,versicolor,24.08.2023,quetta,
+IR-01783,6.8,2.9,5.6,2.1,virginica,2024-01-19,Lahore,Team A
+IR-00291,5.8,3.0,4.1,unknown,versicolor,12-02-2023,Lahore,Team B
+IR-01500,5.3,,3.9,1.4,versicolour,2024-07-04,PEW,Team A
+IR-01114,5.2,2.5,3.0,1.1,versicolor,10-17-2023,Islamabad,Team A
+IR-00908,5.1,3.4,1.6,0.4,setosa,2023-11-19,Quetta,Team B
+IR-00508,4.7,3.3,1.9,0.2,setosa,2023-03-19,Quetta,Team C
+IR-01994,6.4,2.7,5.5,2.0,virginica,2023-07-24,LHR,Team A
+IR-00484,5.1,3.8,1.5,0.3,setosa,10-22-2023,Karachi,Team B
+IR-01457,6.3,2.8,3.9,1.3,versicolor,2023-02-21,Karachi,Team C
+IR-00910,60.0,2.8,4.6,1.2,,03-27-2024,Islamabad,Team C
+IR-01158,6.0,3.0,4.6,1.4,versicolor,2024-06-10,Islamabad,Team B
+IR-00530,6.1,2.8,4.6,1.4,versicolor ,2024-01-22,islamabad,Team A
+IR-00509,7.3,unknown,6.3 cm,1.8,virginica,2023-08-18,Lahore,Team B
+IR-00070,5.9,2.9,4.9,null,virginica,2024-04-03,Lahor,Team C
+IR-01594,5.2,3.4,1.4,0.2,setosa,,Lahore,Team A
+IR-01337,6.5,2.9,4.2,1.3,versicolor,08/10/2023,Lahore,Team C
+IR-01821,6.6,2.8,4.6,1.5,versicolor,,,Team C
+IR-00631,,3.2,1.4,nan,setosa,2023-08-20,Lahore,Team C
+IR-01358,6.5,2.7,5.2,1.9,virginica,2024-06-25,Quetta,Team A
+IR-00652,6.7,2.8,4.7,1.4,versicolour,2024-03-08,Peshawar,Team B
+IR-00536,7.6,2.6,6.9,?,VIRGINICA,2024-04-05,Lahore,Team B
+IR-00248,6.3,45.0,5.5,2.2,virginca,03/08/2023,Islamabad,Team C
+IR-01513,4.9,3.0,1.4,0.2,setosa,2023-01-05,Islamabad,Team C
+IR-00362,4.8,3.5,1.6,0.2,setosa,2024-02-08,Karchi,Team A
+IR-00875,4.7,3.3,1.6,0.2,setosa,09-23-2023,Lahore,Team A
+IR-01054,5.0,2.5,4.5,1.7,virginica ,12.12.2023,Lahore,Team B
+IR-00818,6.2,2.5,5.1,unknown,virginica,2024-11-22,,Team C
+IR-00586,4.9,3.1,1.5,0.2,setosa,02-14-2023,Lahore,Team C
+IR-00675,5.7,4.3,1.5,0.4,setosa ,2024-09-30,Queta,
+IR-00241,6.7,3.0,5.0,1.7,versicolor,2023-12-22,Islamabad,Team C
+IR-00282,6.4,3.5,55.0,2.4,virginica,2024-04-24,karachi,Team A
+IR-01415,N/A,3.5,1.4,0.3,setosa,2023-05-04,Peshawar,Team B
+IR-00737,6.1,3.0,5.0,1.9,,2023-05-02,Islamabad,Team B
+IR-01668,5.5,2.5,3.9,1.1,versicolor,,Karachi,Team B
+IR-00585,5.6,2.3,4.0 cm,N/A,,22/06/2024,Peshawar,
+IR-01360,5.1,3.1,1.2,?,setosa,2023-01-16,Peshawar,Team B
+IR-00487,6.7,2.8,4.7,1.5,versicolor,2023-10-14,Lahore,Team A
+IR-00866,4.7,3.2,1.6,N/A,setosa,2024-09-25,Peshawar,Team C
+IR-00213,5.7,3.9,1.6,0.3,setosa ,2023-04-14,Lahore,Team B
+IR-00240,4.9,3.1,1.5,0.2,setosa,24.05.2023,Peshawar,Team A
+IR-00125,4.9,3.0,1.4,0.2,setosa,2024-02-27,Lahore,Team C
+IR-01560,4.9,3.0,1.4,0.2,setosa ,,,
+IR-01879,4.9,3.0,1.4,0.2,setosa ,2023-01-25,Karachi,Team A
+IR-01357,7.7,37.0,unknown,2.2,virginica,28.01.2023,Lahore,Team B
+IR-01119,4.4,nan,1.3,0.2,setosa ,17/08/2023,Quetta,Team B
+IR-01396,6.9,3.1,5.5,2.2,virginica,2024-06-10,Lahore,Team B
+IR-01129,6.7,3.0,4.9,1.7,versicolor,02.06.2023,Islamabd,Team A
+IR-01211,7.7,45.0,6.7,2.1,virginica,,Lahore,Team B
+IR-00066,6.8,3.1,5.0,2.3,Iris-virginica,,Quetta,Team C
+IR-00621,6.2, cm,4.6,1.8,virginica,2023-08-28,Lahore,Team A
+IR-01789,7.2,3.2,5.9,1.8,VIRGINICA,06-01-2024,lahore,Team C
+IR-00708,6.1,2.8,4.7,1.2,versicolor,2024-06-04,Islamabad,Team A
+IR-00880,nan,3.1,5.9,2.2,virginica,2023-03-17,Lahore,Team B
+IR-01603,6.3,2.8,5.1,1.5,virginica,2023-03-26,Karachi,Team B
+IR-01343,nan,2.7,5.2,1.6,versicolor,2023-10-06,Peshawar,Team C
+IR-00964,5.0,nan,1.5,0.2,setosa,2024-06-28,Karachi,Team A
+IR-02023,7.0,3.2,4.8,1.4,versicolor,2023-05-04,Lahore,Team C
+IR-01519,7.0,3.1,5.3,2.1,virginica,2024-04-19,Lahore,Team A
+IR-01592,4.7,3.0,1.4,0.1,setosa,09-09-2024,Islamabad,Team C
+IR-00539,4.8,3.3,1.6,0.2,setosa,06-07-2023,Lahore,Team C
+IR-01985,7.6 cm,unknown,N/A,2.2,virginica,2024-06-28,ISB,Team B
+IR-00600,6.8,3.0,5.0,1.7,versicolor,2024-02-28,Lahor,Team C
+IR-00375,6.0,2.7,5.7,1.5,verginica,2023-07-06,Islamabad,Team B
+IR-01877,4.8,2.9,1.4,0.1,setosa,2023-03-26,Lahor,Team A
+IR-00368,5.5 cm,3.4,1.7,null,setosa,2023-10-14,Lahore,Team B
+IR-01646,6.8,2.9,5.4,2.1,virginica,2023-10-02,Peshawar,Team C
+IR-01456,7.2,3.0cm,5.8,1.6,virginica,,Islamabd,Team C
+IR-01876,4.5,2.4,1.3,3.0,setosa,2023-10-21,Quetta,Team A
+IR-00618,6.0,2.7,5.1,1.6,versicolor,2024-02-24,Islamabad,Team B
+IR-01947,5.9,2.8,5.1,?,virginica,2024-09-26,Lahore,Team B
+IR-01600,6.3,2.8,5.3,1.9,virginica,2023-10-27,Lahore,
+IR-01867,6.7,2.5,5.8,unknown,virginica,04.10.2023,Islamabad,Team C
+IR-01647,6.4,2.8,5.5,1.9,virginica,2024-03-12,Islamabad,Team B
+IR-00097,5.2,3.3,1.5,0.2,setosa ,2023-07-20,Peshawar,Team B
+IR-01852,5.4,3.4,1.5,0.4,setosa,02.03.2024,PEW,Team B
+IR-00810,6.3,2.9,4.4,1.3,versicolor,10-15-2023,Karachi,Team A
+IR-00894,5.8,4.0,1.2,0.2,setosa,2024-11-23,Lahor,
+IR-00189,6.3,3.4,4.7,1.6,versicolor ,2024-05-29,Quetta,Team A
+IR-02002,6.1,2.7,5.2cm,1.6,versicolor,2023-05-15,Lahore,Team A
+IR-00870,5.8,2.7,5.1,1.9,virginica,2024-08-28,Islamabad,Team C
+IR-01429,5.2,3.3,1.7,0.5,setosa,2024-05-07,islamabad,Team A
+IR-00614,6.2,3.0,5.0,1.9,virginica,,Karachi,Team B
+IR-01462,6.3,3.1,4.7,1.8,virginica,,Islamabad,Team B
+IR-01878,6.2,3.3,4.7,1.6,versicolor,2024-02-16,Peshawar,Team C
+IR-00679,5.7,2.8,4.0,1.3,versicolor,2023-01-14,LHR,Team A
+IR-00820,5.5,2.8,5.0,2.0,virginica,2024-04-08,quetta,Team A
+IR-01515,6.9,3.1,5.0,1.5,versicolor,2023-11-30,Islamabad,Team B
+IR-01654,7.2,3.0,5.9,1.6,virginica,2024-11-25,,Team B
+IR-00211,8.1,3.8,6.5,1.9,virginica,2024-11-26,Islamabad,Team A
+IR-00508,4.7,3.3,1.9,0.2,setosa,2023-03-19,Quetta,Team C
+IR-01044,6.8,2.9,4.6,1.3,versicolor,17.05.2023,Karachi,Team A
+IR-01645,5.0,3.5,1.6,0.6,setosa,03-05-2023,Islamabad,Team A
+IR-00940,5.8,2.7,,1.6,versicolor,2023-02-23,Islamabad,Team C
+IR-01517,5.6,3.5,1.3,0.2,setosa ,05-04-2023,Karachi,Team B
+IR-01201,null,3.2,1.4,0.2,setosa,2023-09-21,Karachi,Team C
+IR-00612,5.3,3.9,1.3,0.4,setosa,13.01.2023,Islamabd,Team B
+IR-00276,6.1,3.4,5.5,2.4,virginica,2023-02-26,Islamabad,Team B
+IR-00787,?,3.1,1.5,0.2,setosa ,2024-02-19,Lahor,Team C
+IR-00221,6.3,2.3,45.0,1.3,versicolor,2024-08-06,Islamabad,Team A
+IR-00136,5.4,2.4,-1.0,1.1,versicolor,02.08.2024,Islamabad,Team B
+IR-01895,5.0,2.2,999.0,1.0,,2024-05-06,Islamabad,Team C
+IR-00100,7.4,2.9,6.1,2.0,virginica,2024-10-22,Lahore,Team C
+IR-00887,5.5,3.0,4.5,1.5,versicolor,01-08-2023,Lahor,Team A
+IR-00428,5.8,2.6,4.1,1.0,versicolor,2024-09-08,Quetta,Team B
+IR-01403,5.5,3.5,1.3,0.2,setosa,2024-02-02,Karachi,Team B
+IR-01288,5.4,3.5,1.3,0.2,setosa,2023-05-02,Peshawar,Team B
+IR-01324,6.5,2.6,unknown,1.9,virginica,2024-09-09,Islamabad,Team A
+IR-01424,6.5,2.8,4.6,1.5,versicolor,2023-10-12,Quetta,Team B
+IR-00713,unknown,2.4,3.3,1.0,versicolor,07.09.2023,Peshawar,Team A
+IR-01091,5.8,unknown,5.0,2.0,,2023-10-11,Lahore,Team A
+IR-01118,4.9,3.1,1.5,0.2,setosa,2024-08-03,ISB,Team B
+IR-00786,6.6,3.2,5.1,2.0,virginica,2023-11-03,LHR,Team A
+IR-01377,5.8,2.8,4.3,1.3,versicolor,2023-03-25,Karachi,Team B
+IR-00014,4.5,3.0,1.3,0.2,setosa,2024-11-17,Lahore,Team A
+IR-00343,5.8,2.5,4.9,2.0,virginica,2024-08-29,Lahore,Team B
+IR-00427,5.8,2.5,3.9,1.2,versicolor,,Islamabad,Team A
+IR-01477,5.4,2.6,null,1.2,versicolor,07.01.2024,Peshawar,Team B
+IR-00260,5.6,2.6 cm,3.4,60.0,versicolor,2024-08-29,Karachi,Team A
+IR-00533,4.6,3.2,1.3,0.2,setosa,2023-11-29,,Team C
+IR-00969,5.0,3.5,1.3,0.3,setosa,2024-04-13,Karachi,Team C
+IR-01494,6.7,nan,4.6,1.5,versicolor,2023-03-24,Karachi,Team B
+IR-00611,5.5,2.7,4.3,1.3,VERSICOLOR,2024-10-05,Peshawar,Team C
+IR-00409,5.6,null,4.3,1.3,versicolor,09-11-2024,,Team B
+IR-00382,5.6,2.8,4.4,1.3,versicolor,2023-09-28,Lahore,Team A
+IR-01062,N/A,2.7,5.2,1.9,virginica,2024-10-09,Peshawar,Team A
+IR-01448,N/A,3.0,6.6,2.1,virginca,2024-08-30,Peshawar,Team C
+IR-01659,4.6,3.6,1.0,0.2,setosa,2024-08-01,Islamabad,Team B
+IR-01303,4.8,3.3,1.9,0.2,Setosa,23/04/2024,Islamabad,Team C
+IR-00388,6.3,3.4,5.5,N/A,virginica,2023-10-28,LHR,Team A
+IR-01799,5.2,?,1.5,0.1,setosa,2023-02-28,Lahore,Team B
+IR-01950,6.7,3.0,5.4,2.1,virginica,2023-08-01,Lahore,Team B
+IR-00841,6.3,3.2,4.5,1.5,versicolor,2024-10-30,Quetta,Team B
+IR-01333,6.0,2.3,5.1,1.4,VIRGINICA,2024-07-07,Islamabd,Team C
+IR-01274,5.9,3.0,4.8,null,virginica,2024-01-24,Karachi,Team A
+IR-00375,6.0,2.7,5.7,1.5,verginica,2023-07-06,Islamabad,Team B
+IR-01871,6.8,2.4,5.9,1.8,,2023-01-25,Karachi,Team A
+IR-00355,4.6,3.2,1.4,0.2,setosa,2023-07-11,Lahore,Team C
+IR-00495,6.0,2.9,4.7,1.5,versicolor,2023-01-07,Lahore,Team B
+IR-01870,4.6,3.1,1.5,0.2,setosa,2024-03-30,Lahore,Team C
+IR-01361,5.6,2.8,4.1,1.3,versicolor,22/07/2024,Quetta,Team B
+IR-01949,5.0,3.6,1.3,0.3,setosa,2024-05-20,LHR,Team A
+IR-00122,5.8,?,4.2,1.4,versicolor,2023-05-21,Peshawar,
+IR-01291,7.5,2.6,7.0,,virginica,2023-01-13,Islamabad,Team B
+IR-01825,6.2,2.8,4.8,1.8,virginica,2024-01-06,Islamabad,Team A
+IR-01300,5.0,3.0,1.6,0.2, Iris-setosa,2024-06-29,Quetta,Team B
+IR-01593,7.5,2.8,6.6,2.0,virginica,2024-10-01,Lahore,Team C
+IR-01939,4.7,3.2,1.6,0.2,setosa,2023-10-01,Quetta,Team A
+IR-01537,6.1,3.0,4.8,1.7,virginica,2023-12-04,Lahore,Team C
+IR-00116,5.0 cm,3.4,1.5,?,setosa,2024-05-26,Lahore,
+IR-00562,7.7,2.9,6.6,1.9,virginica,2023-06-12,Islamabad,Team A
+IR-00949,5.6,3.0,4.2,1.3,versicolor,20.06.2023,Lahore,Team B
+IR-01101,5.2,4.1,1.5,0.1,setosa,2024-05-27,Islamabad,Team A
+IR-01818,7.0,3.2,4.7,1.4,versicolor,2024-05-16,Islamabad,
+IR-01678,4.8,3.0,1.4,0.1,setosa,2024-09-13,Peshawar,Team A
+IR-00942,6.4,3.1,5.4,1.8cm,verginica,04.04.2024,,Team B
+IR-01327,6.1,2.6,999.0,1.3,virginica,,islamabad,Team B
+IR-01107,5.4,3.9 cm,1.3,0.4,setosa,2023-01-03,,Team B
+IR-00580,7.2,3.6,null,2.5,virginica,06-25-2024,Peshawar,Team A
+IR-01623,5.4,2.4,4.0,1.3,Iris-versicolor,2024-07-24,Islamabad,Team B
+IR-01380,null,2.5,5.9,1.8,Iris-virginica,2023-12-16,Peshawar,Team A
+IR-00808,6.7,3.0,5.7,2.4,virginica,26.10.2023,,Team C
+IR-00423,5.5,2.8,4.9,2.0,virginica,2023-07-28,Lahore,Team B
+IR-01478,5.9,2.7,5.1,2.0,verginica,2024-11-04,Lahore,
+IR-00742,6.1,2.2,4.4,1.5,versicolor,2023-09-15,Lahore,Team B
+IR-00819,6.7 cm,3.1,5.0,1.7,versicolour,2023-11-20,Lahore,Team B
+IR-01784,5.9,2.6,5.1,1.9,virginica,06/07/2023,Karachi,Team B
+IR-01913,5.9,2.6,5.0,1.9,virginca,2023-09-25,Karchi,Team B
+IR-01111,5.1,3.5,1.4,0.2,setosa,30.12.2023,ISB,Team A
+IR-01106,6.2,2.6,5.0,1.5,,08-22-2024,Lahore,Team A
+IR-00483,5.0,3.2,1.2,0.2,setosa,2023-07-16,Islamabad,Team B
+IR-00907,6.1,3.4,5.5,2.3,virginica,2023-10-19,Peshawar,Team B
+IR-00608,6.0,2.2,5.1,1.5,virginica,2024-01-25,Islamabad,Team B
+IR-00720,5.8,2.7,5.1,1.9,virginica,2024-07-08,Karachi,Team C
+IR-00916,5.5,3.0,4.4,1.5,versicolor,2024-11-16,karachi,Team B
+IR-00317,unknown,2.9,5.6,18.0,virginica,2024-06-01,Karachi,Team B
+IR-01008,N/A,99.9,3.9,1.1,versicolor,2023-04-26,Karachi,Team C
+IR-00813,6.7,2.6,5.8,nan,virginica,,Quetta,Team C
+IR-01133,6.8,3.1,5.9,2.3,virginica,2023-01-10,Lahore,Team C
+IR-01935,5.1,3.8,1.6,nan,setosa,2023-01-06,Peshawar,Team C
+IR-00765,6.3cm,2.7,5.1,1.5,virginica,2024-03-20,,Team C
+IR-01576,4.8 cm,3.4,1.6,0.2,setosa,2024-03-23,Lahore,Team B
+IR-00064,7.1,3.2,4.7,1.5,versicolor,2024-05-03,Karachi,Team A
+IR-01585,54.0,3.4,1.3,0.2,setosa,2024-09-26,Karachi,Team B
+IR-00933,nan,3.0,null,1.2,versicolor,2023-09-23,Quetta,Team A
+IR-01193,52.0,2.9,unknown,0.2,setosa,2023-06-13,Islamabad,Team C
+IR-01245,5.4,3.0,4.5,1.5,,2024-01-20,Karachi,Team A
+IR-01809,4.6,3.3,1.4,0.3,setosa,2023-07-08,Quetta,
+IR-01024,5.7,2.9,3.6,1.4,VERSICOLOR,2023-04-01,Lahore,Team B
+IR-00430,6.9,2.9,4.8,1.4,versicolor,2024-04-21,Peshawar,
+IR-00620,,2.9,4.3,,versicolor,21/04/2024,Quetta,Team C
+IR-00441,5.5,3.5,1.3,0.2,setosa,2023-07-25,Lahore,Team A
+IR-00354,6.1,2.2,5.1,1.5,virginica,20/01/2024,Karachi,Team B
+IR-00555,5.1,3.3,1.7,0.5,,20.07.2024,Lahore,Team C
+IR-00351,5.3,3.5,1.5,0.2,setosa,08-21-2023,Lahore,Team A
+IR-01733,5.2,3.7,1.6,0.2,setosa,23.01.2024,Quetta,Team A
+IR-01488,N/A,3.1,4.8,1.5,versicolor,2023-11-03,Peshawar,Team B
+IR-00024,6.1,null,4.0,1.0,versicolor,2023-10-06,Peshawar,Team B
+IR-01899,5.5,3.5,1.5,0.4,setosa,17.01.2024,Karachi,Team C
+IR-00199,6.2,2.9,4.3,,versicolor,2023-11-13,Lahore,Team C
+IR-00050,6.3,3.5,5.6,2.4,virginica,2024-07-22,Karachi,
+IR-00174,7.0,3.0,5.8,1.6,virginica,2024-02-20,Peshawar,Team B
+IR-01334,99.9,3.5,1.4,0.2,setosa,2023-09-29,,Team C
+IR-01751,5.8,2.6,4.1,1.0,versicolor,2024-03-29,Quetta,Team C
+IR-01413,6.0,3.0,4.5,1.5,versicolor,2023-10-21,Quetta,Team C
+IR-00938,6.5,3.1,5.3,2.0,virginica,08.10.2024,Karachi,Team B
+IR-01392,7.8,N/A,6.7,1.9,virginica ,2024-07-02,Islamabad,Team B
+IR-00535,6.2,3.0,4.6,1.4,versicolor,2024-01-23,,Team C
+IR-00591,6.5,3.1,5.7,2.3,virginica,2023-08-27,,Team C
+IR-00072,4.9,2.9,1.5,0.3,setosa,2023-06-11,,Team A
+IR-01369,6.6cm,3.1,5.5,2.3,virginica,2023-08-29,Lahore,Team C
+IR-01804,7.1,3.0,5.9,2.2,virginica,2023-11-20,Karachi,Team B
+IR-01182,6.8,3.1,4.5,1.4,Iris-versicolor,2023-06-11,Islamabad,Team A
+IR-01433,5.6,3.0,4.5,1.5,versicolor ,2023-07-07,Lahor,Team A
+IR-01846,6.0,2.8,4.6,1.2,versicolor,2024-02-02,Quetta,Team C
+IR-01525,5.4,,1.5,0.4,setosaa,2024-06-23,Islamabad,Team A
+IR-00760,nan,2.0cm,3.4,0.9,versicolor,2024-10-27,Islamabad,Team C
+IR-01468,5.5,2.4,3.7,1.0,VERSICOLOR,2023-09-23,Quetta,Team C
+IR-00868,7.6,2.6,6.9,2.3,virginica,2023-10-15,Peshawar,Team A
+IR-01108,6.8,3.1,4.7,1.5,Versicolor,2024-06-29,Islamabad,Team A
+IR-01019,4.9,nan,1.6,0.2,setosa,27/08/2023,Islamabad,Team A
+IR-00100,7.4,2.9,6.1,2.0,virginica,2024-10-22,Lahore,Team C
+IR-00257,4.9,3.4,1.9,0.2,setosa,31/02/2023,Lahore,Team B
+IR-00480,7.8,2.9,6.7,2.1,virginica,2024-06-18,,Team B
+IR-00687,6.5,3.1,5.2,2.3,virginica,2024-06-03,Lahore,Team B
+IR-01139,4.8,60.0,1.3,0.2,setosa,2024-08-09,Lahore,Team A
+IR-01180,66.0,,4.4,1.4,versicolor,2024-05-23,Islamabad,Team B
+IR-00021,6.9,3.1,4.9,1.5,versicolor,27/11/2024,Islamabad,Team B
+IR-00768,7.7,3.0,6.1,2.4,virginica,,Lahore,Team B
+IR-01076,4.4,3.1,1.3,0.2,,,,Team C
+IR-01186,6.1,3.0,4.9,1.7,virginica,2024-04-06,Islamabad,Team A
+IR-01677,150.0,3.5,5.5,2.4,virginica,2023-03-06,LHR,Team A
+IR-01338,5.8,2.8,4.5,1.3,Versicolor,2024-02-22,Karachi,Team C
+IR-01454,5.6,3.0 cm,,1.3,versicolor,2024-06-07,Lahore,Team C
+IR-01972,5.5,2.9,3.6,1.3,versicolor,2023-10-26,Lahore,Team A
+IR-00030,5.3,3.7,1.5,0.2,setosa,2024-11-03,Lahor,Team A
+IR-01475,5.8,2.6 cm,4.0 cm,1.2,versicolor,2023-01-11,Lahore,Team B
+IR-01179,6.4,2.7,5.5,2.1,Iris-virginica,2023-12-01,Lahore,Team B
+IR-00747,4.6,3.1,0.0,0.2,setosa,,Lahore,Team A
+IR-01810,6.7,3.1,4.7,1.5,versicolor,11-10-2024,Islamabad,Team B
+IR-00573,7.0,3.2,5.7,2.3,virginica,2024-08-04,Islamabad,Team B
+IR-00271,6.7,3.2,5.2,2.3,virginica,2023-07-29,Lahore,Team C
+IR-00446,5.1,45.0,1.8,0.5,setosa,,Islamabad,Team B
+IR-01556,5.8,3.0,4.1,1.4,versicolor ,2024-08-02,,Team C
+IR-01405,5.7,2.7,4.1,1.3,versicolor,2024-01-29,Peshawar,Team C
+IR-00837,5.1,3.4,1.5,0.2,setosa,2024-08-25,Peshawar,Team C
+IR-00544,5.7,2.4,3.9,1.1,Iris-versicolor,30.09.2023,Islamabad,Team B
+IR-00026,unknown,3.4,1.4,0.3,setosa,2023-08-23,quetta,Team B
+IR-01386,4.8,3.1,1.6,0.2,setosa,2024-02-23,,Team A
+IR-00079,4.8,2.9,1.4,0.3,setosa,02/10/2024,Islamabad,Team B
+IR-00367,6.4,2.6,5.3,1.9 cm,virginica,2023-10-24,Lahore,Team A
+IR-01051,5.6,2.7,4.1,1.3,versicolor,2023-11-19,peshawar,Team A
+IR-00033,5.1,3.1,1.2,0.2,setosa,06/04/2023,Peshawar,
+IR-00589,5.2,3.4,1.4,0.2,setosa,2023-03-23,Lahore,Team A
+IR-02008,5.7,2.5,4.0,1.2,versicolor,02/09/2024,Lahore,Team C
+IR-00966,nan,2.8,4.9cm,2.0,virginica,,Lahore,Team C
+IR-01597,6.2,3.2,6.1,2.5,virginica,05.07.2024,peshawar,Team C
+IR-01119,4.4,nan,1.3,0.2,setosa ,17/08/2023,Quetta,Team B
+IR-00164,5.4,2.4,3.8,150.0,Versicolor,2023-10-23,Islamabad,Team A
+IR-00204,6.7,-5.2,5.1,1.7 cm,versicolor,2024-04-16,Peshawar,Team C
+IR-01883,4.9,3.6,1.4,0.1,setosa,2023-03-18,Karachi,Team C
+IR-00862,4.5,3.4,1.3,0.3,setosa,2023-02-04,Lahore,Team A
+IR-01290,5.0,3.0,1.6,0.2, Iris-setosa,2024-05-01,Lahore,Team A
+IR-01069,5.6,3.5,1.3,0.2,setosa,2024-10-27,Lahore,Team A
+IR-00306,6.4,3.1,5.5,1.8,virginica,2023-04-09,,Team A
+IR-00922,6.5,2.8,5.5,2.2,VIRGINICA,2023-05-26,Quetta,Team B
+IR-00531,6.8,3.1,4.7,1.5,versicolor,2023-01-25,Peshawar,Team A
+IR-02013,4.8,3.2,1.3,0.2,setosa,2024-05-23,Islamabad,Team C
+IR-00193,5.8,2.9,5.1,1.8,virginica,2024-10-24,PEW,Team A
+IR-01973,5.0,3.3,1.4,0.2,setosa,2024-03-12,Peshawar,Team A
+IR-00451,5.0,3.0,1.6,0.2,Setosa,11.06.2023,Karachi,Team C
+IR-00637,6.0,3.0,4.8,1.8,virginica,2023-07-26,Lahore,Team A
+IR-00439,4.4,2.9,1.4,0.2,setosa,2023-07-29,Karachi,Team A
+IR-00939,5.1,3.7,1.5,0.4,setosa,20.08.2024,Peshawar,Team A
+IR-01504,7.7,3.7,6.5,2.0,virginica,2023-02-07,Peshawar,Team A
+IR-00219,4.9,3.0,1.4,0.3, Iris-setosa,2024-06-16,Quetta,Team A
+IR-00572,-1.0,2.7,4.3,1.2,versicolor,2023-01-14,,Team B
+IR-00325,5.0,2.5 cm,3.3,1.0,versicolor,06.08.2024,Lahore,Team B
+IR-00352,4.8,3.4,1.6,0.2,setosa,2023-10-23,Islamabad,Team A
+IR-01802,5.6,3.1,4.5,1.5,versicolor,2024-02-24,Karachi,
+IR-01030,5.9,3.0,5.2,1.8,virginica,2023-09-03,Islamabad,Team B
+IR-00757,6.0,unknown,4.7,1.4,versicolor,21.12.2023,Quetta,Team A
+IR-00893,6.7,3.0,5.0,1.7,versicolor ,2023-12-27,Peshawar,Team B
+IR-00857,6.2,2.8,5.6,1.8,virginica,2024-03-26,Lahore,Team C
+IR-01933,5.8,4.4,1.5,0.4,setosa,2024-09-01,lahore,Team A
+IR-00060,5.4,3.9,1.8,0.4cm,setosa,2023-07-07,Peshawar,Team A
+IR-00412,6.1,2.8,4.1,1.3,versicolor,2023-12-19,KHI ,Team C
+IR-01469,4.8,3.0,999.0,0.2,setosa,2024-05-08,Peshawar,Team A
+IR-00448,6.8,3.2,5.5,2.1,virginica,2023-08-22,Peshawar,Team C
+IR-01996,N/A,2.8,4.7,1.2,versicolor,2023-12-31,Karachi,Team A
+IR-00074,6.7,3.0,4.5,1.4,versicolor,2023-05-27,Quetta,Team C
+IR-01711,5.1,3.7,1.5,0.3,setosa,2023-11-28,Lahore,Team B
+IR-01104,5.2,2.6,2.9,11.0,vercicolor,2024-04-30,Islamabad,Team A
+IR-00163,4.9,3.0,1.5,0.2,setosa,2024-08-16,Islamabad,Team C
+IR-01762,4.6,3.4,1.4,0.3,setosa,2023-03-30,Quetta,Team C
+IR-01436,5.4,3.7,1.5,0.2,setosa,2024-03-10,Lahore,Team C
+IR-00650,6.9,3.1,5.0,1.5,versicolor,2023-03-15,Lahore,Team B
+IR-01281,5.1,3.6,1.4,0.2,setosa,2023-09-01,Lahore,Team B
+IR-01798,6.7,3.1,4.4,1.4,versicolor,2023-06-05,Islamabad,Team B
+IR-01379,6.2,2.5,5.0,1.9,virginica,2023-04-13,Karachi,Team C
+IR-00999,5.9,2.8,unknown,1.3,versicolor,2023-03-15,Karachi,Team A
+IR-01855,4.8,3.3,1.9,0.2,setosaa,2024-07-05,LHR,Team A
+IR-00706,5.7,3.0,4.7,1.7,virginica,2024-01-21,Lahore,Team B
+IR-01565,7.0,3.2,4.7,1.4,versicolor,2023-05-15,Quetta,Team C
+IR-00046,6.3 cm,nan,4.9,1.5,versicolor,2024-02-06,Lahore,Team B
+IR-02010,5.0,3.4,1.6,null,setosa,2024-02-19,,Team B
+IR-00496,,2.3,3.5,1.0,versicolor ,2023-08-14,KHI ,Team A
+IR-00295,5.4,3.8,1.5,0.2, Iris-setosa,2023-08-22,Quetta,Team A
+IR-01079,,3.3,null,0.2,setosaa,2024-11-02,Karachi,Team A
+IR-00077,7.1,3.2,6.0,1.7,virginica,2023-08-02,Peshawar,Team C
+IR-00206,5.5,4.0,999.0,0.2,setosa,2023-07-14,islamabad,Team C
+IR-01551,5.4,3.4,1.5,0.4,setosa,2023-11-29,Karachi,Team C
+IR-00465,5.1,3.6,1.6,0.6,setosa,,Karachi,
+IR-01308,5.3,3.5,1.5,0.2,setosa,12.07.2024,Lahore,Team A
+IR-00415,4.9,3.0,1.6,0.2,setosa,2024-04-19,Karachi,Team C
+IR-01841,5.0,3.4,1.3,0.2,setosa,11.10.2023,Quetta,Team C
+IR-00773,5.6,2.6,4.3,1.2,versicolor ,2023-03-18,Islamabad,Team C
+IR-00437,,2.9,4.7 cm,1.5,versicolor,2024-03-21,Quetta,Team A
+IR-01759,6.3,2.8cm,4.8,1.9,virginica,2023-05-17,Peshawar,Team A
+IR-01191,7.1,3.2,6.0,99.9,virginica,2024-07-16,Karachi,Team B
+IR-00394,6.2,3.3,4.6,1.6,versicolor,2023-11-01,peshawar,Team B
+IR-01721,?,3.0,6.6,2.1,virginica,2023-09-14,Quetta,Team C
+IR-00991,5.0,3.3,null,0.2,setosa,2024-07-02,Lahore,Team C
+IR-00031,4.4,3.0,1.3,0.2,setosa,2024-05-11,Peshawar,Team A
+IR-01729,6.1,3.0,4.9cm,1.8,virginica,2023-11-04,,Team B
+IR-01653,4.5,2.3,1.3,0.3,setosa,07-02-2023,LHR,Team B
+IR-00809,6.5,3.1,4.4,1.5,vercicolor,2023-02-12,Lahore,Team C
+IR-00756,4.6,3.2,1.6,0.2,setosa,2024-07-15,Lahore,Team A
+IR-01931,4.6,3.1,1.4,0.2,setosa,2023-02-02,Karachi,Team A
+IR-00807,5.4,3.9,1.3,0.4,setosa,2024-04-06,Islamabad,Team C
+IR-00789,5.7,2.7,4.0,1.1,versicolor,2024-11-05,Islamabad,Team C
+IR-01055,7.7,3.8,6.4,2.0,VIRGINICA,08-10-2024,Quetta,Team B
+IR-01691,6.8,3.3,5.6,2.1,virginica,2024-09-27,Lahore,Team B
+IR-01710,5.0,0.0,1.4,0.2,setosa,2023-10-03,lahore,Team C
+IR-01978,6.1,2.7,3.9,1.3,versicolor,2024-11-19,Peshawar,Team B
+IR-01553,5.0,2.3,3.2,1.0,versicolor,2024-08-22,Peshawar,Team C
+IR-01910,6.6,3.0,5.8,2.2,virginica,2023-03-20,Peshawar,Team B
+IR-00345,4.4,3.1,1.3cm,0.2,setosa,2023-08-03,Lahor,Team A
+IR-00045,6.5,3.3,0.0,1.8,virginica,2023-04-25,,Team C
+IR-01284,6.7,3.1,5.2,2.3,virginica,29.03.2024,Lahore,Team B
+IR-01625,5.8,2.5,5.0,null,virginica,,Karachi,Team B
+IR-00169,53.0,3.7,1.6,0.2,setosa,,Karachi,Team C
+IR-00304,5.6,2.8,5.1,2.4,virginica,2024-03-14,Quetta,Team C
+IR-01999,6.5,3.2,5.3,2.2,virginica,2024-05-09,Islamabad,Team B
+IR-01272,5.8,3.0,4.2,nan,versicolor,14/02/2023,Karachi,Team A
+IR-00353,6.3,3.0,5.5,1.7,virginica,10-19-2023,Islamabad,Team C
+IR-00092,6.2,3.4,5.4,2.2,virginica,2023-02-11,Peshawar,Team C
+IR-01487,5.0,3.4,1.6,null,setosa,2024-02-19,,Team B
+IR-01552,6.0,3.3,4.5,1.7,versicolor,29.08.2024,Karachi,Team C
+IR-01773,5.3,2.8,4.9,1.9,virginica,2024-02-08,quetta,Team A
+IR-01223,6.9,2.8,4.8,1.4,versicolor,2024-07-03,Lahore,Team C
+IR-00262,6.3cm,3.0,54.0,1.9,virginica,2023-05-30,Lahore,Team B
+IR-00695,150.0,2.3,3.3,1.0,versicolor,2023-07-21,quetta,
+IR-00830,6.9,2.8,4.8cm,1.4,versicolor,2023-04-24,Lahore,Team A
+IR-00977,4.6,3.2,nan,0.2,setosa,2023-08-04,Karachi,
+IR-01165,7.7,2.9,6.8,2.0,virginica,,Islamabad,Team C
+IR-01891,7.1,3.6,6.0,2.5,virginica,2024-02-28,,Team B
+IR-00354,6.1,2.2,5.1,1.5,virginica,20/01/2024,Karachi,Team B
+IR-00772,5.9,3.0,5.0,1.9,virginica,2024-02-13,Karachi,Team B
+IR-01178,4.4,2.9,1.3,0.2,setosa,2023-06-26,Lahore,Team C
+IR-00619,5.7,2.8,4.4,1.3,versicolor,2023-10-09,,Team C
+IR-00186,6.7,3.0,4.4,1.4,versicolor,2024-10-02,Karachi,Team C
+IR-00766,5.5,2.4,3.9,1.2,versicolor,,Karachi,Team A
+IR-00606,6.2,2.9,5.7,1.7,virginica,2024-10-02,Lahore,Team C
+IR-01796,5.7,2.5,4.4,1.2,versicolor,2023-04-03,Islamabad,Team A
+IR-01316,5.9,3.5 cm,4.5,1.6,versicolor,2023-04-05,Karachi,Team B
+IR-00301,4.9,3.2,1.1,0.2,setosa,2023-05-28,Lahore,Team C
+IR-00520,6.5,3.2,4.4,1.5,versicolor,2023-05-19,Lahore,Team C
+IR-00858,4.8,3.2,1.5,0.2,setosa,2024-04-20,Islamabad,
+IR-00651,7.1,3.0,5.8,1.6,virginica,2023-11-29,Islamabad,Team A
+IR-01112,6.0,2.8,4.0,1.4,versicolor,2024-05-20,Karachi,Team C
+IR-01577,7.5,2.6,7.0,2.3,virginica,2024-10-22,Karachi,Team A
+IR-01743,6.3,,6.0,2.5,Iris-virginica,2023-07-09,Islamabad,Team B
+IR-01339,5.8,2.7,4.2cm,1.0,versicolor,2023-01-18,Islamabad,Team C
+IR-01304,6.0,2.7,4.0,1.0,versicolor,2024-07-20,Islamabad,Team C
+IR-00316,N/A,3.7,1.7,0.3,setosa,2024-07-19,Islamabad,Team A
+IR-01912,5.8,2.7,3.8,1.3,versicolor,30/08/2023,Peshawar,Team A
+IR-00454,5.6,2.7,4.2,1.3,versicolor,2024-08-12,Lahore,Team A
+IR-01183,,3.6,1.0,0.2,setosa,,Lahore,Team A
+IR-01095,7.8,2.6,7.0,2.3,virginica,04-12-2024,Lahore,Team C
+IR-00176,6.8,3.1,4.9,1.5,versicolor,2023-10-03,Peshawar,Team B
+IR-01919,6.6,3.0,-5.2,1.7,versicolor,2024-05-26,Karachi,Team B
+IR-01048,5.1,4.0,1.5,0.1,setosa,2024-01-07,Lahore,Team B
+IR-00832,5.6,4.4,1.6,0.4,setosa,,,Team A
+IR-01754,6.3,3.4,5.3,2.4,virginica,14/08/2023,Karachi,Team A
+IR-00124,4.7,3.0,1.4,0.3,setosa,2024-06-20,Peshawar,Team A
+IR-00694,5.5,2.4,3.8,1.1,versicolor,2023-01-06,Lahore,Team A
+IR-00395,5.2,4.1,1.5,99.9,setosa,2023-09-13,,Team C
+IR-01362,5.6,3.0,4.4,nan,versicolor,2023-08-02,Karachi,Team B
+IR-00040,5.7,3.8,1.7,0.3,setosa,2023-06-15,Lahore,Team A
+IR-00463,5.6,2.4,4.0,1.1,versicolor,2024-01-04,Lahore,Team A
+IR-01965,5.0,3.0,1.6,0.2,setosa,02-01-2023,Lahore,Team A
+IR-00597,7.6,3.0,6.7,2.1,virginica,2023-01-03,Lahore,Team C
+IR-00332,5.1,3.6,1.4,0.3,setosa,2023-05-01,Karachi,Team C
+IR-00195,5.0,3.0,1.6,0.2,setosa,18.03.2023,Lahore,Team C
+IR-00323,5.1,3.6,1.5,0.4,setosa,2023-03-20,Karachi,Team C
+IR-00267,5.7,3.8,1.7,0.3,setosa,04-03-2024,Lahore,Team B
+IR-01567,6.4,2.8,5.6,2.1,virginica,2024-05-19,Islamabad,Team C
+IR-01081,6.8,3.0,5.1,1.7,versicolor,2023-02-22,Lahore,Team C
+IR-01205,4.3,2.8,1.4,0.2,setosa,02-15-2024,Peshawar,Team A
+IR-01737,6.6,3.0,150.0,2.3,virginica,2023-05-07,Peshawar,Team B
+IR-01548,5.3,2.8,3.9,1.5,Versicolor,2024-10-01,Lahore,Team B
+IR-00825,5.9,-5.2,4.5,1.7,versicolor,25.01.2023,Islamabad,Team A
+IR-01406,6.9,3.2,6.1,2.2,virginica,31.07.2023,Islamabad,Team A
+IR-01465,4.9,3.1,1.5,0.1,setosa,2024-05-21,Karachi,Team B
+IR-01954,6.6,2.5,57.0,1.8,virginica,2024-04-18,Lahore,Team C
+IR-01610,5.5,3.9,1.7,0.4,setosa,2024-03-25,Islamabad,Team B
+IR-00950,6.9,3.1,5.5,2.0,virginica,2024-09-14,Karchi,Team C
+IR-01671,4.8,3.4,1.9,0.2,setosa,2023-09-10,,Team B
+IR-01722,6.7,3.0,5.5,2.1,virginica,2024-10-11,Karachi,Team B
+IR-00915,5.0,3.2,1.2,0.2,setosa,2024-08-28,Karachi,
+IR-00917,4.5,3.2,1.4,0.2,setosa,2023-10-17,Lahore,Team A
+IR-01888,6.3,3.3,5.2,2.3,virginica,2023-08-09,Lahore,Team C
+IR-01028,6.1,unknown,4.7,1.2,versicolor,2023-01-25,Islamabad,Team B
+IR-01090,5.3,3.7,1.5,0.2,stosa,2024-03-23,Lahore,Team C
+IR-01549,5.9,2.6,5.0,2.1,virginica,2024-06-22,Peshawar,Team A
+IR-00985,5.7,3.8,1.7,0.3,setosa,2024-06-23,Islamabd,Team B
+IR-00556,6.5,3.0,4.7,1.3,vercicolor,19.10.2023,Quetta,Team A
+IR-01884,6.8,3.3,5.6,2.4,virginica ,2023-12-14,Lahore,Team B
+IR-01736,5.3,3.0,4.6,1.5,versicolor,2023-12-01,Lahore,Team C
+IR-00366,4.5,3.2,1.4,0.2,SETOSA,,Islamabad,Team A
+IR-00927,5.4cm,3.4,1.7,0.2,setosa,2023-01-27,,Team B
+IR-01125,6.9,3.1,5.9,2.1,virginica,11/12/2023,Karachi,Team A
+IR-01090,5.3,3.7,1.5,0.2,stosa,2024-03-23,Lahore,Team C
+IR-01260,5.8,4.0,1.2,0.2,setosa,2024-09-07,KHI ,Team C
+IR-00781,4.9 cm,3.6,14.0,0.1,setosaa,14.02.2024,Lahore,Team A
+IR-01489,5.7,unknown,4.2,13.0,versicolor,2023-07-30,Peshawar,Team C
+IR-00793,5.9,3.1,4.3,1.2,versicolor,12.02.2024,Peshawar,Team A
+IR-00944,unknown,2.8,4.8,1.4,versicolor,2023-11-16,Karachi,Team C
+IR-00988,6.6,3.4,5.7,2.5,virginica,2023-01-23,Lahore,Team B
+IR-00319,6.5,3.1,5.5,1.7,virginica,2024-01-02,Peshawar,Team A
+IR-00584,4.9,null,1.4,45.0,setosa,2024-10-21,Islamabad,Team C
+IR-00846,5.1,2.0,3.5cm,1.0,versicolor,2024-04-25,Lahore,Team A
+IR-01161,6.8,3.2,5.7,2.3,virginica,2023-02-16,,Team B
+IR-00716,5.5,3.5,1.3,0.2,setosa,2024-07-13,Lahore,Team B
+IR-01442,6.0,2.9,4.7,1.4,versicolor,04.07.2023,Quetta,Team C
+IR-00344,5.9,2.9,4.5,1.5,versicolor,2023-03-25,Islamabad,Team A
+IR-00399,4.4,3.0,nan,0.2,setosa,2023-10-20,Islamabad,Team C
+IR-01572,7.5,3.0,6.6,2.1,virginica,2024-01-08,Lahore,Team B
+IR-00293,7.8,2.6,unknown,2.2,virginica,2023-05-30,,Team A
+IR-01613,6.7,2.9,4.5,1.4,versicolor,11.04.2023,Lahore,
+IR-00974,5.5,2.5,4.0,1.2,VERSICOLOR,2024-03-01,peshawar,Team B
+IR-01074,7.0,3.0,5.5,2.1,virginica,2024-01-07,Peshawar,
+IR-00142,4.8,3.4,1.9,0.2,,2024-11-06,Karachi,Team A
+IR-00995,6.3,null,5.0,1.9,virginica,05-15-2023,Lahore,Team A
+IR-00003,5.5,2.5,3.8,1.0,versicolor,2024-05-23,Lahore,Team A
+IR-00577,5.4,3.4,45.0,0.2,setosaa,2024-07-05,Islamabad,Team C
+IR-02003,6.4,3.1,5.5,1.8,virginica,2023-04-09,,Team A
+IR-00340,6.4,3.4,5.5,2.4,virginica,2024-01-23,Queta,Team B
+IR-00835,5.2,2.7,4.0,1.4,versicolor,2024-05-07,Islamabad,Team A
+IR-00266,6.5,2.8,5.1,1.5,virginica,2024-02-02,Peshawar,Team A
+IR-00377,5.1,3.5,1.3,0.2,,2024-08-10,Islamabad,Team B
+IR-01084,4.9,3.4,1.4,0.2,setosa,2024-01-12,Lahore,
+IR-00440,6.5,3.1,5.6,-5.2,virginica,2023-03-04,Islamabad,Team C
+IR-00272,6.3,2.8,5.6,2.2,virginica,2023-05-15,Lahore,Team B
+IR-00245,6.8,3.2,5.8,2.3,virginica,2023-03-07,Lahore,Team A
+IR-00655,6.1,3.3,6.0,2.5,verginica,30/05/2024,Lahore,Team C
+IR-01923,5.8,3.0,5.1,1.9,virginica,2024-06-05,Karachi,Team A
+IR-01778,7.8,unknown,6.9,2.0,virginica,,Quetta,Team C
+IR-00728,6.2,2.9,4.3,1.3,versicolor,29.07.2023,Islamabad,Team C
+IR-00416,7.3,,5.8,1.9,virginica,2024-02-16,Quetta,Team A
+IR-00274,7.7,2.8,6.7,2.1,virginica,2024-03-23,Islamabd,Team C
+IR-01113,5.2,3.2,1.4,0.2,setosa,2023-11-15,Lahore,Team A
+IR-00251,0.0,2.5,3.0,1.1,vercicolor,10.11.2024,Lahore,Team B
+IR-00414,4.9,null,3.4,1.0,versicolor,2023-04-29,Quetta,Team B
+IR-01684,5.8,2.6,5.1,1.8,virginica,22/09/2024,,Team B
+IR-01434,7.1,3.0,5.2,2.3,virginica ,2023-12-17,Peshawar,Team C
+IR-00311,5.8,2.7,5.1,1.6,versicolor,2024-05-09,Islamabad,Team A
+IR-01918,5.8,4.0,1.3,0.2,setosa,2024-11-11,Lahore,Team B
+IR-00669,5.2,4.1,1.5,0.1,setosa,2024-05-25,Quetta,Team B
+IR-00426,6.5,2.8,5.6,2.2,virginica,2024-05-13,Lahore,Team B
+IR-02009,6.2,2.5,5.1,unknown,virginica,2024-11-22,,Team C
+IR-00638,6.5,2.8,,2.1,virginica,2024-11-03,Islamabad,Team A
+IR-00906,5.7,2.7,5.2,1.9,virginica,,Quetta,Team B
+IR-00362,4.8,3.5,1.6,0.2,setosa,2024-02-08,Karchi,Team A
+IR-00839,4.6,3.1,1.4,0.2,setosa,2024-03-10,Lahore,
+IR-02028,5.1,3.5,1.5,0.2,setosa,2023-04-09,Lahor,Team A
+IR-01621,7.3,3.1,6.7,2.2,virginica,09/07/2024,,Team B
+IR-00527,5.0,3.8,1.9,0.4,,2024-01-16,Quetta,Team A
+IR-01811,6.3,2.8,4.1 cm,1.3,versicolor,2023-09-22,Lahore,Team C
+IR-01079,,3.3,null,0.2,setosaa,2024-11-02,Karachi,Team A
+IR-00183,6.8,3.1,5.3,2.1,virginica,2023-04-12,Lahore,Team B
+IR-00171,6.2,2.9,4.3,1.3,versicolor,2024-01-01,Lahore,Team C
+IR-01787,4.9,3.6,1.6,0.6,setosa,2023-01-20,Lahore,Team A
+IR-00722,6.4,3.0,5.4,1.7,virginica,04-12-2023,Islamabad,Team B
+IR-00188,6.7,3.3,5.8,2.5,virginica,2023-09-02,Karachi,Team B
+IR-01801,6.9,null,5.3,2.1,Iris-virginica,2024-07-30,Peshawar,
+IR-00159,5.3,3.7,1.5,0.2,setosa,2024-09-18,Islamabad,Team B
+IR-01437,5.0,3.3,15.0,0.2,setosa,2024-06-07,Lahore,Team A
+IR-00273,5.0,3.6,1.4,0.2cm,Setosa,2023-03-04,Islamabad,Team C
+IR-00615,5.7,null,5.0,1.5,virginica,2024-07-09,peshawar,Team C
+IR-01690,5.7,2.8,5.1,2.4,Virginica,2023-02-01,Peshawar,
+IR-01661,6.2,999.0,5.1,1.4,virginica,05-21-2023,Lahore,Team B
+IR-01059,5.5,2.9,4.5,1.5,versicolor,2024-04-18,Karachi,Team B
+IR-00372,6.0,2.2,4.9,1.4,virginica,2023-12-14,Lahore,
+IR-00223,4.9,3.1,1.6,?,setosa,2023-11-14,Islamabad,Team B
+IR-00594,7.2,cm,6.1,60.0,virginica,2024-10-14,Lahore,Team A
+IR-01990,5.1,3.5,null,0.2,setosa,06/04/2024,Lahore,Team A
+IR-00671,5.7,2.9,4.1,1.3,versicolor,2024-02-23,Karachi,Team B
+IR-00937,5.2,4.1,1.5,0.1, Iris-setosa,2023-08-29,Lahore,Team C
+IR-00519,6.5,2.8,5.5,2.1,,2023-12-19,Peshawar,
+IR-00782,150.0,3.1,1.5,0.2,setosa,2023-09-11,Islamabad,Team C
+IR-00335,5.6,unknown,1.4,0.2,setosa,2023-12-15,Lahore,Team B
+IR-00945,5.6,2.9,3.5,N/A,versicolor,2023-12-12,Lahore,Team B
+IR-01768,5.1,2.5,2.9,1.1,versicolor,2023-01-22,Quetta,Team A
+IR-01832,5.8,2.7,5.1,null,virginica,11-19-2024,Lahore,Team B
+IR-01199,6.8,3.0,4.8,1.5,VERSICOLOR,2024-02-09,Islamabad,Team A
+IR-00016,5.8,4.4,1.5cm,0.4,setosa,2023-07-01,Quetta,Team C
+IR-00817,6.1,2.8,4.8,1.8,virginica,2023-09-09,Karachi,Team C
+IR-01014,5.1,3.5 cm,1.4,0.2,setosa,2024-01-20,,Team C
+IR-01680,5.1,0.0,1.4,0.3,setosa,11-20-2023,Quetta,Team A
+IR-01839,5.7,28.0,5.0,2.3,virginica,2023-02-15,Karachi,Team C
+IR-00571,4.9,2.3,3.3,1.0,versicolor ,2023-03-14,Karchi,Team B
+IR-01388,unknown,4.4,1.5,0.4,setosa,2024-06-27,karachi,Team C
+IR-01964,5.6,3.1,4.5,1.5,versicolor,2023-12-08,Lahore,Team B
+IR-00466,4.7,3.2,,0.2,Setosa,13/06/2023,Karachi,Team A
+IR-01707,4.4,N/A,1.3,0.3,setosa,2023-11-13,Karachi,Team B
+IR-00200,6.9,3.1,5.8,2.3,virginica,26.04.2024,,Team B
+IR-01319,5.7,2.9,null,1.3,versicolor,2023-10-01,Karachi,Team A
+IR-01767,6.0,3.4,4.4,1.6,versicolor,2024-06-07,,Team A
+IR-01449,5.5,2.4,4.0,1.3,versicolor,2024-09-22,Quetta,Team B
+IR-01426,6.0,2.2,4.0,0.9,versicolor,2024-07-23,Karachi,Team C
+IR-01522,5.8,?,5.1,1.9 cm,virginica,2023-09-18,,Team B
+IR-00592,6.1,3.1,4.6,1.4,versicolor,2023-05-25,Lahore,Team A
+IR-01023,5.7,4.4,1.5,0.4,setosa,12.02.2024,Lahore,Team A
+IR-01903,4.4,3.1,1.3,0.2,setosa,2023-11-20,Islamabad,Team A
+IR-01550,5.2,3.4,1.5,0.2,setosa,2024-01-10,Peshawar,Team A
+IR-01460,5.4,,3.7,1.0,versicolor,2023-11-05,Karachi,Team A
+IR-01336,7.1,3.2,4.8,1.4,versicolor,2024-08-20,islamabad,Team C
+IR-00680,7.1,3.0,6.0,2.1,virginica ,2024-06-01,Lahore,Team A
+IR-00044,5.5,3.4,1.4,0.4,setosa,2024-08-19,Peshawar,Team C
+IR-00953,5.9,3.0,4.1,1.5,versicolour,2023-01-27,Lahore,Team A
+IR-00275,5.9,2.9,4.7,1.8,virginica,2024-11-02,,Team B
+IR-01203,6.2,3.4,5.7,2.3,virginica,2023-11-29,Karachi,Team B
+IR-00102,60.0,2.7,3.5,1.0,versicolor,2023-04-28,Lahore,Team B
+IR-01554,61.0,2.9,4.7,1.5,versicolour,2023-10-01,Karachi,Team A
+IR-01742,6.7,2.4,5.9,N/A,Iris-virginica,2024-02-27,Peshawar,Team B
+IR-01085,6.4,2.8,5.4,1.8,virginica,11.06.2024,Quetta,Team A
+IR-00108,nan,3.4,1.4,0.4,setosa,2023-10-01,Lahor,Team A
+IR-01682,5.8,2.6,150.0,2.0,virginica,2023-07-22,,Team C
+IR-00498,5.1, cm,1.7,0.5,setosa,2023-10-16,Islamabad,
+IR-02021,6.1,2.9,4.8,1.4,versicolor,2024-08-17,Peshawar,Team B
+IR-01936,6.4,3.2,4.5,1.5,versicolor,2024-04-20,Lahore,Team A
+IR-00941,7.2,3.3,5.8,1.9,VIRGINICA,2023-12-10,Lahore,Team C
+IR-00744,5.1,3.3,1.5,0.2,stosa,20.09.2024,Peshawar,Team B
+IR-00979,6.6,3.0,5.8,2.2,virginica,2023-11-11,Lahore,Team A
+IR-01953,4.7,3.2,1.3,0.2,setosa,2023-09-20,Lahore,Team C
+IR-01420,7.1,2.9,6.3,1.8,virginica,10-25-2024,Islamabad,Team A
+IR-01833,6.7,2.8,4.8,1.5,versicolor,2023-01-09,Peshawar,Team A
+IR-01345,5.0,2.3,3.2,1.0,versicolor,2024-08-10,Quetta,Team C
+IR-01335,7.1,3.2,4.5,1.4,versicolor,2024-11-08,Karachi,Team A
+IR-00073,5.7,2.5,5.1,2.0,virginica,2024-01-15,Peshawar,Team A
+IR-00908,5.1,3.4,1.6,0.4,setosa,2023-11-19,Quetta,Team B
+IR-01371,5.9,3.3,4.6,1.7,versicolor,2023-04-13,Karachi,Team B
+IR-01334,99.9,3.5,1.4,0.2,setosa,2023-09-29,,Team C
+IR-00758,6.8,3.1,5.5,2.1,virginica,2023-10-08,Peshawar,Team C
+IR-00482,6.2,2.8,4.8,1.8,Virginica,2024-07-02,Islamabad,Team B
+IR-01842,4.5,3.0,1.3,0.2,setosa,31/02/2023,Karachi,Team A
+IR-00507,7.2,2.9,6.3,1.8,virginica,2023-07-27,,Team B
+IR-01959,5.0,3.2,1.2,0.2,setosa,2023-10-09,Peshawar,Team A
+IR-01421,5.6,2.8,4.2,1.3,versicolor,2024-05-15,karachi,Team B
+IR-02025,6.4,3.0,5.3,1.8,virginica,01-04-2024,KHI ,Team B
+IR-01983,6.4,3.4,4.8,1.6,versicolor,2023-12-03,Islamabad,Team A
+IR-01068,5.0,3.5,1.4,0.2,setosa,2023-03-30,Lahore,Team C
+IR-01617,5.7,2.8,5.0,2.0,VIRGINICA,2023-12-12,Islamabad,Team A
+IR-00312,6.9,3.2,5.9,2.3,Iris-virginica,2024-09-24,Islamabad,Team A
+IR-01000,5.0,3.5,1.6,0.4, Iris-setosa,2024-07-08,Lahore,Team A
+IR-00406,5.5,2.7,null,1.0,Iris-versicolor,2024-06-13,Karachi,Team C
+IR-01575,4.9,3.6,1.4,0.1,setosa,2023-08-16,Peshawar,Team B
+IR-00980,6.0,2.9,4.7,1.4,versicolor,2023-06-22,Lahore,Team C
+IR-01984,5.9,2.7,5.1,1.6,versicolor,2024-06-06,Queta,Team A
+IR-01631,N/A,3.8,2.0,0.4,setosa,2024-04-29,Islamabad,Team C
+IR-00310,4.9,3.4,1.6,0.4,setosa,,Islamabad,Team C
+IR-00227,5.4,3.8 cm,1.7,0.4,setosa ,2024-03-21,,Team B
+IR-01908,58.0,2.6,3.5,0.9,versicolor,15.09.2023,Islamabd,Team A
+IR-01886,7.1,3.0,6.0,2.1,Virginica,2024-03-13,Islamabad,Team C
+IR-01946,6.6,3.1,5.0,1.7,versicolor,2023-03-29,Karachi,Team C
+IR-01669,6.0,2.2,5.1,1.5,virginica,2024-03-17,Lahore,Team C
+IR-00998,unknown,2.5,3.0,1.1,versicolor,2023-01-25,KHI ,Team A
+IR-01741,,2.8,5.1,1.5,virginica,2023-09-16,Lahore,Team A
+IR-00149,5.5,4.0,1.3,0.4,setosa,2024-07-28,Lahore,Team B
+IR-01445,4.9,2.4,3.2,1.0,versicolor,2024-10-22,Karachi,Team B
+IR-00863,5.0,3.8,1.9,0.4,SETOSA,2024-08-21,Karachi,Team B
+IR-02026,4.5,2.3,1.3,0.3cm,stosa,2023-11-27,Karachi,Team B
+IR-00693,6.8,3.1,4.8,1.5,versicolour,2024-02-05,Peshawar,Team B
+IR-00705,4.6,unknown,1.4,0.3, Iris-setosa,2024-09-26,Quetta,Team B
+IR-00987,,2.9,4.4,1.3,versicolor,2023-04-27,Islamabad,Team A
+IR-01010,6.6,3.0,4.4,1.4,VERSICOLOR,2023-03-21,Islamabad,Team C
+IR-00576,5.6,2.8,4.2,1.3,versicolor ,2024-08-01,Karachi,
+IR-00558,6.4,3.1,5.8,2.3,virginica,2023-01-18,Karachi,Team A
+IR-01212,6.7,2.5,5.8,1.8 cm,virginica,2023-05-05,peshawar,
+IR-00702,4.9 cm,2.5,4.5,1.6,virginica,2023-12-20,Islamabad,Team C
+IR-01240,6.7,3.0,4.5,1.4,VERSICOLOR,2024-10-26,Lahore,Team B
+IR-01977,5.4,3.3,1.7,0.2,setosa ,2024-06-01,Islamabad,Team A
+IR-01011,4.4,3.3,1.3,0.2,setosa,2023-10-25,Islamabad,Team C
+IR-01476,5.1,3.5,1.5,0.2,setosa,2023-04-09,Lahor,Team A
+IR-01271,5.7,2.8,4.1,1.3,versicolor,2023-01-12,Peshawar,Team A
+IR-01968,5.2,nan,1.5,0.2,setosa,2024-06-25,,
+IR-00168,5.4,3.0,4.5,1.5,versicolor,2024-10-09,Islamabad,Team B
+IR-01115,6.1,3.0,4.5,1.4,Versicolor,2024-07-16,Lahore,Team C
+IR-00287,?,3.7,1.6,0.2,setosa,03-08-2023,Karachi,Team B
+IR-01748,7.6,3.7,6.7,2.2,virginica,,Karachi,Team A
+IR-00890,4.3,3.0,1.1,0.1,setosa,2023-01-11,Islamabad,Team C
+IR-00629,4.7,3.3,1.6,0.2,setosa,2023-12-27,,Team B
+IR-00599,6.3,2.3,4.3,1.3,versicolor,2024-09-20,Lahore,Team B
+IR-01732,4.6,3.6,1.0,0.2,setosa,2024-08-22,Islamabad,Team A
+IR-00965,7.6,2.6,7.0,2.4,virginica,2023-06-09,Islamabad,Team A
+IR-01785,6.6,3.0,5.1,2.3,virginica,2024-02-23,Islamabad,Team C
+IR-01294,6.0,3.1,4.7,1.8,virginica,2023-04-07,Quetta,Team C
+IR-01781,5.9,2.7,5.1,1.9,virginica,2023-01-10,Lahore,Team A
+IR-01321,4.8,3.6,1.4,0.1,SETOSA,27.02.2024,Lahore,Team B
+IR-01346,6.0,2.9,4.7,1.2cm,versicolor,10-12-2023,Quetta,Team C
+IR-00975,5.9,2.7,5.2,1.9cm,virginica,03-08-2024,Lahore,Team A
+IR-00042,5.6,2.5,5.0,2.0,virginca,2023-02-14,Karachi,Team A
+IR-01166,6.7,3.0,5.1,1.7,versicolor ,2024-07-12,Peshawar,Team B
+IR-01317,5.6,3.0,4.2,1.3,versicolor,2024-05-27,Peshawar,Team C
+IR-00926,6.5,2.7,5.1,1.5cm,Iris-virginica,2023-12-10,Lahore,Team B
+IR-02019,null,2.7,unknown,nan,virginica,2024-09-01,peshawar,Team C
+IR-00610,?,2.5,6.0,1.8,virginica,2023-01-05,Lahore,Team B
+IR-01147,5.4,27.0,4.4,1.2,versicolor,2023-03-12,Quetta,Team C
+IR-01693,5.5,2.6,4.5,1.2,versicolor,05-31-2023,Peshawar,Team C
+IR-01559,6.3,2.7,5.0,1.8,virginica,2023-04-02,LHR,Team A
+IR-00901,4.9,2.4,3.1,1.1,versicolor,2024-11-09,Islamabad,Team A
+IR-01692,5.2,3.4,1.4,0.2,setosa,2023-03-19,Karachi,Team A
+IR-00494,4.9,3.2,1.5,0.2,setosa,04/08/2023,Lahore,Team A
+IR-01447,5.0,2.3,3.2,1.0,versicolor,2023-05-18,Peshawar,Team C
+IR-00278,?,2.3 cm,1.3,0.3,setosa,2024-02-14,,Team B
+IR-00129,5.6,2.7,4.2,1.3 cm,versicolor,2023-01-07,Islamabad,Team A
+IR-00359,6.7,3.0,5.5,2.1 cm,virginica,2023-06-28,Lahore,Team C
+IR-01217,5.1,3.8,1.5,0.3,setosa,2024-11-11,Lahore,Team C
+IR-00237,5.9,2.7,4.1,null,versicolor,2023-04-29,Lahore,Team B
+IR-00552,5.1,3.4,1.4,0.3,setosa,2023-11-10,Islamabad,Team B
+IR-00255,6.5,3.1,59.0,2.3,virginica,2024-10-14,Karachi,Team C
+IR-01170,5.2,3.3,1.4,0.2,setosaa,2023-06-16,,Team C
+IR-00209,6.7,3.0,4.6,1.5 cm,versicolor,2023-03-17,KHI ,Team A
+IR-01520,5.8,2.6,4.1,1.2,versicolor,2023-11-29,Islamabd,Team C
+IR-00721,5.5,3.3,1.4,0.4,setosa,2024-07-15,Karachi,Team B
+IR-01126,6.3,2.6,5.6cm,1.4,virginica,2023-04-27,Peshawar,Team B
+IR-01703,4.4,2.9,1.3,0.2,setosa,28/11/2023,peshawar,Team B
+IR-01930,6.2,2.2,4.6,?,versicolor,2023-10-13,Quetta,Team C
+IR-00059,5.0,2.0,3.5,1.0,versicolor,2023-05-23,Peshawar,Team A
+IR-00632,7.2,3.0,6.0,2.1,virginica,21.07.2023,Quetta,Team A
+IR-01727,6.6,3.1,null,2.4,virginica,2023-05-15,Islamabad,Team C
+IR-01541,6.5,2.9,4.7,1.3,versicolor,2023-04-17,Karachi,Team B
+IR-00629,4.7,3.3,1.6,0.2,setosa,2023-12-27,,Team B
+IR-01720,7.3,2.8,6.1,1.8,virginica,08.08.2024,Quetta,Team C
+IR-00364,4.3,2.9,1.4,999.0,SETOSA,2024-05-21,Karachi,Team C
+IR-00506,7.8,3.0,6.1,2.2,virginca,21/04/2024,Lahore,Team A
+IR-01291,7.5,2.6,7.0,,virginica,2023-01-13,Islamabad,Team B
+IR-01229,5.3,3.5,1.7,0.2,setosa,2024-10-11,lahore,
+IR-01747,4.9,3.6,1.4,0.2,setosa,2024-05-14,Quetta,Team A
+IR-00734,5.1,3.0,1.6,2.0,setosa,20/06/2023,Peshawar,Team B
+IR-01331,5.7,2.7,3.5,1.0,versicolor,01-28-2024,Karachi,Team B
+IR-01320,5.0,3.6,1.4,0.2,setosa,2024-01-18,Quetta,Team A
+IR-01591,null,2.9,5.1,2.2,virginica,04-22-2023,Peshawar,Team C
+IR-00986,6.0,3.4,60.0,1.6,versicolor,2023-06-29,Peshawar,Team A
+IR-00119,N/A,3.1,1.5,0.2,setosa,2023-02-18,Islamabad,Team C
+IR-01367,6.4,3.2,5.2,2.0,virginica ,2024-02-27,Karachi,Team A
+IR-00707,4.5,2.9,1.4,2.0,setosa,2024-10-05,Lahore,Team B
+IR-00924,4.9,2.4,3.2,1.0,versicolor,2023-05-11,Karachi,Team B
+IR-00746,5.1,cm,?,0.2,setosaa,2023-11-15,,Team C
+IR-00523,4.9,2.5,4.5,1.8,,2023-08-09,Lahore,Team C
+IR-00369,5.0,2.2,3.2,1.0,versicolor,2023-09-29,Islamabad,Team A
+IR-00514,5.4,2.8,5.0,2.1,virginica,05/03/2023,Peshawar,Team C
+IR-00082,5.6,2.6,4.3cm,1.2,vercicolor,2023-03-19,Peshawar,Team B
+IR-01713,4.6,3.3,1.4,0.2,SETOSA,2023-09-28,Lahore,Team B
+IR-00874,5.2,2.6,3.9,1.4,versicolor,2023-12-28,Lahore,Team B
+IR-01121,5.0,3.5,1.3,0.3,stosa,06/09/2024,,Team C
+IR-00381,6.8,3.1,51.0,2.3,virginica,26.08.2023,islamabad,Team C
+IR-01132,5.0,3.4,1.5,0.2,setosa,2024-02-21,Lahore,Team B
+IR-01920,nan,-5.2,1.5,-5.2,setosa,2023-11-26,Islamabad,Team C
+IR-00085,6.5,3.0,5.7,1.8,virginica,2023-08-14,Queta,Team A
+IR-01830,5.7,2.4,4.9,99.9,virginica,2023-09-25,Lahore,Team A
+IR-00673,6.2,-5.2,4.2,1.3,versicolor,2023-10-25,Peshawar,Team C
+IR-00775,5.1,3.4,1.4,0.3,setosa,2023-08-04,Karachi,Team C
+IR-00330,6.0,2.9,4.7,1.4,versicolor,,,
+IR-00007,5.0,2.3,3.3,1.0,versicolor,2023-11-16,Quetta,Team B
+IR-01474,5.0,2.4,3.3,1.0,versicolor,2023-07-16,Lahore,Team B
+IR-01084,4.9,3.4,1.4,0.2,setosa,2024-01-12,Lahore,
+IR-01829,4.7,3.4,1.7,0.2,setosa,2024-09-28,Peshawar,Team A
+IR-00165,5.5,2.9,4.9,2.0,virginica,21.08.2024,Lahore,Team B
+IR-01423,6.2,3.3,5.9,2.5,virginica,2024-09-30,Islamabad,Team A
+IR-00452,6.4,3.5,5.5,2.4,virginica,2023-07-16,karachi,Team C
+IR-00491,6.3,3.2,5.3,2.3,virginica,2024-05-16,Lahore,Team A
+IR-01539,6.4,2.9,4.3,1.3,versicolor,2024-03-29,Quetta,Team B
+IR-01620,5.3,3.7,1.5,0.2,setosa,2023-01-07,Lahore,Team A
+IR-00288,6.2,2.2,5.1,1.5,,2023-10-08,quetta,Team B
+IR-01305,6.4,2.8,5.6,2.1,,06-05-2023,Peshawar,Team B
+IR-00088,5.0,3.4,1.4,0.2cm,setosa,2024-04-12,Karachi,Team C
+IR-01547,5.9,2.9,4.5,1.5,versicolor,2024-05-20,Peshawar,Team C
+IR-00931,6.2,3.4,5.3,2.3,verginica,2023-08-12,Karachi,Team C
+IR-01605,5.1,3.7,1.5,0.4,setosa,07-25-2023,Peshawar,Team C
+IR-01259,5.6,2.9,3.6,1.3,versicolor,2024-11-25,Lahore,Team A
+IR-00967,unknown,3.2,?,1.4,versicolor,2024-07-24,Islamabad,Team A
+IR-01857,99.9,3.0,1.1,0.1,setosa,2024-11-19,Karachi,Team C
+IR-00963,5.7,3.0,4.2,1.2,Iris-versicolor,01-25-2023,Peshawar,Team B
+IR-02022,5.0,2.4,3.0,1.1,versicolor,2024-10-30,,Team C
+IR-01122,5.2,3.5,1.5,0.2,setosa,2023-06-16,Karachi,Team C
+IR-01925,4.8,3.5,1.9,0.2,setosa,04-24-2023,Islamabad,Team A
+IR-01224,5.0,3.0,nan,45.0,setosa,01-17-2023,Lahore,Team B
+IR-01800,?,2.2 cm,4.4,1.3,versicolor,2023-06-05,Peshawar,Team B
+IR-00328,60.0,3.3,1.2,0.2,setosa,18.09.2024,Lahore,Team A
+IR-01315,5.9,3.0,4.3,1.5,versicolor,2023-06-28,Peshawar,Team A
+IR-00443,7.3,3.3,N/A,1.8,virginca,2024-04-03,Peshawar,Team B
+IR-01898,6.2,2.2,4.5,1.5,versicolor,2024-04-18,islamabad,Team A
+IR-01425,5.7,2.7,4.1,1.0,versicolor,2023-02-25,Peshawar,Team C
+IR-00833,N/A,2.7,4.1,0.9,versicolor,,Lahore,Team A
+IR-01183,,3.6,1.0,0.2,setosa,,Lahore,Team A
+IR-00349,6.7,3.0,5.7,2.1,virginica,06.08.2023,Karachi,
+IR-01042,6.1,2.8,4.6,1.2,versicolor,2023-01-19,Peshawar,Team C
+IR-00178,7.8,2.8,6.6,2.0,virginica,19/12/2023,Islamabad,Team A
+IR-00850,4.6,3.5,1.0,0.2,setosa,2024-05-23,Karachi,Team A
+IR-00889,5.1,3.7,1.9,0.4,setosa,2023-05-07,Quetta,Team A
+IR-01546,8.0,unknown,6.4cm,?,virginca,12.08.2023,Quetta,Team A
+IR-00087,7.8,38.0,6.6,2.3,virginica,2024-02-05,Quetta,Team C
+IR-01544,6.4,3.2,4.5,1.5,versicolor,,Islamabd,Team C
+IR-01624,6.1,2.6,5.6,1.4cm,virginica,03-24-2023,Lahore,Team A
+IR-00458,6.4,2.7,4.8,1.8,virginica ,07.11.2024,Lahore,Team A
+IR-00778,5.5,2.5,4.0,1.3,versicolor,2023-01-02,Quetta,Team B
+IR-01056,6.1,3.4,5.4,2.3,virginica,2024-05-24,peshawar,Team B
+IR-01997,5.7,2.7,4.3,1.2,versicolor,2024-03-21,Lahore,Team C
+IR-00055,5.6,3.1,4.5,1.5,versicolor,2023-08-26,Peshawar,Team C
+IR-01642,6.4,2.3,4.3,1.3,versicolor,2024-08-14,Karachi,Team A
+IR-00644,6.5,2.8,null,2.1,virginica,2024-10-12,Peshawar,Team C
+IR-00945,5.6,2.9,3.5,N/A,versicolor,2023-12-12,Lahore,Team B
+IR-00678,5.1,3.6,1.3,null,setosa,14.10.2024,Islamabad,Team C
+IR-00222,5.2,4.1,1.5,0.1,setosa,2023-03-25,Karachi,Team B
+IR-00114,7.2,3.2,6.0,1.7,virginica,2023-04-07,Karachi,
+IR-02018,5.2,3.4,1.4,0.2,setosa,2023-03-23,Lahore,Team A
+IR-01344,7.3,3.3,6.0,1.8,virginica,03-05-2023,Karachi,Team B
+IR-01290,5.0,3.0,1.6,0.2, Iris-setosa,2024-05-01,Lahore,Team A
+IR-00175,4.9,3.2,1.2,0.2,setosa,2023-11-03,Peshawar,Team B
+IR-00943,5.4,3.0,4.3,1.5,versicolor,2023-10-23,Islamabad,Team C
+IR-00590,5.0,3.6,1.6,nan,setosa,11/05/2024,Karachi,Team C
+IR-01461,6.0,2.9,null,1.5,versicolor,2024-03-08,lahore,Team C
+IR-01702,4.7,3.4,1.6,0.2,setosa,2023-02-15,Lahore,Team C
+IR-00019,6.2,2.8,4.9,1.8,verginica,2024-09-26,lahore,Team B
+IR-00424,4.6,3.7,1.0,0.2,,2023-05-13,Islamabad,Team C
+IR-01470,4.8,45.0,1.6,0.2,setosa,2023-09-03,Lahore,Team C
+IR-00286,4.2,3.0,45.0,0.1,setosa,2023-03-18,Quetta,Team B
+IR-01726,7.6,3.0,6.0,2.3,virginica,2024-11-27,Karachi,Team C
+IR-00429,5.6,2.9,4.2,N/A,versicolor,2024-04-23,Islamabad,Team A
+IR-01650,5.7,2.9,unknown,1.3,versicolor,2024-07-25,LHR,Team A
+IR-00904,5.1,3.8,1.6,0.2,setosa,24.04.2024,Lahore,Team B
+IR-00670,4.4,3.0,1.3,0.2,setosa,2023-07-05,Lahore,Team B
+IR-00032,6.5,2.9,4.6,?,versicolor ,10-28-2023,Quetta,Team B
+IR-01641,5.0,3.7,1.4,0.2,,2023-04-18,Lahore,Team B
+IR-00723,4.8,3.4,1.9,0.2, Iris-setosa,2023-09-03,Karachi,Team C
+IR-01248,6.1,3.1,4.7,1.4,versicolor,06-27-2024,Quetta,Team A
+IR-00215,5.9,2.9,4.6,1.4,versicolor,19.10.2024,Islamabad,Team B
+IR-01232,6.6,2.8,4.5,1.5,versicolor,2024-07-30,Lahore,Team C
+IR-01363,7.8,3.8,,2.1,virginica,2024-11-15,Lahore,Team C
+IR-01887,5.1,4.1,1.5,0.1,setosa,2024-06-09,ISB,Team A
+IR-00327,7.0,3.1,5.9,2.1,virginica,2023-10-18,Islamabad,Team A
+IR-00561,5.7,4.3,1.5,0.4,setosa,2023-09-29,KHI ,Team B
+IR-01766,7.1,3.0,5.8,2.1,virginica,2024-04-26,Lahore,Team C
+IR-00701,7.8,3.9,6.4,2.0,VIRGINICA,05.01.2024,Peshawar,Team C
+IR-01038,4.8,3.4,1.9,0.2,stosa,2024-05-15,Karachi,Team B
+IR-01299,5.8,2.7,5.2,1.9,virginica,19/08/2023,karachi,Team B
+IR-00342,4.9,3.2,null,0.2,setosa,11-17-2024,Peshawar,Team C
+IR-00630,5.4,2.3,3.9,1.3,Versicolor,25.08.2024,Karachi,Team A
+IR-00148,?,2.3,3.2,1.0,versicolor,2024-05-26,Peshawar,Team A
+IR-01749,6.1,2.8,3.8,1.3,versicolor,09.04.2023,Karachi,Team C
+IR-00361,5.4,N/A,1.3,0.2,setosa,2024-01-15,lahore,Team C
+IR-00084,6.3,3.4,5.4,2.3,virginica,2024-10-09,Karachi,Team B
+IR-01527,4.4,2.9,1.4,0.2,setosa,2024-02-01,Lahore,
+IR-00049,5.1,99.9,1.4,0.3,SETOSA,2024-07-07,Lahore,Team C
+IR-00469,4.5,2.9,1.4,0.2,setosa,2024-02-10,Peshawar,Team C
+IR-00882,6.2,2.8,4.4,1.3,versicolor,2023-12-02,Islamabad,
+IR-00156,5.4,3.5,1.3,0.2,Setosa,13.11.2024,Peshawar,Team C
+IR-01005,5.0,3.2,1.2,,setosa,2023-11-23,Peshawar,Team C
+IR-01134,6.1,2.6,5.6,1.4,virginica,2023-03-13,Karachi,Team B
+IR-01311,6.0,0.0,4.6,1.4,versicolor ,2023-07-11,Peshawar,Team C
+IR-01731,7.8,2.8,6.8,2.0,virginica,2024-10-06,Lahore,Team A
+IR-01314,5.1,3.8,1.6,0.2,setosa,15.04.2023,Lahore,Team A
+IR-01775,7.1,3.0,5.9,2.1,,2024-08-20,Karachi,Team A
+IR-00856,6.7,3.2,5.5,2.4,virginica,2023-05-18,Lahore,Team B
+IR-00501,5.9,2.8,5.1,2.4,virginica,,Karachi,Team B
+IR-01927,5.0,2.5,3.0,1.1,versicolor,2023-07-22,Islamabad,Team B
+IR-00180,7.8,2.8,6.5,2.0,virginica,03-15-2023,Islamabad,Team C
+IR-01473,6.4,unknown,5.4,2.2,virginica,07.08.2024,Lahore,Team A
+IR-01917,5.3,3.8,1.5,0.2,setosa,2023-05-15,Karachi,Team B
+IR-01034,-5.2,3.1,1.5,0.2,setosaa,,Lahore,Team A
+IR-00179,6.4cm,2.6,4.9,1.5,versicolor,2024-02-10,Quetta,Team C
+IR-01419,nan,null,1.5,0.4cm,,2023-08-24,Lahore,Team C
+IR-01414,6.6,30.0,5.2,2.0,virginica,2024-09-23,quetta,
+IR-01764,6.3,2.7,4.9,1.8,virginica,26.07.2024,Karachi,Team B
+IR-00529,50.0,2.3,3.4,1.0,versicolor,07.05.2024,Karachi,Team C
+IR-00347,4.7,3.2,1.4,0.2,setosa,2024-01-17,Quetta,Team B
+IR-01907,6.7,3.1,5.6,2.4,virginica,02-10-2023,Lahore,Team C
+IR-02011,7.3,3.7,6.0,2.5,virginica,15/08/2024,,Team A
+IR-01880,6.4,2.9,unknown,1.3,,2023-01-19,Quetta,Team C
+IR-01674,5.0,3.5,1.4,0.3,setosa ,2024-10-04,Islamabad,Team B
+IR-00386,5.6,2.7,4.2,nan,versicolor,2024-02-12,Islamabad,Team C
+IR-01026,7.6,3.1,6.5,2.1,virginica ,2023-01-28,peshawar,Team A
+IR-01117,6.7,2.9,5.6,2.1,virginica,2023-05-25,,Team C
+IR-00602,4.4,2.8,1.3,0.2,stosa,04.01.2024,Lahore,Team B
+IR-01152,5.8,2.5,4.0,1.2,versicolor,14/03/2023,karachi,Team B
+IR-00244,5.5,2.7,4.4,1.2,versicolor,05/10/2024,Karachi,Team B
+IR-01053,5.6,4.4,1.5,0.4,,2023-07-23,Karachi,Team A
+IR-00803,5.1,3.3,1.7,0.5,setosa,19/11/2024,Lahore,Team C
+IR-01171,5.7,4.4,1.5,0.4,setosa,2023-07-27,Lahore,Team C
+IR-01614,6.5,3.2,5.3,2.3,virginica,2023-06-22,Lahore,Team B
+IR-00313,5.7,2.7 cm,4.1,1.0,versicolor,2023-10-14,Lahor,Team B
+IR-00436,7.6,2.6,6.9,2.2,,2024-03-21,,Team C
+IR-01474,5.0,2.4,3.3,1.0,versicolor,2023-07-16,Lahore,Team B
+IR-00137,?,3.0,5.4,1.8,virginica,2023-10-21,Lahore,Team A
+IR-00309,5.7,2.8,3.9,1.2,versicolor,,Lahore,Team A
+IR-00431,4.6,3.7,1.0,0.2,setosa,2024-10-28,Islamabad,Team A
+IR-00661,4.4,3.0cm,-5.2,0.1,setosa,2023-02-06,Lahore,Team A
+IR-01270,nan,3.2,5.9,2.3,verginica,10-27-2024,Lahore,Team A
+IR-01627,60.0,2.2,3.9,1.0,versicolor,2024-08-27,lahore,Team A
+IR-00371,64.0,unknown,5.4,1.9,virginica,2024-04-10,Islamabad,Team A
+IR-00567,6.0,3.0,4.7,1.8,virginica,2023-02-11,Lahore,Team C
+IR-01188,6.4,2.8,4.3,1.3,versicolor,18.08.2023,LHR,Team C
+IR-01568,4.5,3.0,1.3,0.2,setosa,2024-05-16,Lahore,Team A
+IR-00825,5.9,-5.2,4.5,1.7,versicolor,25.01.2023,Islamabad,Team A
+IR-00182,5.6,2.8,4.2,1.3,versicolor,28/04/2023,Quetta,Team A
+IR-01037,4.9,3.1,1.4,0.2,setosa,2023-03-05,Peshawar,Team B
+IR-00622,5.6,2.5,4.0,1.3,versicolor,2023-07-15,Lahore,Team A
+IR-00989,6.1,2.9,4.6,1.4,versicolor,2023-03-04,Lahore,Team B
+IR-01302,5.0,1.9,3.6,1.0,versicolor,22/02/2024,,Team B
+IR-01138,4.7,3.0,1.4,0.1, Iris-setosa,2024-04-10,Islamabad,
+IR-00814,5.0,3.6,1.4,0.2,setosa,2023-02-05,Lahore,Team A
+IR-01558,4.9,3.3,1.2,0.2 cm,setosa,2023-02-09,Islamabad,Team A
+IR-00057,5.8,2.7,4.2,1.0,versicolor,2023-03-17,Karachi,Team C
+IR-00779,4.7,3.4,1.9,0.2,setosa,01-07-2024,Karachi,Team C
+IR-01177,-5.2,3.0,5.7,2.1,virginica,04/04/2023,Lahore,Team A
+IR-00297,-5.2,3.4,1.9,0.2,setosa,2024-10-08,Quetta,Team A
+IR-01058,5.9,2.8,5.0,1.9,virginica,2024-06-09,Quetta,
+IR-00462,4.7,3.2,1.2,0.2,setosa,,,Team C
+IR-01428,5.9,2.7,5.2,1.9,virginica,2023-11-07,Quetta,Team B
+IR-01286,5.1,3.8,1.9,0.4, Iris-setosa,2024-05-26,Quetta,Team C
+IR-00905,4.4,2.8,1.4,0.2,setosa,2023-04-02,Lahore,Team B
+IR-00378,5.7,2.6,?,20.0,virginica,2023-08-07,Karchi,Team B
+IR-00799,5.0,?,3.3,1.0,versicolor,04.06.2023,Lahore,Team B
+IR-01209,5.5,2.4,3.8,1.1,versicolor,2023-07-29,Islamabad,Team B
+IR-00106,45.0,2.5,4.9,1.5,versicolor,2023-02-21,PEW,Team B
+IR-00127,4.4,3.0,1.4,0.2,setosa,2024-04-10,Lahore,Team A
+IR-00840,5.8,2.7,999.0,1.0,versicolor,2023-03-22,quetta,Team C
+IR-01732,4.6,3.6,1.0,0.2,setosa,2024-08-22,Islamabad,Team A
+IR-00888,6.4,2.9,5.6,1.8,virginica,11.01.2024,Lahor,Team C
+IR-01238,7.2,3.0,5.8 cm,1.5,virginica,2024-11-04,Lahore,Team C
+IR-01610,5.5,3.9,1.7,0.4,setosa,2024-03-25,Islamabad,Team B
+IR-00356,5.3,3.7,?,0.2,setosa,25/05/2023,Quetta,Team A
+IR-01761,5.0,3.2,1.2,0.2,setosa,2024-02-01,Quetta,Team C
+IR-00683,6.1,2.9,4.3,1.3,versicolor,2024-07-22,Peshawar,Team B
+IR-01814,6.1,2.9,5.0,1.8,,2023-12-31,Karachi,Team B
+IR-00983,63.0,null,5.3,2.3,virginica,10-11-2023,Islamabad,Team C
+IR-01774,6.4,?,4.5,1.5,versicolour,2023-09-10,Islamabad,Team C
+IR-00210,5.4,3.4,150.0,45.0, Iris-setosa,08-30-2023,Islamabad,Team B
+IR-01579,6.4,2.9,5.6,1.8,virginica,,Islamabad,Team B
+IR-01861,6.9,3.3,5.7,2.0,virginica,2023-11-28,Islamabad,Team A
+IR-00141,6.5,3.3,4.6,1.5,versicolor,2024-02-11,Peshawar,Team B
+IR-01574,5.4,3.8,1.4,0.2,setosa,2024-02-03,peshawar,Team A
+IR-01466,5.6,3.0,3.9,1.3,versicolor,2024-11-04,Lahore,Team C
+IR-00573,7.0,3.2,5.7,2.3,virginica,2024-08-04,Islamabad,Team B
+IR-01717,6.0,3.0,5.2,1.8,virginica,2023-12-27,Islamabad,Team A
+IR-01853,5.7,2.8,5.1,1.9,virginica,2023-06-20,Karachi,Team B
+IR-01724,null,3.1,5.6,2.4,VIRGINICA,2024-03-21,Peshawar,Team B
+IR-01566,5.2,2.7,3.8,1.4,versicolor,2024-10-05,Lahore,Team B
+IR-00712,5.7,2.9,4.3,1.2,versicolor,2024-03-01,Karachi,Team A
+IR-01387,4.5,3.0,1.3,150.0,setosa,2024-08-02,Karchi,Team A
+IR-01035,6.0,?,3.9,1.1,versicolor,2023-09-29,Karachi,Team C
+IR-01834,6.8,3.4cm,5.8,2.5,virginica,2023-09-13,Karachi,Team B
+IR-00842,5.4,2.6,4.4,1.1,versicolor,2024-03-19,Peshawar,Team A
+IR-01791,6.6,3.0,null,1.4,VERSICOLOR,2024-10-09,Lahore,Team A
+IR-00011,5.0,3.4,1.6,0.2,,2023-08-17,Peshawar,Team C
+IR-01849,5.6,2.3,null,1.3,Iris-versicolor,2024-07-25,Lahore,Team B
+IR-01601,5.0,3.7,1.4,0.2,setosa,29.07.2024,Islamabad,Team B
+IR-00283,4.5,2.4,1.3,?,setosa,2023-07-29,Peshawar,
+IR-00811,7.3,3.1,5.8,1.5,virginica,2024-08-28,Lahore,Team A
+IR-01197,5.1,3.5,1.5,2.0,setosa,2024-01-24,Quetta,Team C
+IR-00292,6.4,?,5.2,2.3,virginca,2023-04-25,,Team B
+IR-00932,6.4cm,2.8,5.7,2.2,Virginica,2023-07-10,Lahore,Team C
+IR-00755,6.3,2.6,5.7,1.4,virginca,2024-10-25,Karachi,Team C
+IR-00627,6.6,3.0,5.6,1.8,virginica,2023-06-21,Quetta,Team C
+IR-01221,6.0,2.9,4.6,1.4,versicolor,2023-05-22,Quetta,Team A
+IR-00411,5.4,3.4,1.5,0.4,,29/10/2023,Queta,Team C
+IR-00130,5.3,3.4,1.4,0.2,setosa,2024-02-02,Karachi,
+IR-01285,-5.2,2.2 cm,1.3,0.3,setosa,2023-07-16,Peshawar,Team C
+IR-00844,5.6,2.9,4.4,1.5,versicolor,2024-02-04,karachi,Team B
+IR-00324,5.1,3.8,1.4,0.3,setosa,17.04.2024,Karachi,Team B
+IR-01966,4.8,3.6,1.4,0.1,setosa ,2023-12-13,Lahore,Team C
+IR-01665,5.8,2.8,4.4,1.3,versicolor,21/01/2023,Karachi,Team A
+IR-01086,5.4,3.7,1.5,0.2,setosa,2023-08-23,Islamabad,Team C
+IR-00451,5.0,3.0,1.6,0.2,Setosa,11.06.2023,Karachi,Team C
+IR-01365,5.2,3.7,1.5,0.2,setosa,2023-02-03,PEW,Team A
+IR-01569,6.1,2.9,4.8,1.4,versicolor,2023-07-24,Peshawar,Team B
+IR-00696,6.2,3.3,6.1,2.5,virginca,2023-08-08,Islamabad,Team B
+IR-01464,5.2,3.5,1.4,0.2,setosa,2024-06-08,Karachi,Team B
+IR-00216,7.6,2.8,6.2,1.9,virginica,2023-06-03,Karachi,Team C
+IR-01135,5.1,3.5,1.6,0.2,setosa,2024-07-23,Peshawar,Team B
+IR-01194,N/A,2.9,6.2,1.9,virginica,2024-08-21,Lahore,Team B
+IR-01382,5.1,3.8,1.9,0.4,setosa,2023-04-18,Peshawar,Team B
+IR-01162,4.9,3.4,1.9,0.2,setosa,06.05.2023,Karachi,Team A
+IR-00865,5.8,2.6,5.1,1.9,virginica,10.03.2024,Quetta,Team C
+IR-00517,6.2,3.3,4.6,1.6,Iris-versicolor,2023-07-07,Karachi,Team A
+IR-00598,6.2,2.7,5.0,1.8,virginica,2024-09-13,Lahore,Team A
+IR-00196,5.0,3.0,1.6,0.2cm,setosa,2023-11-18,Islamabad,Team A
+IR-01180,66.0,,4.4,1.4,versicolor,2024-05-23,Islamabad,Team B
+IR-00951,5.1,2.8,3.8,1.4,versicolor,2023-03-01,Quetta,Team B
+IR-02029,6.2,3.4,5.4,2.2,virginica,2023-02-11,Peshawar,Team C
+IR-01510,4.8,3.0,1.5,0.2,setosa,2023-04-21,Lahore,Team B
+IR-00550,?,3.0,6.6,2.2,virginica,2023-09-10,Peshawar,Team C
+IR-00157,5.4,3.9,1.3,0.4,setosa,2024-05-16,Karachi,Team A
+IR-00420,6.9,3.2,6.0,2.3 cm,virginica,,Lahore,Team B
+IR-00923,6.4,2.5,4.9,15.0,versicolor,2023-04-16,Karachi,Team C
+IR-00478,5.1,3.3,N/A,,Setosa,2024-03-27,Quetta,Team C
+IR-01160,5.1,3.4,1.7,0.5,setosa,2024-04-18,Karachi,Team A
+IR-00554,6.1,3.4cm,4.5,1.6,versicolor,2024-07-15,Peshawar,
+IR-00391,7.6,28.0,6.7,2.0,virginica,26/02/2023,,Team C
+IR-00579,7.2,3.1,5.8,1.7,,09-21-2023,Karachi,Team C
+IR-01862,6.3,3.3,4.6,1.6,versicolor,2024-11-01,Lahore,Team C
+IR-01792,5.0,3.1,1.5,0.2,setosa,04-08-2024,Lahore,Team B
+IR-00821,6.8,3.1,5.6,2.1,virginica,2024-03-27,Lahore,Team C
+IR-01993,6.3,3.3,4.6,?,versicolor,2023-03-23,Karachi,Team A
+IR-01007,7.9,3.8,6.4,2.0,virginica,2024-01-09,Peshawar,Team B
+IR-01612,5.5,2.8,4.3,1.3,versicolour,03.09.2024,Lahore,Team B
+IR-00665,5.5,3.0,4.5,1.5,versicolor,2023-06-23,KHI ,Team A
+IR-01643,6.3 cm,2.5,4.9,1.5,versicolor,,Islamabad,Team A
+IR-00143,5.7,2.7,5.1 cm,1.9,virginica,2024-03-02,Karachi,Team C
+IR-01657,6.7,3.1,4.8,1.5,versicolor,2023-10-31,Karachi,Team C
+IR-01980,62.0,2.6,4.9,2.0,virginica,2024-06-11,Islamabad,Team B
+IR-00422,5.1,3.7,1.5,0.4,Setosa,31.07.2024,Lahore,Team B
+IR-00800,5.2,3.5,1.4,0.3,setosa,2023-02-23,Karachi,Team B
+IR-00616,7.3,3.2,6.0,1.8,virginica,2023-04-24,Karachi,Team B
+IR-00296,5.0,3.5,1.3,0.3,setosa,15/04/2024,Karachi,Team A
+IR-00402,5.5,3.7,1.5,0.2,Setosa,2024-01-14,LHR,Team C
+IR-00089,4.6,3.2,1.4,0.2,setosa,09/06/2024,Lahore,Team B
+IR-00788,6.7,3.1,4.3,1.4,Versicolor,2023-12-07,Quetta,Team A
+IR-00132,7.3,2.7,6.0,2.0,virginica,2023-09-14,Karachi,Team B
+IR-01587,5.6,3.1,4.4,1.5,versicolor,2023-02-19,Islamabad,Team B
+IR-01381,6.1,2.7,4.7,1.3,versicolor,2024-06-30,Islamabad,Team C
+IR-01472,7.4,2.9,6.3,1.8,virginica,2024-03-03,Lahore,Team C
+IR-01638,4.3,3.0,1.3,0.2,setosa,2023-07-29,Karachi,
+IR-00725,5.5,2.3,4.0,1.2,vercicolor,2024-09-03,Peshawar,Team A
+IR-01250,7.0,null,5.5,2.1,virginica,19/09/2024,Karachi,Team B
+IR-00270,6.6,3.0,4.4,1.4,versicolor ,2023-11-29,Quetta,
+IR-01491,4.3,3.1,1.1,0.1,setosa,2024-04-08,,Team A
+IR-00918,6.3,3.2,4.4,1.5,versicolor,2023-03-25,Karachi,Team B
+IR-01607,5.2,4.2,1.5,0.1,SETOSA,2023-03-18,Lahore,Team B
+IR-01513,4.9,3.0,1.4,0.2,setosa,2023-01-05,Islamabad,Team C
+IR-00376,6.5,2.8,5.6,2.2,virginica,2023-03-17,,Team B
+IR-00334,5.0,3.4,1.6,0.4,setosa,2024-09-22,Peshawar,Team B
+IR-01269,7.0,2.8,4.8,1.4,versicolor,2024-05-21,Islamabad,Team B
+IR-01923,5.8,3.0,5.1,1.9,virginica,2024-06-05,Karachi,Team A
+IR-00911,5.9,3.4,4.5,1.6,versicolor,2023-07-30,Lahore,Team B
+IR-00777,6.3,2.7,4.9,1.7,virginica,2023-07-30,,Team C
+IR-01233,6.3,2.9,4.4,1.3,versicolor,26.09.2023,Peshawar,Team C
+IR-00329,7.3,2.9,6.2,nan,virginica,2023-01-18,Karachi,Team C
+IR-01670,7.2,3.0,5.9,16.0,virginica,2023-02-25,Karachi,Team B
+IR-00013,5.6,2.4,3.7,1.0,versicolor,2023-04-17,Karachi,Team A
+IR-00898,6.4,3.3,5.2,2.0,virginica,2023-08-12,,Team B
+IR-00172,6.0,3.4,4.6,1.6,versicolor,2023-11-27,Islamabad,Team A
+IR-00261,4.7,3.2,1.4,0.2,setosa,2024-06-13,Lahore,Team A
+IR-01816,5.9,2.8,4.0,1.2,versicolor,03.12.2023,Islamabad,Team B
+IR-01545,5.4,3.8,1.7,0.4,setosa,19/10/2023,Karchi,Team C
+IR-00902,0.0,2.6,4.1,1.2,versicolor,2023-09-23,Lahore,Team A
+IR-00259,6.2,3.4,5.9,null,virginica,2023-12-07,Islamabad,
+IR-00845,6.8,3.1,4.8,1.5,versicolor,,Karachi,Team A
+IR-00139,6.1,2.6,5.5,1.5,virginica,2024-10-11,Islamabad,Team C
+IR-00320,7.1,30.0,5.8,2.0,virginica ,2024-01-03,Lahore,Team B
+IR-01667,6.7,2.5,5.9,1.8,virginica,10-12-2024,Peshawar,Team B
+IR-01353,5.5,3.9,1.3,0.4,setosaa,2023-04-27,Karachi,Team A
+IR-01287,99.9,3.2,4.9,1.9,versicolor,2024-10-18,Lahore,Team A
+IR-00559,5.3,3.9,1.3,0.4,setosa,2023-04-19,Lahore,Team A
+IR-00140,7.1,3.0,5.6,1.6,virginica,04-11-2024,Islamabad,Team A
+IR-01893,4.6,3.2,1.6,0.2,setosa,2023-01-23,,Team B
+IR-00532,7.0,3.0,6.0,2.1,virginica,2024-10-05,,Team B
+IR-00225,5.5,2.8,4.9,2.0,virginica,2023-10-21,Quetta,Team C
+IR-00724,4.9,2.5,N/A,1.7,virginca,2024-04-19,Lahore,Team A
+IR-01874,4.9,2.4,3.4,1.0,versicolor,2024-05-28,Karachi,Team A
+IR-00326,99.9,3.0,1.6,0.2,setosa,2023-03-22,Quetta,Team C
+IR-01928,?,3.1,1.5,0.2,setosa,2023-06-11,Islamabad,
+IR-01706,5.0,2.0,3.6,1.0,versicolor,2023-10-14,Lahore,Team B
+IR-00715,6.4,2.9,4.3,1.3,VERSICOLOR,28/06/2023,peshawar,Team B
+IR-00847,5.2,3.6,1.5,0.2,setosa,08/08/2024,Karachi,Team C
+IR-00194,46.0,3.2,1.5,0.2,setosa,2024-10-26,Lahore,Team B
+IR-00574,7.3,2.9,6.3,1.7,virginica,2023-05-02,Islamabad,Team B
+IR-00947,6.4,2.8,5.6,1.9,virginica,2023-07-25,Peshawar,Team A
+IR-00504,6.5,3.2,5.1,1.9,virginica,2023-10-31,Lahore,Team C
+IR-01282,7.3,3.2 cm,6.0,1.8,virginica ,2023-02-27,Karachi,
+IR-01273,5.2,N/A,1.5,0.1,setosa,2024-04-07,Lahore,Team C
+IR-01951,7.0,3.2,5.0,1.5,versicolor,2023-07-15,Islamabad,Team A
+IR-00004,5.8,2.7,4.0,?,versicolor,2024-03-13,Lahore,Team A
+IR-01941,7.0,3.1,5.2,2.3,virginica,2023-05-30,Quetta,Team B
+IR-00468,5.0,1.9,3.5,0.9,versicolor,05.11.2024,LHR,Team A
+IR-00006,5.5,2.7,4.2,1.3cm,,2023-05-29,Lahore,Team A
+IR-01740,5.9,3.0,5.1,1.9,virginica,2023-05-17,Karachi,Team A
+IR-00548,6.8,3.3,5.6,2.1,virginica,01.01.2024,Islamabd,Team C
+IR-00229,6.9,3.2,5.8,2.3,virginica,2023-03-12,Lahore,Team A
+IR-01064,5.7,2.8,4.4,1.3,versicolor,2024-11-24,Karachi,Team B
+IR-00543,5.5,3.0,4.7,1.5,versicolor,2023-01-16,Lahor,Team C
+IR-00243,4.7,3.1,1.3,null,setosa ,,,Team A
+IR-00899,4.2,2.9,1.1,0.1,setosa,2023-05-24,Islamabad,Team A
+IR-01310,6.1,3.0,4.1,1.4,versicolor,2024-11-14,Peshawar,Team A
+IR-01511,8.0,3.8,6.3,2.0,virginica,,Islamabad,
+IR-01190,6.6,2.8,4.6,1.3,versicolor,2024-07-27,,Team A
+IR-00843,6.8,3.1,5.5,2.4,virginica,15/06/2024,Islamabad,Team C
+IR-01555,5.0,3.2,1.2,0.2,setosa,2024-11-06,Lahore,Team B
+IR-01264,5.5,3.0,4.4,1.5,versicolor,2024-05-19,Karachi,Team B
+IR-00277,5.7,3.8,1.7,?,setosa,2024-05-06,Lahore,
+IR-00662,6.6,3.0,4.4,1.4,versicolor,2024-08-06,Islamabad,Team C
+IR-01323,6.9,3.1,5.4,2.0,virginica,,islamabad,Team C
+IR-00315,5.5,2.6,4.4,1.2,versicolor,2024-05-25,Lahore,Team C
+IR-00692,4.4,3.2,1.3,0.2,setosa,2023-05-08,,Team C
+IR-01948,6.1,2.5,5.6,1.4,virginica,04-24-2023,Islamabad,Team A
+IR-00425,6.6,3.3,5.8,2.5,virginica,2023-07-29,islamabad,Team B
+IR-00595,6.3,2.8,5.5,2.1,virginica,2024-09-20,quetta,Team C
+IR-02012,5.7,2.7cm,5.1,1.9,virginica,2024-03-05,Peshawar,Team B
+IR-00623,6.8,3.0,4.5,1.4,versicolor ,2023-07-21,,Team A
+IR-01776,5.5,2.9,3.5,1.3,versicolor,24/03/2023,Islamabad,Team A
+IR-01944,6.7,3.0,5.2,2.4,virginica,2024-03-04,Karachi,Team B
+IR-00228,4.4,2.9,null,0.2,setosa,2023-09-17,Islamabad,Team A
+IR-01341,null,2.5,5.7,1.8,virginica,2023-12-21,Karachi,Team C
+IR-01458,4.6,3.3,1.4,0.2,setosa,2023-08-30,Peshawar,Team C
+IR-01562,7.3,3.3,5.9,1.8,virginica,2023-02-24,Peshawar,Team A
+IR-00067,5.5,2.6,4.3,1.3,versicolor,,Lahore,Team A
+IR-00025,6.2,3.4,5.4,2.3,virginica,2024-04-15,Lahore,Team C
+IR-00145,7.7,2.7,6.7,2.0,virginica,2024-11-16,KHI ,Team B
+IR-00537,6.3,3.3,6.0,2.6,virginica,2023-09-06,Karachi,
+IR-00812,4.9,3.1,1.4,,setosa,2024-01-11,Karachi,Team C
+IR-01227,6.7,3.1,4.4,1.4,versicolor,,Lahore,Team C
+IR-00086,6.6,3.1,5.5,1.8,virginica,2023-12-31,,Team C
+IR-01589,null,2.5,4.7,1.7,virginica,2023-03-22,Lahore,Team C
+IR-01293,5.8,2.8,unknown,1.2,versicolor,,Lahore,Team A
+IR-01174,5.1,3.8,1.6,0.2,setosa,2023-04-20,Karachi,Team B
+IR-01971,6.9,2.9,4.8,1.4,versicolor,2023-11-14,Islamabad,Team A
+IR-01986,unknown,3.6,1.4,0.3,setosa,2024-03-01,Lahore,Team A
+IR-01503,64.0,3.4,6.1,2.4,virginica,2024-10-22,Islamabad,Team B
+IR-01252,6.2cm,2.8,4.8,1.8,virginica,2023-09-26,Peshawar,Team C
+IR-00363,6.0,2.9,4.5,1.5,versicolor,2023-06-05,,Team A
+IR-01756,4.7,3.2,1.4,0.2,setosa,04-09-2024,Karachi,Team B
+IR-01262,5.9,2.8,5.0,1.6,versicolor,2024-09-05,Karachi,Team A
+IR-01027,6.6,3.1,5.7,24.0,virginica,2024-02-27,,Team B
+IR-01031,7.2,3.6,6.0,nan,virginica,2024-03-06,Islamabad,Team A
+IR-01332,5.0,3.3,1.5,150.0,setosa,2023-05-30,Quetta,Team C
+IR-01484,4.9,3.1,1.5,0.2,setosa,02/06/2023,Lahore,Team C
+IR-01176,6.6,2.8,5.8 cm,2.1,virginica,11-01-2024,Lahore,Team B
+IR-00666,66.0,2.5,5.8,1.8,Iris-virginica,2024-05-01,Lahore,Team C
+IR-00365,5.1,3.4,1.4,0.2,setosa,15.05.2023,Islamabad,Team A
+IR-00078,5.8,2.8,4.5,1.3,versicolor,2024-03-01,quetta,Team C
+IR-00028,6.0,2.9,4.7,1.4,versicolor,2024-03-22,Karachi,Team C
+IR-01573,5.3,3.8,99.9,0.2,setosa,08-22-2024,Karachi,Team A
+IR-00526,6.5,3.0,4.4,1.4,versicolor ,2024-09-16,Islamabad,Team A
+IR-00906,5.7,2.7,5.2,1.9,virginica,,Quetta,Team B
+IR-00056,5.8,2.5,unknown,1.9,virginica,18/08/2023,Lahore,Team A
+IR-00639,4.3,3.0,1.3,0.2,setosa,2024-02-05,Islamabad,Team C
+IR-00303,6.2,2.6,nan,1.9,virginica,2023-08-02,Lahore,Team A
+IR-00719,5.4,4.2,1.4,0.2,setosa,2023-06-05,Lahore,Team C
+IR-00625,7.1,3.3,6.0,N/A,virginica,2024-02-25,Peshawar,Team B
+IR-00008,6.9,3.1,50.0,2.3,virginica,2023-11-10,Karachi,Team A
+IR-00804,5.3,3.5,1.4,0.2,setosa,2024-04-07,karachi,Team B
+IR-01050,5.5,3.5,1.3,0.2,setosa ,2023-01-28,Karachi,Team C
+IR-00337,5.2,3.6,1.5,0.2,setosa,2023-10-28,Islamabad,Team A
+IR-00048,5.5,2.4,3.7,1.0,versicolor,2023-10-18,Lahore,Team B
+IR-01619,6.1,3.4,5.4,2.3,virginica,2024-04-08,,Team B
+IR-00107,5.1,3.5,1.4,0.2,setosa,12-16-2023,Karachi,Team B
+IR-00350,5.5,2.4,3.8,1.3,versicolor,2023-03-23,,Team C
+IR-01080,5.7,3.8,1.8,0.3,setosa,2024-06-18,Lahore,Team C
+IR-00239,7.7,3.0,unknown,2.3,virginica,2024-11-22,Karachi,Team C
+IR-00214,4.9,3.6,1.3,0.3 cm,setosa,2023-10-03,Islamabad,Team C
+IR-01145,6.4,2.8,5.7,2.2,virginca,05.10.2024,Islamabad,Team A
+IR-01719,5.7,4.4,nan,0.4,setosa,12/07/2023,Islamabad,Team C
+IR-01246,6.6,2.9,4.6,1.3,versicolor,08.07.2024,Karachi,Team A
+IR-00794,5.9,2.8,5.1,1.6,versicolor,2023-01-31,Karachi,Team A
+IR-01097,4.9,3.0,1.4,0.2,setosa,2024-05-26,Peshawar,Team B
+IR-01289,5.8,2.6,3.4,1.0,versicolour,02-05-2024,Islamabd,Team C
+IR-01230,6.1,2.8,4.0,1.4,,2024-09-08,Islamabad,Team C
+IR-01725,6.4,2.9,4.3,1.3,versicolor,2023-05-23,Lahore,
+IR-01823,5.1,4.1,1.5,0.1,setosa,2023-08-27,KHI ,
+IR-00524,4.9,2.4,3.3,1.0,versicolor,2024-10-28,Peshawar,Team A
+IR-00233,5.6,2.6,4.9,2.1cm,virginica,2023-07-29,Karachi,Team A
+IR-00645,6.6,3.0,54.0,1.8,virginica,31/02/2023,Quetta,Team B
+IR-01648,5.1,3.2,1.7,0.5,Setosa,2024-05-12,Lahore,Team B
+IR-00534,5.7,2.8,999.0,1.2,versicolor,2024-04-03,Islamabad,Team B
+IR-01850,5.3,3.4,1.8,0.2,setosa,2024-08-18,Islamabad,Team B
+IR-00604,6.9,3.1,4.9,1.5,versicolor,04-22-2023,lahore,Team A
+IR-01828,,3.1,6.1,45.0,virginica,2024-07-21,Quetta,Team A
+IR-01075,5.0,3.5,1.6,0.6,setosa,2024-02-18,Lahor,Team A
+IR-01430,4.9,3.0,1.4,0.2 cm,setosa,2023-06-14,Karachi,
+IR-00061,6.7,3.3,5.1,2.0,virginica,2023-10-17,Lahore,
+IR-01384,5.8,2.7,4.1,1.2,versicolor,2023-02-03,Lahore,Team C
+IR-00093,4.8,3.2,1.3,0.2,setosa,2023-01-23,Islamabad,Team C
+IR-00667,5.4,3.4,1.7,0.2,setosa,2024-10-28,Karachi,Team C
+IR-00281,6.4,3.0,?,1.9,virginica,2023-07-19,Quetta,Team B
+IR-01518,4.9,3.1,1.4,0.2,setosa,2024-11-09,Karachi,Team C
+IR-00360,5.7,2.8,4.5,1.3,versicolor,2024-03-20,Lahore,Team A
+IR-01236,5.2,2.7,4.0,1.4,versicolor,2024-02-15,lahore,Team C
+IR-01279,6.1,2.9,4.8,1.4,versicolor,2024-08-17,Peshawar,Team B
+IR-00848,7.0,3.2,5.6,2.3,virginca,,Islamabd,Team A
+IR-01207,5.4,3.3,1.5,0.4,setosa,2023-08-19,Lahore,Team C
+IR-01509,67.0,3.1,5.6,2.4,virginica,2023-11-03,Islamabad,
+IR-00111,6.7,3.1,4.6,1.5,versicolor,2023-12-30,Karachi,Team B
+IR-00043,5.7,3.8,1.7,0.3,setosa,2024-05-25,Islamabad,Team B
+IR-00126,6.8,3.0,-5.2,2.4,virginica,2023-06-24,Islamabad,Team B
+IR-00205,5.1,3.4,1.4,0.2,setosa,2023-02-01,Islamabad,Team C
+IR-00053,6.2,2.7,4.9,1.8,virginica,26/10/2024,,Team B
+IR-00546,6.4,2.9,4.3,1.3,versicolor,31/02/2023,Karachi,Team B
+IR-00069,5.2,4.0,1.5,?, Iris-setosa,2023-11-02,Peshawar,Team B
+IR-01404,4.9,2.0,nan,1.0,versicolor,2023-06-17,lahore,Team B
+IR-01688,6.6,3.0,4.9,1.7,versicolor,2023-09-10,Peshawar,Team C
+IR-00184,7.0,3.1,5.0,1.5,versicolor,2023-10-08,Karachi,Team C
+IR-00138,7.7,3.0,6.6,2.1,virginica,19/10/2024,Karachi,Team A
+IR-00900,5.1,3.3,1.7,0.5,setosa,13.08.2023,Peshawar,Team B
+IR-00797,5.4,3.4,1.3,0.2,setosa,2023-09-07,KHI ,Team C
+IR-00133,5.7,2.6,4.0cm,N/A,VERSICOLOR,2023-01-31,Lahore,Team C
+IR-00081,5.2,3.3,1.4,0.2,setosa,01-06-2023,Lahore,Team A
+IR-01622,5.6,2.7,4.0,1.3,versicolor,08/05/2024,Islamabad,Team A
+IR-01681,6.5,3.1,5.2,2.2,virginica,,Islamabad,Team C
+IR-00542,5.8,3.0,4.2,1.2,versicolor,2023-12-19,Lahore,Team C
+IR-01738,6.1,2.6,5.0,1.6,versicolor,2024-07-05,Islamabad,Team C
+IR-00984,5.0,3.3,1.5,0.2,Setosa,2024-06-30,Lahore,Team A
+IR-00166,5.9,2.7,N/A,2.0,virginica,2024-06-07,Lahore,Team A
+IR-00249,5.9,3.4,4.5,1.6,versicolor,2024-06-21,Lahore,Team C
+IR-00447,6.5,N/A,nan,1.2cm,Iris-versicolor,2023-05-06,Lahore,Team C
+IR-01256,6.9,3.1,5.0,2.3,VIRGINICA,2024-03-24,Karachi,Team C
+IR-00859,5.5,3.5,1.3,0.2,setosa,2024-04-25,Karachi,Team A
+IR-01533,5.1,nan,1.5,0.2,setosa,2024-11-16,Islamabad,Team B
+IR-00098,5.6,2.3,4.0,1.3,versicolor,2023-09-13,Islamabad,Team B
+IR-00806,5.6,2.4,3.8,1.0,Versicolor,2024-03-30,Islamabad,Team B
+IR-00738,5.4,3.0,4.4,1.5,versicolor,2023-06-22,Karachi,Team A
+IR-01376,5.7,3.8,1.7,0.3,setosa,2024-03-20,Islamabad,Team B
+IR-00103,5.1,3.7,1.5,0.4,setosa,2023-12-05,Quetta,Team C
+IR-00435,6.8,3.0,5.4,2.4,virginica,2023-09-09,Islamabd,Team A
+IR-00075,5.9,2.8,5.1,1.6,versicolor,2024-03-05,Peshawar,Team B
+IR-01820,4.5,2.2,1.3,0.3,setosaa,2024-05-26,Queta,Team B
+IR-01569,6.1,2.9,4.8,1.4,versicolor,2023-07-24,Peshawar,Team B
+IR-01375,6.2,2.3,4.4,1.3,Iris-versicolor,2024-07-15,Quetta,Team B
+IR-01231,6.8,3.3,5.6,2.5,virginica,2024-11-28,Karachi,Team B
+IR-00919,6.9,3.3,5.8,2.5,virginica ,2023-06-01,Peshawar,Team C
+IR-01868,5.7,4.4,1.5,0.4,setosa,17.07.2023,lahore,Team A
+IR-01945,5.2,2.5,3.0,1.1,versicolor,2023-10-29,Lahore,
+IR-01765,5.4,3.0,4.6,-1.0,versicolor,10-30-2023,Quetta,Team A
+IR-00763,5.1,3.5,1.5,0.2,setosa,,Lahore,Team C
+IR-00990,4.7,3.1,null,0.1,setosa,31.07.2024,Lahore,Team B
+IR-00389,4.6,3.4,1.4,0.3,setosa,2024-02-14,,Team B
+IR-00236,4.7,3.2,1.6,0.2,setosa,2023-01-22,Karachi,Team B
+IR-01647,6.4,2.8,5.5,1.9,virginica,2024-03-12,Islamabad,Team B
+IR-00268,5.3,3.3,1.4 cm,0.2,setosa,2024-07-14,Lahore,Team C
+IR-01490,6.3,3.4,4.8,1.5,versicolor,2024-10-15,,Team C
+IR-00118,5.7,3.2,4.8,1.8,versicolor,2024-08-06,Lahore,Team A
+IR-01750,6.7,3.2,unknown,N/A,virginica,2023-08-31,Quetta,Team B
+IR-00674,6.7,3.1,4.8,1.5,VERSICOLOR,2023-01-27,Lahore,Team A
+IR-00250,6.1,2.2,4.1,1.0,versicolor,2023-10-28,Islamabad,Team A
+IR-01889,6.3,3.3,4.6 cm,16.0,versicolor,2024-10-21,Islamabad,Team C
+IR-02027,5.1, cm,1.7,0.5,setosa,2023-10-16,Islamabad,
+IR-00095,6.4,3.0,4.8,?,virginica,2023-05-05,Lahore,Team B
+IR-00034,5.8,2.8,4.2,1.3,versicolor,2024-11-12,Peshawar,Team C
+IR-01602,6.0,2.8,4.4,1.5,versicolor,15.10.2024,Lahore,Team C
+IR-01819,5.2,3.7,1.5,0.2,setosa,2024-02-06,Lahore,Team A
+IR-00449,5.5,2.6,4.5,1.3,versicolor,2023-02-10,Lahore,Team B
+IR-00717,7.9,3.7,6.3,2.0,Virginica,2024-02-04,Islamabad,Team C
+IR-01915,6.5,3.0,5.3,2.0,virginica,04-27-2024,Karachi,Team A
+IR-01658,5.8,2.7,5.0,1.9,VIRGINICA,,Islamabad,Team A
+IR-00001,7.6,2.8,6.7,2.0,VIRGINICA,2023-04-15,Lahore,Team A
+IR-01506,4.9,2.1,3.5,1.0,versicolor,21.05.2024,Peshawar,Team B
+IR-01102,6.4,2.5,5.0,1.8,virginica,09/10/2023,Islamabad,Team C
+IR-01109,5.1,3.8,,0.4,setosaa,08.07.2024,Karachi,Team B
+IR-01342,6.9,3.2,?,2.1,virginica,2023-11-28,islamabad,Team B
+IR-00083,6.3,3.3,5.9,2.5,virginica,21.11.2024,Lahore,Team C
+IR-01689,5.8,4.1,1.2,0.2,setosa,2023-07-26,Peshawar,Team C
+IR-00677,6.5,3.3,5.3,?,virginica,12.11.2024,peshawar,Team C
+IR-01588,5.1,3.7,1.5,0.4,setosa,2023-01-23,Lahore,Team C
+IR-01047,5.4,4.0,1.7,0.4,setosa,2023-03-05,Lahore,Team A
+IR-00771,5.2,4.1,60.0,1.0,setosa,2023-11-15,Lahore,Team A
+IR-01330,5.4,3.0,4.2,1.3,versicolor,2023-05-25,PEW,Team B
+IR-01402,5.1,3.3,1.4,0.2,setosa ,2023-03-25,Lahore,Team A
+IR-01960,5.7,2.7,4.2,1.3,versicolor,2024-09-23,LHR,Team C
+IR-01628,6.7,3.1,5.6,60.0,virginica,2024-05-02,LHR,Team C
+IR-00405,4.5,3.5,1.0,0.2,setosa,19/05/2024,Karachi,Team A
+IR-01885,4.9,2.0,3.4,1.0,versicolour,2024-07-21,Peshawar,Team B
+IR-01422,5.8,3.2cm,4.9,1.8,Iris-versicolor,2023-06-17,Karachi,Team C
+IR-01467,5.0 cm,2.3,3.4,1.0,versicolor,07-31-2024,Islamabad,Team B
+IR-00105,5.1,3.8 cm,1.5,0.4,setosa,2024-07-06,Lahore,Team C
+IR-00689,7.9,3.0,6.2,2.2,virginica,2023-04-11,Karachi,Team B
+IR-01970,4.9,3.0,1.6,0.2,setosa,2023-01-26,peshawar,Team B
+IR-00827,6.8,3.1,5.3,2.2,virginica,02.04.2024,Lahore,Team C
+IR-01241,5.4,34.0,1.7,0.2,setosa,04/09/2023,Quetta,Team C
+IR-00063,6.8,3.3,5.7,2.1,virginica,07-18-2024,Quetta,Team A
+IR-01306,6.7,3.0,5.6,2.1,virginica,19/02/2024,Karachi,Team B
+IR-00853,6.8,2.7,4.8,1.4,versicolor,2023-05-07,Karachi,Team B
+IR-01482,4.9,3.0,1.4,0.2,setosa,01.11.2024,Karachi,Team B
+IR-01263,6.0,2.1,4.0,1.0,versicolor,2023-02-03,Lahore,Team C
+IR-00224,5.0,2.5,2.9,1.1,versicolor,29.04.2024,Karachi,Team A
+IR-00146,4.8,3.4,1.6,0.2,setosa,2023-05-17,Lahore,Team C
+IR-01089,5.4,3.8,1.7,0.4,setosaa,2024-07-03,quetta,Team A
+IR-00374,7.8,?,6.8,2.3,virginica,,Lahore,Team A
+IR-01557,7.3,3.7,6.0,2.5,virginica,15/08/2024,,Team A
+IR-01143,6.6,3.0,4.5,1.4,versicolor,2023-03-18,Quetta,Team B
+IR-01995,6.0,2.7,4.1,1.0,versicolor,2024-10-18,Karachi,Team B
+IR-01961,5.0,3.8,1.9,0.4,setosa,2024-11-04,Lahore,Team C
+IR-01275,5.1,3.7,1.6,0.2,setosa,2024-01-20,Lahore,Team C
+IR-01266,5.1,3.8,1.6,0.2,setosa,2024-10-31,Quetta,Team A
+IR-01745,5.6,2.8,4.4,1.3,versicolor,2023-08-20,Quetta,Team C
+IR-01640,7.7,3.8,6.7,2.2,virginica,2024-11-12,Karachi,Team B
+IR-00010,6.3,2.6,4.9,1.5,versicolor,2023-05-22,Lahore,Team A
+IR-00450,6.9,2.8,4.9,1.4,versicolor,07.03.2023,Peshawar,Team C
+IR-00709,5.3,3.4,1.5,0.4,setosa ,2024-06-01,Karachi,Team A
+IR-00256,6.0,2.3,3.9,N/A,versicolor,2023-02-14,Quetta,Team B
+IR-00883,5.8,2.4,4.9,2.0,virginca,2024-03-30,Lahore,Team A
+IR-00390,6.6,3.2,5.4 cm,2.3,virginica,01/02/2024,Peshawar,Team A
+IR-01438,4.9,3.0,1.4,0.2,setosa,2023-10-11,Quetta,Team A
+IR-00909,5.6,N/A,4.4,nan,versicolor,01-10-2023,Peshawar,Team B
+IR-00925,5.2,4.1,1.5,0.1,setosa,2024-04-05,Karachi,Team B
+IR-01859,5.0,3.4,1.6,0.4,setosa,2023-04-11,KHI ,Team B
+IR-01348,N/A,2.4,1.3,0.3,setosa,10-10-2023,Lahore,Team A
+IR-00461,5.4,3.8,1.5,0.2,setosa,2023-08-04,Peshawar,Team B
+IR-01390,45.0,2.8,4.6,1.2,versicolor,2023-01-26,Karchi,Team A
+IR-01856,4.9,3.1,1.5,0.2,setosa,2024-09-02,Lahore,Team A
+IR-01169,6.5,2.8,5.2,1.5,virginica,2023-01-11,Islamabad,Team A
+IR-00959,5.0,3.2,1.2,0.2,setosa,2023-09-15,Karchi,Team B
+IR-00502,4.7,N/A,1.6,0.2,setosa,2023-01-16,Karachi,Team A
+IR-00740,5.1,3.9,1.9,0.4,setosa,2023-10-18,Peshawar,Team A
+IR-00675,5.7,4.3,1.5,0.4,setosa ,2024-09-30,Queta,
+IR-00869,4.4,3.0,?,0.2,setosa,2024-08-02,LHR,Team B
+IR-00732,6.0,2.8,4.7,1.2,versicolor,2023-08-02,Islamabad,Team C
+IR-00540,6.6,2.9,5.2,23.0,virginica,2024-04-02,Lahor,Team C
+IR-01202,5.6,60.0,4.3,1.4,versicolor,2024-02-19,Lahore,Team C
+IR-01340,6.6,3.0,5.3,2.4,virginca,2023-02-17,Lahore,Team B
+IR-00698,99.9,2.9,4.7,1.2,versicolor,2024-11-12,,Team C
+IR-01526,6.6,null,4.9,1.7,versicolour,31/03/2024,Lahore,Team A
+IR-01508,5.5,2.4,3.7,1.0,versicolor,11.11.2023,Lahore,Team B
+IR-01146,5.7,3.0,3.5,1.3,versicolor,2024-11-20,Peshawar,Team C
+IR-01032,5.8,3.8,1.7,0.3,setosa,2024-05-18,Islamabad,Team B
+IR-00373,4.5,?,1.3,0.3,setosa ,2023-03-30,peshawar,Team B
+IR-00668,?,2.8,null,1.9,Iris-virginica,2024-06-08,Lahore,Team C
+IR-01666,5.6,2.8,4.1,1.3,versicolor,2024-08-01,Karachi,Team B
+IR-00358,6.5,2.9,5.6,unknown,virginica,2023-10-11,Islamabd,Team C
+IR-00968,5.9,2.6,4.0,60.0,versicolor,2024-06-27,Karachi,Team B
+IR-00784,6.6,2.9,N/A,1.3,Versicolor,2023-04-09,Lahore,Team C
+IR-00736,6.5,2.8,4.7,1.5,versicolor,2024-08-29,Lahore,Team B
+IR-01354,5.1,3.4,1.6,0.6,setosa,2024-09-04,Islamabad,Team B
+IR-01036,6.8,3.1,5.5,2.4,virginica,04/07/2024,Karchi,Team A
+IR-00971,5.6,2.5,3.9,1.3,Iris-versicolor,2023-05-12,Quetta,Team C
+IR-01665,5.8,2.8,4.4,1.3,versicolor,21/01/2023,Karachi,Team A
+IR-01626,6.3,3.3,5.7,2.4,verginica,2024-01-19,Quetta,Team C
+IR-01929,6.6,2.5,5.9,1.8,virginica,2023-05-27,Lahore,Team A
+IR-00586,4.9,3.1,1.5,0.2,setosa,02-14-2023,Lahore,Team C
+IR-01329,6.1,2.9,4.0,1.3,versicolor,13/08/2023,Karachi,Team C
+IR-00384,6.3,2.9,5.6,1.8,,2024-11-12,Lahore,
+IR-01630,5.7,2.7,5.0,1.9,virginca,23/01/2023,LHR,Team B
+IR-01790,N/Acm,3.4,1.5,0.2,setosa,2023-10-25,ISB,Team B
+IR-01253,7.9,,6.5,2.0,virginica,2023-03-04,Lahore,Team A
+IR-01848,4.9,3.2,1.4,0.2,setosa,2024-03-09,Islamabad,Team A
+IR-01872,5.1,3.4,1.7,0.5,setosa,07.03.2023,Peshawar,Team B
+IR-01237,6.7,3.0,5.3,2.3,virginica,2023-01-04,Islamabad,Team A
+IR-00886,5.6,?,4.9,2.0,virginica,2023-10-02,,Team C
+IR-00080,6.6,3.2,5.2,2.3,virginica,2024-09-17,Islamabad,Team C
+IR-01173,6.9,3.2,5.7 cm,2.3,Virginica,2023-10-08,Karachi,Team A
+IR-00815,6.3,2.8,5.6,2.2,virginica,2023-05-21,Karchi,Team C
+IR-01407,5.0,2.4,3.0,1.1,versicolor,2024-10-30,,Team C
+IR-00672,6.8,2.5,5.9,nan,virginica,2024-03-25,Lahore,Team B
+IR-01672,?,3.9,1.5,0.1,setosa,2023-08-24,Lahore,Team A
+IR-00058,6.3,3.2,5.9,2.5,virginica,,Islamabad,Team B
+IR-00134,5.1,3.3,1.7,0.5,setosa,02-28-2023,Lahore,
+IR-01141,7.6,2.5,6.9,2.3,virginica,04/06/2024,quetta,Team B
+IR-00934,5.8,2.9,,1.8 cm,,15/07/2023,Lahore,Team B
+IR-01838,5.4,2.5,?,1.1,versicolor,29.11.2023,Quetta,Team A
+IR-00824,6.9,,5.0,1.5,versicolor,2023-06-05,Lahore,Team B
+IR-01215,4.9,3.1,1.5cm,0.2,setosa,2024-06-01,Lahore,Team C
+IR-00505,5.9,2.7,5.0,1.9,virginica,2024-03-11,Lahore,Team C
+IR-01938,5.7,2.9,4.2,1.2,versicolor,2024-02-09,Lahore,Team C
+IR-00348,7.0,3.0,5.4,2.1cm,,2023-08-23,,Team B
+IR-00387,4.6,3.1,1.4,nan,setosa,2024-01-31,lahore,Team C
+IR-01025,null,2.9,5.0,1.7,versicolor,31/01/2024,Islamabad,Team B
+IR-01385,7.8,3.8,6.7,2.2,virginica,2023-07-05,Lahore,Team C
+IR-00895,4.6 cm,3.6,1.0,0.2,setosa,2023-06-02,Karachi,Team A
+IR-00829,4.8,3.3,1.6,0.2,setosa,2024-08-30,Quetta,Team B
+IR-01245,5.4,3.0,4.5,1.5,,2024-01-20,Karachi,Team A
+IR-00476,5.1,3.6,1.5,0.4,setosa,2024-09-09,Lahore,Team C
+IR-01609,6.2,2.6,5.6,1.4,virginica,2024-07-07,Lahore,Team B
+IR-01584,5.7,4.3,1.5,0.4,setosa,2023-07-16,Islamabad,Team A
+IR-01675,6.2,2.8,5.6,1.8,virginica,20.11.2023,Quetta,Team B
+IR-00653,6.6,3.0,4.3,1.4,versicolor,2023-06-20,Karachi,Team B
+IR-00173,8.0,3.8,6.4,1.9,virginica,2023-02-15,,Team A
+IR-01150,4.9,3.1,1.5,0.1,stosa,,Karachi,Team A
+IR-00039,5.7,2.8,4.1,1.3,versicolor,2023-06-12,Quetta,Team A
+IR-00714,5.1,3.4,99.9,0.2,setosa,2024-03-30,Karachi,Team C
+IR-00091,7.7,60.0,6.7,2.0,virginca,14/09/2024,Lahor,Team A
+IR-00167,5.9,2.8,5.0,1.9,virginica,2024-06-24,Karachi,Team A
+IR-01206,5.4,null,4.4,1.5,versicolor,2024-02-25,Queta,Team B
+IR-00876,4.7,3.7,1.0,0.2,setosa,2023-01-04,Karachi,Team A
+IR-01926,6.5,3.4,5.5,2.4,virginica,17.03.2023,Quetta,Team C
+IR-01742,6.7,2.4,5.9,N/A,Iris-virginica,2024-02-27,Peshawar,Team B
+IR-01094,-1.0,2.8,5.1,1.9,virginica ,2024-04-07,Karachi,Team B
+IR-01156,7.7,2.6,6.9,2.4,virginica,2024-04-20,Lahore,Team B
+IR-01325,5.8,3.0,4.2,1.2,versicolor,2023-01-09,Quetta,
+IR-01493,5.9,2.7,5.1,2.4,virginica,2023-04-08,Peshawar,Team B
+IR-01351,5.7,2.7,5.1,1.9,virginica,2024-06-18,PEW,Team C
+IR-00511,4.9,3.0,-5.2,0.2,setosa,2024-11-21,Lahore,Team B
+IR-00500,5.8,2.7,nan,1.2,versicolor,2024-08-27,,Team A
+IR-01998,5.6,3.0,4.5,1.5,versicolor,2023-06-30,Islamabad,
+IR-00066,6.8,3.1,5.0,2.3,Iris-virginica,,Quetta,Team C
+IR-00339,6.0,3.0,4.2,1.5,versicolor,2023-09-24,Karachi,Team B
+IR-01189,7.3,unknown,0.0,1.9,virginica,26/08/2024,peshawar,Team A
+IR-00029,6.2,2.4,5.0,1.5,versicolor,07-22-2023,Islamabad,Team C
+IR-01218,null,3.3,4.8,1.6,versicolor,2023-05-29,Lahore,Team C
+IR-01452,4.9,2.0,3.4,1.0,versicolor,2023-10-15,karachi,Team C
+IR-01989,6.5,2.7,4.7,1.6,versicolor,2023-11-30,Peshawar,Team A
+IR-00946,6.4 cm,2.7,5.6,2.2,virginca,2024-04-27,Lahore,
+IR-01611,4.8,3.2,1.3,0.2,setosa,2024-05-23,Islamabad,Team C
+IR-00170,6.4,2.8,5.6,2.2,virginica ,2023-08-14,Peshawar,Team A
+IR-01538,4.8,3.5,1.9,0.2,setosa,2024-01-26,Islamabad,Team A
+IR-01198,6.4,2.8,4.7,1.5,versicolor,05/06/2024,Islamabad,Team A
+IR-01254,5.8,2.6,5.0,2.0,virginica,2023-10-08,Lahore,Team A
+IR-01532,5.3,3.0,4.7cm,15.0,,2023-06-20,Islamabad,Team B
+IR-00913,6.3,2.7,4.9,1.8,virginica,2024-02-27,Quetta,Team C
+IR-00492,5.3,3.4,1.5,0.4,setosa,2024-06-18,Peshawar,Team A
+IR-00954,5.2,4.1,1.5,0.1,setosa,2023-09-02,Karachi,Team B
+IR-01098,5.4,3.7,1.5,0.2,setosa ,2024-05-22,PEW,Team A
+IR-01033,6.1,2.8,3.9,1.3,versicolor,2023-11-25,Lahore,Team C
+IR-00588,7.4,2.8,6.0,2.0,virginica,2024-07-13,Islamabad,Team A
+IR-00751,6.7,3.1,5.7,2.4,virginica,2023-09-03,Lahore,Team A
+IR-00658,6.9,3.1,5.2,2.3,virginica,2023-10-18,karachi,Team A
+IR-00235,7.2,2.9,6.6,1.8,virginica,2023-08-15,Peshawar,Team C
+IR-00733,4.6,3.3,1.4,0.3,setosa,2023-11-02,Lahore,Team C
+IR-02024,62.0,2.6,4.9,2.0,virginica,2024-06-11,Islamabad,Team B
+IR-01779,6.3,2.7,56.0,2.1,virginica,2024-09-10,Karachi,Team C
+IR-01157,5.8,3.0,4.3,null,versicolor ,2023-12-12,Karachi,Team C
+IR-01608,6.4,3.2,5.4,2.3,virginica,2024-11-12,Islamabad,Team C
+IR-01561,4.9,3.1,1.5,0.2,setosa,2024-06-16,Karachi,Team C
+IR-01772,6.9,3.2,5.7,2.4,virginica,2023-11-23,Karachi,Team C
+IR-00935,unknown,3.8,1.6cm,?,setosa,2024-10-08,,Team A
+IR-01210,?,3.0,5.9,2.0,virginica,14/10/2023,Lahore,Team A
+IR-01066,5.9,2.7,5.1,2.4,virginica,09.09.2023,Peshawar,
+IR-00109,4.8,?,1.6,0.2,setosa,27/01/2023,Islamabd,Team C
+IR-01806,6.5,3.2,5.1,2.1cm,virginica,2023-09-29,Peshawar,Team A
+IR-00569,6.3,2.4,4.9,1.5,VERSICOLOR,2024-07-19,Lahore,Team C
+IR-01168,7.1,3.0,6.0,1.6,virginica,29.08.2024,Lahore,Team B
+IR-01175,6.0,nan,4.0,1.3,versicolor,2024-02-04,,Team C
+IR-00891,7.9,3.8,6.8,2.2,virginica,,Peshawar,Team B
+IR-00948,6.2,3.5,5.3,2.3,virginica,2024-02-22,Karachi,Team B
+IR-01049,5.1,3.5,1.6,0.4,setosa,2024-11-26,Karachi,Team B
+IR-01481,5.1,3.3,1.5,0.2,setosaa,2023-11-25,Islamabad,Team B
+IR-01502,5.1,3.5,1.5,0.2,stosa,01.05.2024,Karachi,Team B
+IR-01583,6.2,2.8,4.7,1.2,versicolor,,,Team A
+IR-00885,-5.2,2.3,4.0,1.3,versicolor,2024-06-05,Islamabad,Team B
+IR-01824,6.1,2.8,?,1.2,,22.05.2023,Lahore,Team C
+IR-01396,6.9,3.1,5.5,2.2,virginica,2024-06-10,Lahore,Team B
+IR-00851,5.9,2.8,5.2,1.6,versicolor,2023-03-02,Karachi,Team C
+IR-01408,5.7,2.5,4.9,2.0,virginica,2023-08-12,Peshawar,Team B
+IR-00735,5.7,3.0,4.0,1.3,versicolor,2024-10-30,Karchi,Team A
+IR-00718,5.1,3.3,1.7,0.5 cm,setosa,2024-05-12,Peshawar,Team A
+IR-00455,6.4,3.0,5.3,1.8,virginica,01-04-2024,KHI ,Team B
+IR-00265,5.5,2.4,3.6,1.0,versicolor,2023-01-09,Quetta,Team B
+IR-00076,5.0,3.8,1.5,0.3,setosa,2024-10-08,Lahore,Team A
+IR-01808,6.1,2.7,5.1,N/A,versicolor,25/01/2024,Peshawar,Team C
+IR-00445,N/A,3.2,5.2,2.0,virginica,2024-10-10,Lahore,Team B
+IR-00396,6.0,2.8,null,unknown,versicolor,10/11/2023,Islamabad,Team C
+IR-00177,5.9,2.7,5.1,1.6,versicolor,2023-03-18,Lahore,Team C
+IR-01043,5.0,2.9,1.6,0.2,setosa,2023-09-16,Lahore,
+IR-01894,5.9,3.0,5.1,1.8,virginica,2024-10-22,Peshawar,Team B
+IR-01844,5.6,2.6,3.5,1.1,versicolor,2023-04-19,ISB,Team B
+IR-01651,5.1,3.8,1.6,0.2,setosa,30/12/2023,Quetta,Team C
+IR-01512,6.2,2.7,4.9,1.8,verginica,07-26-2023,Queta,
+IR-00596,5.1,2.9,1.6,0.2,setosa,2023-10-10,Lahore,Team A
+IR-00062,7.0,3.1,4.7,1.4,versicolor,2023-04-07,Karachi,Team A
+IR-01297,nan,3.4,4.5,16.0,versicolor,2024-09-19,Karachi,Team B
+IR-00873,6.9,3.1,5.4,2.1,virginica,2023-08-22,Quetta,Team A
+IR-01629,6.8,2.9,4.8,1.4,versicolor,04.04.2024,Karachi,Team A
+IR-00217,5.5,2.3,4.1,1.3,versicolor,2024-02-07,Karachi,Team C
+IR-00279,N/A,3.4,5.6,2.1,virginica,2023-05-01,Lahor,Team A
+IR-01393,5.1 cm,3.3,1.7,0.5,setosa,2023-02-26,Quetta,Team A
+IR-00037,7.2,3.1,6.0,2.2,virginica,06/08/2024,Peshawar,
+IR-01656,7.7,3.0,6.2,2.3,virginica,2024-09-28,Karachi,Team A
+IR-00663,unknown,31.0,44.0,1.5,versicolor,2023-01-26,Islamabad,Team C
+IR-01974,6.0,3.2,0.0,1.7,versicolor,2023-03-11,Islamabad,
+IR-01581,5.0,3.6,1.4,0.2, Iris-setosa,2024-11-14,Karachi,Team B
+IR-00978,7.7,2.8,6.7 cm,2.1,virginica,2024-08-28,peshawar,Team C
+IR-01714,5.2,4.1,1.5,0.1,setosa,2024-02-11,Peshawar,Team A
+IR-00739,5.0,3.4,1.6,0.4,setosa,2024-01-22,Lahore,Team B
+IR-00192,?,3.1,1.6,0.2,setosa,2024-06-04,PEW,Team C
+IR-00920,5.9,2.7,5.2,null,virginica,2023-08-29,Lahor,Team A
+IR-00457,5.0,3.4 cm,1.5,0.2,setosa,2024-04-02,Peshawar,Team C
+IR-01418,5.5,2.5,3.9,1.1,,2023-08-30,Peshawar,Team A
+IR-00676,5.0,3.6,1.4,0.2,stosa,2023-05-18,Lahore,Team A
+IR-00761,6.5,2.9,5.2,2.0,virginica,2023-05-24,Karachi,Team C
+IR-01975,5.7,2.7cm,5.1,1.9,virginica,2024-03-05,Peshawar,Team B
+IR-01746,6.4,3.0,5.5,1.8,virginica,2024-02-22,Islamabad,Team C
+IR-00729,5.5,2.4,3.6,1.0,versicolor,2024-09-28,Lahore,Team C
+IR-01794,5.8,2.6,3.9,1.2,versicolor ,2024-01-15,LHR,Team A
+IR-01400,6.6,3.1,4.5,1.4,versicolor,03.10.2023,Peshawar,Team A
+IR-00413,6.3,2.5,5.0,1.9,virginica,2024-03-07,,Team C
+IR-01099,4.9,3.0,1.5,0.1,setosa,23.08.2024,Karachi,Team C
+IR-00826,5.4,3.7,1.5,0.2,setosa,2024-06-05,Lahore,Team B
+IR-01636,5.0,2.3,3.3,1.0,versicolor,2024-09-14,Peshawar,Team C
+IR-00617,5.4,2.3,3.8,1.1,versicolor,2024-09-08,Karachi,Team C
+IR-00115,7.0,3.2,4.6,1.4,versicolor,2024-07-17,Islamabad,Team A
+IR-00418,5.0,3.8,1.5,0.3,setosa,2024-08-07,Islamabad,Team A
+IR-00988,6.6,3.4,5.7,2.5,virginica,2023-01-23,Lahore,Team B
+IR-00970,5.2,2.7,3.8,1.4,versicolor,2024-04-30,,Team B
+IR-00605,6.0 cm,2.1,5.1,nan,virginica,2023-04-11,Karachi,Team B
+IR-01454,5.6,3.0 cm,,1.3,versicolor,2024-06-07,Lahore,Team C
+IR-00090,5.6,2.5,null,2.1,virginica ,2023-09-19,Karachi,Team A
+IR-00849,6.2,3.3,4.6,1.5,versicolor,2024-09-02,Islamabad,Team B
+IR-01660,6.2,2.8,4.7,1.2,versicolor,2024-05-20,Peshawar,Team B
+IR-01488,N/A,3.1,4.8,1.5,versicolor,2023-11-03,Peshawar,Team B
+IR-00754,4.6,3.2,1.4,0.2,setosaa,2024-10-22,Islamabad,Team C
+IR-00499,7.7,3.0,6.1,2.3,virginica,2024-10-07,Lahore,Team B
+IR-01277,6.3,2.3,4.4,1.3,versicolor,2024-02-05,Islamabad,Team A
+IR-01326,4.9,2.5,4.6,1.7,virginica,10-31-2024,Quetta,Team B
+IR-00012,6.1,nan,4.6,1.5,versicolor,2023-01-16,Islamabad,Team C
+IR-00397,6.0,150.0,5.1,1.6,versicolor,2023-02-20,Lahore,Team C
+IR-00285,6.9,3.2,4.6,1.4,versicolor ,2023-09-16,Islamabad,Team B
+IR-01067,6.6,2.9,N/A,1.8,virginica,03-18-2023,Quetta,Team B
+IR-01192,4.7,2.5,4.5,1.7,virginica,2024-09-11,Islamabad,Team C
+IR-01441,999.0,3.7,6.2,2.4,virginica,31/02/2023,Lahore,Team C
+IR-01904,5.2,2.6,3.9,1.4,versicolor,2023-06-16,Lahore,Team B
+IR-01451,7.6,2.6,6.8,2.4,virginica,2023-11-29,Karachi,Team B
+IR-00691,4.6,N/A,1.3,0.2,setosaa,2023-02-19,Peshawar,Team C
+IR-01777,6.9,3.0,5.9,2.1,virginica,2024-09-19,Peshawar,Team A
+IR-00071,,2.5,4.6,1.7,,2023-04-15,Islamabad,
+IR-00690,5.7,2.8,5.0,2.0,virginica,2023-06-29,Lahore,Team C
+IR-00852,6.5,2.8,4.6,1.4,versicolor,10-17-2024,Islamabad,Team C
+IR-01499,5.0,3.3,1.5,0.2,setosa,2024-09-03,Lahore,Team A
+IR-00160,4.9,2.4,4.5,1.7,virginica,2023-07-06,islamabad,Team A
+IR-00896,6.4,3.2 cm,5.5,1.6,virginica,2023-02-10,Islamabad,Team B
+IR-01718,5.1,2.5,3.1,1.1,,2024-07-04,Islamabad,Team B
+IR-00258,5.1,3.8,1.6,0.2,setosa,19/10/2024,Peshawar,Team C
+IR-00336,7.7,2.7,7.1,2.3,virginica,06/12/2023,Karachi,Team C
+IR-01533,5.1,nan,1.5,0.2,setosa,2024-11-16,Islamabad,Team B
+IR-01040,4.9,3.4,1.6,0.2,setosa,2023-01-03,PEW,Team C
+IR-00516,6.9,2.9,5.5,2.1,virginica,2023-04-18,Peshawar,Team B
+IR-01349,5.1,3.5,1.4,0.2,setosa,2023-12-15,Peshawar,Team C
+IR-01016,5.4,3.4,17.0,0.2,setosa,2023-05-28,Lahore,Team A
+IR-00769,4.6,3.1,1.4,0.2,setosa,2023-01-07,Quetta,
+IR-01906,5.9,nan,5.1,1.8,virginica,,Peshawar,Team C
+IR-00762,51.0,3.8,1.5,0.3,setosa,2024-01-03,Islamabad,
+IR-01247,6.8,3.2,4.7,,versicolor,2023-05-31,Karachi,Team C
+IR-01204,?,3.5,1.4,0.2,setosa,01.12.2023,Quetta,Team B
+IR-01606,6.9 cm,3.1,5.5,2.1,virginica,2023-11-21,Lahore,Team B
+IR-01124,4.6,3.2,1.5,0.2,setosa,2023-07-08,Quetta,Team C
+IR-00522,5.2,0.0,1.5,0.1,setosa,2023-02-25,Lahore,Team A
+IR-00023,7.2,2.9,unknown,45.0,verginica,2024-05-16,Quetta,Team A
+IR-00357,6.2,nan,4.9,1.8,VIRGINICA,2024-09-13,Lahore,Team A
+IR-01278,6.2,2.9,4.3,unknown,versicolor,2024-02-02,Peshawar,Team B
+IR-01313,6.1,2.7,5.2cm,1.6,versicolor,2023-05-15,Lahore,Team A
+IR-01836,6.3,2.9,4.3,1.3,versicolor,2023-12-15,KHI ,
+IR-00341,unknown,2.8,5.3,1.9,VIRGINICA,2024-09-18,Karachi,Team C
+IR-00432,6.2,3.5,5.4,2.3,virginica ,2024-04-25,Lahore,Team A
+IR-00474,5.4,2.4,4.0,1.3,versicolor,01-18-2023,Quetta,
+IR-00218,5.4,3.8cm,1.5,unknown,setosa,2023-11-21,Lahore,Team C
+IR-00912,5.9,3.0,5.1,1.7,virginica,2023-08-14,Karachi,Team B
+IR-01228,6.0,2.7,5.2,1.6,versicolor,2024-09-28,,Team A
+IR-01739,6.8,2.6,5.7,-5.2,virginica,08-10-2023,Karachi,Team A
+IR-01012,4.9,2.0,3.6,1.0,versicolor,2023-07-13,Karachi,Team B
+IR-00958,4.6,3.3,1.4,0.3,setosa,,Lahore,Team C
+IR-00094,5.4,3.7,1.5,0.2,setosa,2024-11-01,Karachi,Team A
+IR-01009,6.5,3.0,5.9,2.2,virginica,2023-06-12,Karachi,Team A
+IR-01071,5.0,null,1.6,0.6,setosa,2023-03-19,Karachi,Team B
+IR-01093,6.5,2.9,4.4,1.2,versicolor,24/05/2024,Peshawar,Team A
+IR-01728,5.1,3.2,1.7,0.5,setosa,24.01.2023,Islamabad,Team B
+IR-01309,6.4,2.8,5.6,2.2,virginica,2023-05-03,Islamabad,Team B
+IR-00697,5.0,3.5,1.6,0.6,setosa,2024-11-10,Karachi,Team C
+IR-01958,6.1,null,5.1,150.0,virginica,2023-04-23,Lahore,Team B
+IR-00997,5.9,2.8,5.0,2.3,virginica,04-15-2024,Lahore,Team B
+IR-01459,4.9,2.4,3.3,N/A,versicolor,2024-04-22,Lahore,Team C
+IR-00154,6.5,3.2,nan,1.5,versicolor,2023-04-20,Islamabad,Team A
+IR-01100,5.9,26.0,5.1,2.0,virginica,2024-02-02,Lahore,Team B
+IR-01875,5.3,3.7,1.5,0.2,setosa,2023-01-21,Karachi,Team B
+IR-02030,7.3,2.7,6.0,2.0,virginica,2023-09-14,Karachi,Team B
+IR-00790,6.7,3.0,5.0,1.7,versicolor,2024-03-22,Islamabad,Team A
+IR-00581,6.3,2.6,5.6,1.4,virginica,01.05.2024,Lahore,Team C
+IR-01471,5.8,2.9,5.1,1.8,virginica,02/09/2024,Islamabad,Team B
+IR-00704,4.9,2.5,4.5,1.7,virginica,2024-06-06,Islamabad,Team B
+IR-01213,5.5,2.7,4.2,1.3,versicolor,2024-10-27,Islamabad,Team C
+IR-01296,5.6,3.1,4.3,1.1,versicolor,2023-04-14,Lahore,Team B
+IR-01817,nan,3.2,6.0,2.6,virginica,2023-06-28,Peshawar,
+IR-01261,5.5,2.5,4.1,1.3,versicolor,02-15-2024,Peshawar,Team C
+IR-00488,5.2,3.4,1.4,0.3, Iris-setosa,2024-10-18,Quetta,Team C
+IR-00560,8.1 cm,3.9,6.5,2.0,virginica,2023-07-18,Islamabad,Team A
+IR-01142,6.0,2.9,4.4,?,versicolor,2023-10-23,Islamabad,Team A
+IR-01120,5.2,3.4,1.7,0.5,setosa,07.04.2023,islamabad,Team C
+IR-00802,5.0,1.9,3.6,1.0,versicolor,2024-06-24,karachi,Team A
+IR-00513,5.5,4.2,1.4,0.2,setosa,2024-02-20,Quetta,Team B
+IR-00634,6.2,2.8,4.3,1.3,versicolor,2024-01-06,Karachi,Team C
+IR-01618,6.0,3.4,4.5,1.6,versicolor,2023-01-21,karachi,Team C
+IR-01952,6.4,3.1,4.4,1.6,versicolor,30.04.2023,Lahore,Team B
+IR-02020,5.8,2.7,3.9,1.2,versicolor,,,Team A
+IR-01151,5.8,2.8,5.2,2.4,virginica,2024-10-28,Peshawar,
+IR-00791,7.5,2.9,6.7,unknown,virginica,2023-01-17,Quetta,Team C
+IR-00117,6.7,3.0,4.4,1.4,versicolor,2024-03-01,Islamabad,Team C
+IR-01498,7.4,3.5,6.1,2.5,virginica,2024-06-19,Lahore,Team A
+IR-00741,5.8,4.1,1.2,0.2,setosa,2023-11-18,Lahore,Team C
+IR-01845,6.1,3.4,4.5,?,Iris-versicolor,2023-04-10,Peshawar,Team A
+IR-01082,6.2,2.8,4.2,,versicolor,2023-07-11,Islamabad,Team C
+IR-00831,6.3,3.0,5.6,1.9,virginica,2023-06-25,Lahore,Team B
+IR-00120,7.4,2.8,null,1.9,virginica,2024-04-26,Lahore,Team B
+IR-00657,null,3.0,4.4cm,1.4,versicolor,2023-12-10,Islamabad,Team B
+IR-01848,4.9,3.2,1.4,0.2,setosa,2024-03-09,Islamabad,Team A
+IR-00636,5.1,3.3,1.4cm,0.2,setosa,2023-12-17,Peshawar,Team B
+IR-00370,5.2,3.5,1.5,0.2,Setosa,24.10.2023,Islamabad,Team A
+IR-00269,5.1,3.3,1.7,0.5,setosa,2024-06-23,Lahore,Team C
+IR-00656,4.4,2.9,1.4,0.2,setosa,2024-11-08,Lahore,Team C
+IR-00936,5.6,3.8,?,0.3,setosa,2024-11-25,Peshawar,Team A
+IR-00823,6.0,2.2,5.1,1.6,virginica,07.11.2024,Peshawar,Team B
+IR-00867,4.9,3.4,1.6,0.2,setosa,2023-06-28,Karachi,Team A
+IR-00047,4.6,3.6,1.0,0.2, Iris-setosa,2023-03-28,,Team B
+IR-01374,5.4,3.8,1.7,0.4,setosa,10-18-2024,Karachi,
+IR-00747,4.6,3.1,0.0,0.2,setosa,,Lahore,Team A
+IR-00992,7.3,3.0,5.9,1.6,virginica,21.12.2023,Islamabad,Team A
+IR-00877,5.0,3.8,1.5,0.3,setosa,2024-10-09,,Team C
+IR-00774,6.3,3.4,5.6,2.4cm,virginica,2023-09-11,Lahore,Team C
+IR-01220,6.2,2.5,4.9,1.5,versicolor,2024-07-01,Karachi,Team C
+IR-01127,4.4,3.0,1.3,0.2,setosa,2023-04-22,Karachi,Team A
+IR-00005,5.6,2.9,nan,1.2,versicolor,2024-06-27,Karchi,
+IR-01004,5.6,2.6,4.4,1.2,versicolor,2023-04-15,Islamabad,Team C
+IR-01957,6.1,3.1,4.9,1.7,virginica,2023-07-04,Lahore,Team A
+IR-00756,4.6,3.2,1.6,0.2,setosa,2024-07-15,Lahore,Team A
+IR-00264,5.7,3.1,5.0,,virginica,2024-05-04,Islamabad,Team C
+IR-01712,7.7,3.0,6.0,2.3,virginica,2023-03-04,Islamabad,Team B
+IR-02000,6.3,3.3,4.6,1.5,versicolor,2023-12-07,Islamabad,Team A
+IR-00444,5.3,null,1.5,60.0,setosa,2024-10-22,Islamabad,Team C
+IR-01003,unknown,2.5,?,1.2,versicolor,2023-06-02,Islamabad,Team C
+IR-01078,5.4,2.5,?,1.1,versicolor,2023-12-03,Islamabad,Team A
+IR-00838,5.8,3.0,4.1,1.2,versicolor,2023-02-18,Islamabad,Team C
+IR-01955,6.3,3.3,4.6,,versicolor,2023-10-19,Islamabad,
+IR-00305,5.5 cm,2.6,4.4,1.2,versicolor,2024-06-04,Lahore,Team A
+IR-01366,5.0,3.5,1.6,0.6,setosa,2024-04-28,karachi,Team A
+IR-01700,5.4,2.4,3.8,1.0,Versicolor,08-04-2023,Islamabad,Team A
+IR-00314,6.1,3.0,4.3,1.3,versicolor,09.09.2024,Islamabad,Team B
+IR-00150,4.8,3.5,1.6,0.2cm,setosa,2023-09-02,Islamabad,Team A
+IR-01149,5.7,4.0,1.2,unknown,setosa,2024-03-12,Quetta,Team B
+IR-01214,5.4,3.7,1.5,0.2,stosa,07-16-2023,Islamabad,Team B
+IR-00575,4.7,3.1,1.3,0.2,setosa,2024-02-07,Lahore,Team B
+IR-00051,7.3,3.0,5.8,1.6,virginica,10-26-2024,Islamabad,Team B
+IR-01695,5.5,3.5,1.3,0.2,setosa,2024-05-10,Lahore,Team B
+IR-00727,4.5,2.3,1.3,0.3,setosa,2023-11-27,Karachi,Team A
+IR-00834,4.7,null,1.0,-5.2,setosa,2024-05-25,Peshawar,Team B
+IR-01378,5.3,2.7,3.8,1.4,versicolor,2023-01-18,Karachi,Team C
+IR-01116,6.0,3.0,4.5,1.3,versicolor,2024-07-06,Lahore,Team B
+IR-01167,5.1,60.0,1.5,0.3, Iris-setosa,2023-07-31,Karchi,Team C
+IR-00471,5.1,3.8,1.8,45.0,setosa,04/05/2023,Islamabad,Team B
+IR-00972,7.2,2.9,6.2,1.8,virginica,2023-04-06,Quetta,Team B
+IR-00654,5.4,2.9,4.5,1.5,versicolor,13.09.2023,Karachi,Team A
+IR-00400,4.4,3.2,1.4,0.2,setosa,2023-02-12,Karachi,Team C
+IR-00512,4.7,3.2,1.3,0.2,setosa,2024-10-21,Peshawar,Team C
+IR-00321,4.7,3.1,1.5,0.2,setosa,2024-03-25,Quetta,Team C
+IR-00020,unknown,2.8,5.0,2.0,Iris-virginica,2023-07-30,Lahore,Team A
+IR-00685,6.5,2.8,5.7,2.1,Virginica,2023-06-24,Karachi,Team B
+IR-00036,5.1,3.4,1.5,0.2,setosaa,2024-04-12,Lahore,Team A
+IR-00903,6.6,3.2,5.3,2.3,virginica,2024-03-20,Quetta,Team B
+IR-01942,6.4,3.3,6.0,2.5,virginica,2023-10-06,Peshawar,Team A
+IR-00828,6.1,3.0,5.0,1.7,virginica,2023-07-02,Karchi,Team A
+IR-01963,6.3,2.8,4.7,1.2,VERSICOLOR,2023-03-20,Peshawar,Team B
+IR-00408,5.2cm,N/A cm,1.7,0.5,setosa,2024-11-18,ISB,Team A
+IR-00921,6.5,2.8,5.7,2.2,virginica,2023-07-30,Karachi,Team A
+IR-00538,?,2.8,4.7,1.4,versicolor,2024-08-13,Quetta,Team A
+IR-00759,5.8,2.7,4.1,1.0,versicolor,11-05-2023,Karachi,Team B
+IR-01988,4.6,3.2,1.4,0.2,setosa,2024-06-11,Islamabad,Team A
+IR-01063,6.7,3.1,4.5,1.5,versicolor,2024-09-03,Karachi,Team C
+IR-01200,5.4,2.7,3.9,1.4,versicolor,2024-01-27,Islamabad,Team C
+IR-00246,5.0,3.5,1.3,0.3,setosa,2024-09-01,Islamabad,Team A
+IR-01417,6.8,3.3,?,2.0,,2024-05-02,,Team A
+IR-01128,4.3,3.0,?,0.1,setosa,2023-10-02,Lahore,Team A
+IR-00785,5.2,3.6,1.5,0.0,setosa,2023-06-15,Lahore,Team B
+IR-01901,6.0,3.0,nan,1.8,virginica,,Peshawar,Team B
+IR-00490,4.7,3.3,1.3,0.2,setosa,2023-05-01,Lahore,Team C
+IR-00155,4.9,3.1,1.5,0.2,,2023-08-13,Lahore,Team A
+IR-01663,4.8,-1.0,1.3,0.1,setosa,2023-05-30,Islamabad,Team C
+IR-00962,4.9,3.0,1.4,0.3,setosa,2024-05-25,Karachi,Team A
+IR-01687,7.8,3.8,6.3,2.0,virginica,2024-09-04,Peshawar,Team C
+IR-00854,5.0,nan,1.4,0.2,setosa,2024-02-25,Quetta,Team B
+IR-01312,5.8,2.7,5.1,1.9,,2023-10-01,Islamabad,Team A
+IR-00626,7.1,3.6,6.0,2.5,virginica,2023-06-18,Peshawar,Team A
+IR-00686,5.7,2.5,4.8,1.9,,2024-10-26,Lahore,Team A
+IR-01704,5.5,2.5,3.9,1.3,,2023-07-05,Lahore,
+IR-00570,5.0,3.5,1.6,0.6, Iris-setosa,2024-07-21,Karchi,Team C
+IR-00566,6.0,3.0,4.6,1.4,versicolor,2023-11-11,Peshawar,Team C
+IR-00018,5.0,N/A,1.6,0.6,setosaa,2024-02-20,Lahore,
+IR-00128,6.7,3.1,4.8,1.5,versicolor,15.06.2024,LHR,Team B
+IR-01347,6.1,2.8,3.9,1.3,versicolour,2023-11-26,Karachi,Team C
+IR-01280,6.8,3.3,5.5,2.1,virginica,2023-10-01,Karachi,Team A
+IR-02015,6.1,2.8,4.6,1.2,versicolor,2023-01-19,Peshawar,Team C
+IR-00928,6.0,2.9,4.7,1.4,versicolor,2024-01-30,Lahore,Team A
+IR-00981,4.9,N/A,1.6,0.2,setosa,29/05/2024,Islamabad,Team B
+IR-00253,6.1,3.0,4.6,1.4,versicolor,2023-01-21,Karachi,Team B
+IR-00191,4.7,3.4,1.9,0.2,setosa,11-18-2024,Karachi,Team A
+IR-01140,5.4,3.5,15.0,0.4, Iris-setosa,2023-10-06,Lahore,Team C
+IR-00993,nan,3.3,1.5,0.2,setosa,,Karachi,Team A
+IR-00700,5.2,3.7,1.9,0.4,setosa,,Karachi,Team B
+IR-02007,5.9,3.0,4.3,1.5,versicolor,2023-06-28,Peshawar,Team A
+IR-00607,5.8,2.7,3.9,1.2,versicolor,,,Team A
+IR-00181,5.7,2.8,4.6,1.3,Iris-versicolor,2024-03-20,Lahore,Team C
+IR-00302,4.3,null,1.1,0.1,setosa,2023-12-24,Lahore,Team B
+IR-00497,7.0,3.1,5.3,2.1,virginica,2023-11-23,Lahore,Team C
+IR-01916,6.6,2.8,4.6,1.5,versicolor,2024-01-01,Karachi,Team C
+IR-01866,5.3,3.0,,1.6,versicolor,2024-03-03,Karachi,
+IR-01812,6.0,2.7,4.0,1.2,versicolour,08-08-2023,Peshawar,Team A
+IR-01786,5.7,2.5,3.9,1.2,Iris-versicolor,2024-07-27,Karachi,Team A
+IR-00518,4.5,2.3,1.3,0.3,setosa,2024-11-12,Peshawar,Team A
+IR-01397,5.5,2.4,3.8,1.0,versicolor,02.06.2023,Peshawar,Team B
+IR-01070,4.8,3.2,1.6,0.2,setosa,2023-09-12,Karachi,Team A
+IR-00477,5.9,3.1,4.1,1.5,versicolor,11-09-2023,Quetta,Team A
+IR-00158,7.6 cm,3.0 cm,6.1,2.3,virginica,2024-05-23,Karachi,Team A
+IR-01244,5.2,3.5,1.5,0.2,setosa,2024-08-27,Quetta,Team B
+IR-01196,6.9,3.2,5.9,2.3,virginica,2023-08-20,Islamabad,Team B
+IR-00017,6.2,3.3,4.7,1.6,versicolor,2024-05-06,Karachi,Team C
+IR-01536,5.9,,4.0,1.0,versicolor,2024-05-09,Karachi,Team C
+IR-01073,5.2,3.4,1.5,0.2,setosa,2023-01-15,,Team C
+IR-02017,6.4,3.4,5.9,2.6,virginica,2024-11-25,Karachi,Team B
+IR-00547,6.1,2.2,0.0,1.6,versicolor,2024-04-26,Karachi,Team A
+IR-01540,?,3.4,1.6,0.2,setosa,2023-09-16,Lahore,Team A
+IR-00659,5.7,4.4,1.5,0.4,setosa,2023-09-10,Lahore,Team B
+IR-01770,4.4,3.0,1.1,0.1,setosa,23.08.2023,Karachi,Team B
+IR-01020,5.4,3.4,1.5 cm,0.4,setosa,2023-12-01,Islamabad,Team A
+IR-01813,6.5,3.0,6.0,2.2,virginica,2024-11-20,Islamabad,Team C
+IR-01505,0.0,3.2,1.5 cm,0.2,setosa,2024-09-25,PEW,Team C
+IR-00960,6.2,2.8,4.9,1.8,virginica,2023-03-31,Karachi,
+IR-01451,7.6,2.6,6.8,2.4,virginica,2023-11-29,Karachi,Team B
+IR-00284,null,2.9,5.2,2.3,virginica,2024-08-02,Karchi,Team A
+IR-01633,5.6,2.9,3.7,1.3,versicolor,2024-08-17,Karachi,Team A
+IR-00798,6.6,2.9,4.4,1.4,versicolor,,Karachi,
+IR-01771,5.1,2.0,3.5,1.0,versicolor,09.07.2024,Lahore,
+IR-00226,8.0,3.8,-5.2,?,virginica,2024-04-12,Lahore,Team C
+IR-00027,5.2,2.5,3.0cm,1.1,versicolor,13/08/2024,,Team C
+IR-01934,5.1,3.9,1.5,0.3,setosa,2024-08-29,Lahore,Team B
+IR-00438,5.0,2.0,34.0,1.0,versicolor,26.07.2023,Lahore,Team B
+IR-02005,6.0,3.0,5.2,1.8,virginica,2023-12-27,Islamabad,Team A
+IR-01389,7.7,3.8,6.6,2.2,virginica ,2024-01-08,Karachi,Team A
+IR-00230,5.0,3.1,?,0.2,stosa,,Islamabad,Team A
+IR-00038,61.0,2.8,4.8,1.4,versicolor,2024-02-29,Islamabad,Team A
+IR-01694,6.4,3.0,5.9,2.2,virginica,08.04.2023,Karachi,Team C
+IR-00750,6.5,2.8,999.0,1.5,versicolor,2024-07-09,Karachi,Team B
+IR-01046,5.6,2.9,3.6,1.3,versicolor,2023-02-09,Lahore,Team C
+IR-01399,6.6,2.9,4.7,1.3,versicolor,19.05.2023,karachi,Team C
+IR-00470,6.0,2.3,,1.0,versicolor,2024-02-19,Lahore,Team C
+IR-01847,5.8,3.9,1.2,?,setosa,2024-11-27,Karachi,Team C
+IR-02014,5.9,3.1,5.2,1.8,virginica,05.11.2023,Karachi,
+IR-00688,6.3,3.1,5.6,1.9,virginica,2023-03-20,Islamabad,
+IR-00585,5.6,2.3,4.0 cm,N/A,,22/06/2024,Peshawar,
+IR-00640,nan,N/A,5.2,2.3,virginica,2023-10-03,Peshawar,Team A
+IR-01869,7.3,3.0,5.6,1.6,virginica,2023-05-27,Lahore,Team B
+IR-01219,4.6,3.6,1.0,0.2,setosa,2023-10-03,Karachi,Team B
+IR-01159,5.1,3.7,1.5,0.4,setosa,2023-02-27,Islamabad,Team B
+IR-01416,4.7,3.2,1.6,0.2,setosa,2024-07-02,Lahore,Team B
+IR-01528,4.4,3.2,1.3,0.2,setosaa,01-02-2023,Lahore,Team C
+IR-01805,5.7,4.3,1.5,0.4,setosa,2023-03-23,Quetta,Team B
+IR-01301,5.0,3.8,1.9,0.4,Setosa,2023-01-13,Peshawar,Team B
+IR-01991,5.5,42.0,1.4,0.2,setosa,2024-03-05,KHI ,Team B
+IR-00801,6.0,3.3,4.5,999.0,versicolor,2023-08-11,Karachi,Team C
+IR-01604,4.9,3.0,1.4,0.2,setosa,2024-08-08,,Team A
+IR-00161,6.2cm,2.8,4.1,1.3,versicolor,2024-04-08,Karachi,Team C
+IR-01705,7.1,3.1,6.0,N/A,VIRGINICA,2023-03-04,Lahore,Team C
+IR-00957,7.1,3.6,6.0,2.5,virginica,2023-11-15,Peshawar,
+IR-01744,6.1,2.1,unknown,1.5,virginica,2023-09-09,,Team A
+IR-01187,6.1,3.0,4.6,60.0,,25.10.2023,Islamabad,Team A
+IR-00822,4.9,2.3,3.3,1.0,versicolor,2023-10-21,Islamabad,Team A
+IR-01730,6.0,2.7,5.1,1.6,versicolor,2024-08-07,Lahore,Team B
+IR-01835,5.7,2.8,4.3,1.3,,2024-05-31,Quetta,Team C
+IR-00878,4.9,3.0,1.4,0.2, Iris-setosa,03-21-2024,Karachi,Team A
+IR-00914,6.4,3.1,5.4,1.7,virginica,26/10/2024,Peshawar,Team B
+IR-00153,5.7,null,1.7,0.3,Setosa,28/09/2023,Peshawar,Team C
+IR-00939,5.1,3.7,1.5,0.4,setosa,20.08.2024,Peshawar,Team A
+IR-01940,5.4,4.0,1.3,0.4,setosa,2023-12-10,Peshawar,Team A
+IR-00510,6.7,2.9,4.7,1.3,,2024-07-08,Karachi,Team B
+IR-01136,6.4,2.9,5.4,2.0,virginica,2023-07-08,Karachi,Team A
+IR-01251,6.4,2.7,5.2,1.5,virginica,2023-02-10,,Team A
+IR-01815,7.6,2.8,6.7,2.0,virginica,2023-04-30,PEW,Team C
+IR-00104,6.6,3.2,null,2.1,virginica,19/04/2023,Islamabad,Team A
+IR-01446,6.3,2.1,4.6,1.5,versicolor,06-03-2023,Islamabad,Team C
+IR-01444,5.0,3.5,1.3,0.3,setosa,,Karachi,Team C
+IR-01897,4.7,3.8,1.0,0.2,setosa,02-06-2023,Lahore,Team A
+IR-00587,6.4,99.9,4.9,1.5,VERSICOLOR,2023-07-25,Karchi,Team B
+IR-01932,5.0,3.4,1.5,0.2,setosa,2023-08-16,,Team A
+IR-01697,4.6,3.6,1.0,0.2,setosa,2024-05-08,Lahore,Team A
+IR-01144,5.1,3.4,1.3,0.2,setosa,2024-07-12,karachi,Team B
+IR-00054,5.5,3.6,1.3,0.2,setosa,2024-07-02,Islamabad,Team B
+IR-00152,6.6,3.1,4.8cm,1.5,versicolor,,Karachi,Team A
+IR-00404,6.5,2.9,4.4,1.3,versicolor,2024-01-19,Islamabad,Team C
+IR-01155,7.8,2.5,6.8,2.3,virginica,01-25-2024,Peshawar,Team B
+IR-00208,7.7,3.0,6.1,2.2,virginica,02/01/2023,Karachi,Team C
+IR-01697,4.6,3.6,1.0,0.2,setosa,2024-05-08,Lahore,Team A
+IR-01683,4.9,3.0,1.4,0.2,,2024-01-23,,Team B
+IR-01123,5.3,3.4,1.4,0.2,setosa,2023-05-23,Karachi,Team B
+IR-01911,5.2,2.5,2.9,N/A,versicolor,2023-03-30,Lahore,Team B
+IR-00009,4.9,3.0,null,0.2,setosa,2024-10-19,Karchi,
+IR-01015,4.3,3.0,1.1,0.1,setosa,2023-12-15,Karachi,Team C
+IR-01962,6.7,3.2,5.8,2.1,virginica,11-29-2024,Queta,Team A
+IR-01061,5.9,3.1,5.2,1.8,virginica,05.11.2023,Karachi,
+IR-00453,5.8cm,4.0,1.2,0.2,setosa,2023-01-11,Karchi,Team C
+IR-01676,nan,3.1,4.3,1.4,versicolor,10-06-2023,Karachi,Team C
+IR-00254,5.1,45.0,1.5,0.4,setosa,2024-01-16,Lahor,Team B
+IR-01328,6.1,3.4,5.3,2.3,virginica ,2023-06-27,Lahore,Team B
+IR-00897,5.7,2.7,4.2,1.0,versicolor,05-14-2023,Lahore,Team A
+IR-01892,60.0,2.7,unknown,1.7,virginica,2023-11-01,islamabad,Team B
+IR-00881,6.1,2.7,5.4,1.3,virginica ,31/02/2023,Islamabad,Team C
+IR-01596,6.1,,4.9,1.5,versicolor,2023-04-09,Quetta,Team C
+IR-00910,60.0,2.8,4.6,1.2,,03-27-2024,Islamabad,Team C
+IR-00624,4.9,3.5,1.3,0.3,setosa,2024-02-03,,Team B
+IR-00346,7.3,3.6,6.1,2.4,virginica,13.06.2024,quetta,Team C
+IR-01858,6.9,3.2,5.7,2.4,virginica,2023-09-02,Peshawar,Team C
+IR-01788,5.2,2.7,4.0,1.4,versicolor,2024-01-04,,Team A
+IR-00263,5.2,3.4,1.5,0.2,setosa,,Lahore,Team A
+IR-01635,6.9,3.0,5.2,2.3,virginica,2023-02-22,Karachi,Team C
+IR-01322,6.2,3.3cm,4.6,1.6,versicolor,2023-05-09,Lahore,Team A
+IR-01439,unknown,3.0,5.0,1.5,versicolor,2024-07-02,Islamabad,Team B
+IR-00151,6.4,3.0,5.3,2.0,virginica,2024-08-26,islamabad,Team A
+IR-00473,6.1,2.8,4.8,1.2,versicolor,2023-05-27,Queta,Team A
+IR-01803,7.9,3.0,6.4,2.1,virginica,2024-07-27,Peshawar,Team B
+IR-00641,7.7,3.0,6.6,2.2,virginica ,2023-01-07,Lahore,Team C
+IR-00872,5.9cm,unknown,4.8,1.8,virginica,2023-12-23,Karachi,Team C
+IR-00213,5.7,3.9,1.6,0.3,setosa ,2023-04-14,Lahore,Team B
+IR-00551,5.3,3.7,1.5,0.2,setosa,2023-08-03,Peshawar,Team A
+IR-01943,5.5,-1.0,3.7,1.0,versicolour,2024-10-17,Queta,Team A
+IR-00929,4.9,2.1,3.4,1.0,versicolor,,Lahore,Team B
+IR-00489,N/A,2.8,4.5,1.3,versicolor,11.05.2023,Lahore,Team C
+IR-01735,5.1,36.0,1.4,0.2,setosa,2023-12-11,KHI ,Team A
+IR-01979,7.0,3.2,4.7,1.4,versicolor,09/06/2023,Quetta,Team B
+IR-01172,6.0,2.9,5.0,1.8,Virginica,2024-02-22,Peshawar,Team A
+IR-00147,5.0,3.4,N/A,0.2,setosa,2024-04-07,,Team A
+IR-01860,4.8,3.0,1.4,0.1,setosa,2024-08-24,Karachi,Team C
+IR-01370,7.7,2.6,7.0,2.3,virginica,2023-12-10,Islamabad,Team B
+IR-00403,5.3,2.6,3.8,1.4,Iris-versicolor,2024-04-11,KHI ,Team C
+IR-00955,6.4,3.0,5.6,1.9,virginica,29/02/2024,Islamabad,Team A
+IR-01609,6.2,2.6,5.6,1.4,virginica,2024-07-07,Lahore,Team B
+IR-00660,5.0,3.3,1.5,0.1,setosa ,2023-04-06,Lahore,Team C
+IR-01795,6.7,2.5,5.7,1.8,virginica,2023-09-26,Peshawar,Team B
+IR-01373,5.6,2.4,3.7,1.1,versicolor,2023-07-14,Peshawar,Team C
+IR-00464,6.8,unknown,4.8,1.4,versicolor,2024-07-07,,Team C
+IR-01350,5.1,3.1,1.2,0.2,setosa,,Lahore,Team A
+IR-00187,4.7,2.4,4.7,1.7,virginica,2023-02-17,Karachi,Team C
+IR-01148,5.0,99.9,1.4,0.2,setosa,,Lahore,Team A
+IR-01225,5.8,2.7,4.2,1.0,versicolor,2023-01-18,Islamabad,Team A
+IR-00609,4.4,2.9,1.4,0.2,setosa,09-11-2023,Islamabad,Team B
+IR-00144,5.5,2.4,3.6,1.0,Iris-versicolor,10-15-2024,Islamabd,Team B
+IR-00752,5.0,2.3,3.3,1.0,versicolor,15/03/2024,Peshawar,Team C
+IR-01535,7.0,3.1,5.3,2.1,virginica,2023-07-10,Peshawar,Team A
+IR-00982,5.1,3.4,1.4,0.2,Setosa,2023-03-31,Lahor,Team C
+IR-00198,6.6,3.0,4.5,1.4,versicolor,2023-01-07,Islamabad,Team B
+IR-01634,5.9,2.7,5.0,1.6,VERSICOLOR,04-23-2024,islamabad,Team A
+IR-00884,5.6,2.8,4.2,1.2,versicolor,2023-07-02,,Team C
+IR-01861,6.9,3.3,5.7,2.0,virginica,2023-11-28,Islamabad,Team A
+IR-00280,5.2,3.5,1.5,0.2,setosa,29.05.2023,Karachi,
+IR-00294,7.2,3.1,5.9,1.6,virginica,2024-02-01,Quetta,Team A
+IR-01992,5.8,28.0,5.0,2.4,virginica,21.11.2023,Quetta,Team B
+IR-00401,6.2,2.8,4.2,13.0,versicolor,03/01/2023,Karachi,Team B
+IR-00123,6.7,2.9,5.0,17.0,versicolor,2024-01-11,Karachi,Team C
+IR-01208,7.3,2.9,6.1,N/A cm,virginica,2023-04-05,Karachi,Team A
+IR-00203,5.5,3.8,N/A,0.4,setosa,27/08/2024,Peshawar,Team C
+IR-01463,6.3,3.3,4.7,1.5,versicolor,26/06/2023,PEW,Team C
+IR-00836,5.6,2.4,3.7,1.0,versicolor,31/02/2023,Islamabad,Team A
+IR-00247,5.5,2.6,4.5,1.2,versicolor,2024-06-04,Quetta,Team A
+IR-01440,5.6,2.5,3.8,1.1,versicolor,2023-10-29,Islamabad,Team C
+IR-01734,5.1,3.3,1.4,0.2,,,PEW,Team C
+IR-01914,6.2,2.6,5.7,1.3,virginica,2023-09-03,Karachi,Team C
+IR-00730,5.7,3.0,4.3,1.2,versicolor,2024-09-04,Lahor,Team B
+IR-01708,6.4,3.4,5.9,2.6,virginica,2024-11-25,Karachi,Team B
+IR-00248,6.3,45.0,5.5,2.2,virginca,03/08/2023,Islamabad,Team C
+IR-01154,6.3,3.4,5.6,2.3,virginica,2024-11-08,Karachi,Team B
+IR-01662,5.2,2.7,3.8,1.4,versicolor,2024-01-02,Islamabad,Team B
+IR-01427,6.2,3.5,5.4,2.4,virginica,2024-08-31,Karachi,Team A
+IR-00385,6.1,3.0,5.0,1.8,virginica,08-07-2023,Lahore,Team C
+IR-01921,6.7,?cm,5.1,2.3,virginica,2023-02-04,Karachi,Team B
+IR-01760,6.4,,5.3,1.9,virginica,2024-06-02,Quetta,Team B
+IR-00855,5.1,3.5,1.4,0.2,setosa,01.04.2023,Islamabad,Team B
+IR-01590,5.5,2.4,3.8,1.1,versicolor,2023-09-28,Queta,Team C
+IR-00220,unknown,2.8,4.7,,versicolor,10.06.2024,Peshawar,Team C
+IR-00642,4.9,3.2,15.0,0.2,stosa,29/01/2024,Lahore,Team B
+IR-00002,4.8,3.2,1.5,0.2,setosa,2023-12-30,Islamabad,Team B
+IR-00113,5.7,2.6,-1.0,1.0,versicolor,2023-04-01,Quetta,Team A
+IR-00699,N/A,3.2,4.9,1.8,versicolor,2024-08-14,Peshawar,Team B
+IR-01105,?,2.6,?,1.2,vercicolor,2024-06-29,Quetta,Team A
+IR-00952,5.4,3.9,1.3,0.4,setosa,2023-02-16,Lahore,Team B
+IR-01649,7.7,3.8,6.8,2.1,virginica,2024-09-02,PEW,Team C
+IR-01637,6.7,3.0,4.4,1.4,versicolor,2023-02-14,Lahore,Team B
+IR-01909,4.9,3.3,1.4,0.2,setosa,2023-06-02,ISB,Team A
+IR-01411,5.5,2.4,4.0,1.1,versicolor,2023-03-01,lahore,Team B
+IR-01410,6.7,3.1,4.8,1.5,versicolor,2023-05-03,Karachi,Team C
+IR-01831,4.4,2.9,1.4,0.2,setosa,2024-04-21,Islamabad,Team C
+IR-01534,6.7,unknown,4.6,1.3,versicolor,20.09.2023,Peshawar,Team A
+IR-01292,5.7,2.9,4.3,1.3,versicolor,06.05.2023,Lahore,Team C
+IR-01976,6.4,3.2,5.3,2.3,virginica,2023-10-08,Lahore,Team C
+IR-00442,4.9,3.5,1.5,0.2,setosa,2024-08-02,Islamabad,
+IR-01521,6.0,2.8,4.0,1.3,versicolor,05-20-2024,Lahore,Team C
+IR-01854,-1.0,3.4,5.3,2.3,virginica,2024-11-03,Karachi,Team C
+IR-01137,6.1,3.1,4.6,1.4,versicolor,17/04/2023,peshawar,Team C
+IR-01716,5.4,3.4,1.5,0.4,setosa,2024-10-05,Islamabad,Team A
+IR-01257,6.4,3.1,5.3,2.3,virginica,2024-06-11,Peshawar,Team B
+IR-01081,6.8,3.0,5.1,1.7,versicolor,2023-02-22,Lahore,Team C
+IR-01632,5.1,2.5,3.1,1.1,versicolor,2023-11-11,Islamabad,Team C
+IR-01696,6.4,3.0,5.5,1.7,virginica,2023-09-13,Lahore,Team C
+IR-01398,5.0,3.1,1.6,0.2,setosa,21/06/2023,,Team C
+IR-01851,6.4,3.1,4.5,1.5,versicolor,2024-02-25,Peshawar,
+IR-00664,4.7,2.9,1.6,0.2,setosa,28/07/2024,Karachi,Team A
+IR-01274,5.9,3.0,4.8,null,virginica,2024-01-24,Karachi,Team A
+IR-01258,5.5,2.4,4.1,1.3,vercicolor,2024-05-31,,Team B
+IR-01843,5.5,25.0,3.7,1.1,versicolor,2023-04-14,Karachi,Team A
+IR-01937,5.4,3.3,1.5,0.4,setosa,,Lahore,Team C
+IR-01701,5.7,3.1,?,1.2,versicolor,01-03-2023,,Team A
+IR-00318,6.1,3.0,4.9,1.7,virginica,2023-05-20,Lahore,Team A
+IR-00649,6.8,3.1,4.9,1.5,versicolor,2023-01-19,Islamabad,Team B
+IR-01435,5.0,3.5,1.6,0.4,setosa,2023-07-07,,
+IR-01480,5.4,2.4,3.8,?,versicolor,2024-07-20,quetta,Team C
+IR-00710,4.6,2.4,1.3,0.3,SETOSA,2024-04-08,Islamabad,Team B
+IR-01383,,2.8,4.6,1.2,versicolor,10/05/2024,Karachi,Team C
+IR-01283,7.6,2.9,6.8,2.0,,2024-02-01,Karachi,Team C
+IR-01769,5.7,4.4,1.5,0.4,setosa,2024-10-14,Islamabad,Team B
+IR-00973,4.7,3.3,1.3,0.2,setosa,2023-09-24,peshawar,Team C
+IR-00628,6.3,3.3 cm,,1.6,versicolor,2024-10-24,Karachi,Team C
+IR-00633,4.7,3.1,1.6,0.2,setosa,17/07/2023,Karachi,Team A
+IR-01307,?,2.6,null,1.0,versicolor,2024-06-21,Lahore,Team A
+IR-01401,5.1,3.3,1.7,0.5,setosa,2024-01-02,Karachi,Team C
+IR-01409,null,2.7,unknown,nan,virginica,2024-09-01,peshawar,Team C
+IR-01249,6.4,3.3,4.5,1.5,,2024-05-27,Islamabad,Team C
+IR-02006,5.6,2.8,4.2,1.3,versicolor,2024-05-15,karachi,Team B
+IR-01255,6.2,2.3,4.5,1.3,versicolor,2024-06-15,,Team A
+IR-01497,5.3,2.7,3.9,1.4,versicolor,04.07.2023,Karachi,Team B
+IR-01372,6.7,2.4,59.0,1.8,virginica,2024-05-20,Lahore,Team B
+IR-01530,5.3,4.0,1.4,0.1,setosa,2024-03-08,Quetta,Team A
+IR-01664,4.7,3.1,1.3,0.2,setosa,2024-06-16,Islamabad,Team C
+IR-01355,6.3,3.3,4.8,1.6,versicolour,2023-07-19,Karachi,Team B
+IR-01822,6.7,3.1,4.8,1.5,versicolor,2024-05-25,KHI ,Team B
+IR-01055,7.7,3.8,6.4,2.0,VIRGINICA,08-10-2024,Quetta,Team B
+IR-01622,5.6,2.7,4.0,1.3,versicolor,08/05/2024,Islamabad,Team A
+IR-01644,nan,3.1,5.3,2.3,Virginica,2024-03-31,Lahore,Team C
+IR-01853,5.7,2.8,5.1,1.9,virginica,2023-06-20,Karachi,Team B
+IR-00796,5.7,2.5,4.0,1.2,versicolor,02/09/2024,Lahore,Team C
+IR-00646,6.5,3.2,5.3,2.3cm,virginica,2023-04-24,Islamabad,Team B
+IR-01013,6.7,3.2,4.4,1.4,versicolor,2023-06-06,Lahore,Team B
+IR-01324,6.5,2.6,unknown,1.9,virginica,2024-09-09,Islamabad,Team A
+IR-00557,6.7,3.3,5.7,2.5,virginica,2024-07-08,Peshawar,Team A
+IR-00682,5.9,3.2,4.8,1.8,versicolor,2023-06-11,Peshawar,Team A
+IR-00578,5.7,2.8,?,1.3,versicolor,2024-01-21,Islamabad,Team C
+IR-01820,4.5,2.2,1.3,0.3,setosaa,2024-05-26,Queta,Team B
+IR-01110,5.1,3.7,1.5,0.4,setosa,2024-01-17,Peshawar,Team C
+IR-01267,5.1,3.5,-1.0,0.2,setosa,2023-12-19,Islamabad,Team C
+IR-01723,7.1,2.9,5.9,2.1,virginica,2024-01-01,Islamabad,Team A
+IR-00125,4.9,3.0,1.4,0.2,setosa,2024-02-27,Lahore,Team C
+IR-01184,6.3,2.6,4.9,1.5,versicolor,2024-03-07,Karachi,Team B
+IR-00525,5.7,2.7,4.1,1.2,versicolor,28/07/2023,Lahore,Team B
+IR-01060,4.9,3.1,1.5,0.2,,2023-12-21,islamabad,Team A
+IR-00541,5.2,3.4,1.7,0.5,setosa,2024-02-09,Islamabad,Team A
+IR-01195,7.0,3.2,4.8,1.4,versicolor,2023-05-04,Lahore,Team C
+IR-01679,4.7,3.4,1.9,0.2,setosaa,08-09-2023,Lahore,Team B
+IR-00749,6.4,28.0,4.3,1.3,versicolor,2023-05-18,Islamabad,Team C
+IR-01982,6.5,3.0,5.9,2.2,virginica,,Karachi,Team B
+IR-01431,5.0,3.4,1.6,0.6,setosaa,2024-08-18,Islamabad,Team A
+IR-00485,999.0,2.5,5.8,1.8,virginica,2023-10-07,Karachi,Team B
+IR-01758,6.7,2.9,4.5,1.4,versicolor,2024-04-18,,Team A
+IR-01924,5.1,2.6,4.5,1.6,virginica,2023-11-20,Karachi,Team C
+IR-00096,7.9,3.9,6.4,2.1,,2024-11-27,Karachi,Team B
+IR-01021,4.6,3.5,1.4,0.3,setosa,2023-04-08,Islamabd,Team C
+IR-00564,5.7,2.8,4.6,1.3,versicolor,2024-07-09,Lahore,Team A
+IR-01265,6.4,2.7,5.7,2.2,virginica,01-01-2024,Islamabad,Team C
+IR-00743,4.8,3.0,?,0.3,setosa,2024-04-16,Lahore,Team C
+IR-00864,5.6,2.9,3.6,1.4,versicolor,2023-07-31,islamabad,Team A
+IR-01599,6.0,2.9,4.5cm,1.5,versicolor,2023-01-29,Quetta,Team A
+IR-01715,5.9,2.6,3.8,1.1,versicolor,2023-01-15,quetta,Team A
+IR-01485,4.9,3.0,1.6,0.2,SETOSA,2024-08-26,Karachi,Team C
+IR-00892,unknown,3.4,5.7,2.4,virginica,2023-07-19,Islamabad,Team C
+IR-01578,6.3,2.8,5.2,1.5,Iris-virginica,2024-08-01,Karachi,Team A
+IR-01882,6.0,3.0,4.5,1.5,versicolor,2024-05-01,Lahore,Team B
+IR-01039,7.4,29.0,5.8,1.6cm,,2023-09-28,Lahore,Team C
+IR-00207,7.4,2.9,6.4,1.9,virginica,2024-10-18,Islamabad,Team C
+IR-00393,5.0,3.3,1.4,0.2,setosa,2023-03-21,Karachi,Team B
+IR-00795,5.1,3.2,,0.5,setosa,2023-09-27,KHI ,Team A
+IR-00871,7.0cm,3.2,4.7,1.4,versicolor ,06-14-2023,Quetta,Team B
+IR-00398,6.3,2.8,5.0,0.0,virginica,2024-05-05,Quetta,Team B
+IR-00767,6.3,2.8,5.6,2.1,virginica,2023-07-16,Karachi,Team A
+IR-01293,5.8,2.8,unknown,1.2,versicolor,,Lahore,Team A
+IR-01242,6.5,2.8,4.6,1.5,versicolor,2023-08-08,Lahore,Team C
+IR-01029,7.7,N/A,6.7,2.0,virginica,2023-05-03,Islamabad,Team C
+IR-01793,5.5,2.3,3.9,1.3cm,versicolor,01-25-2023,Quetta,Team C
+IR-00643,4.5,3.0,1.3,0.2,setosa,2024-03-10,Karachi,Team B
+IR-01486,5.0,3.2,1.4,0.2,setosa,2023-01-13,Karachi,Team C
+IR-01967,6.7,3.0,unknowncm,2.3,virginica,2024-02-08,Islamabd,Team C
+IR-00613,5.9,3.0,?,1.5,versicolor,31/02/2023,Lahore,Team C
+IR-01763,6.3,2.8,5.0,1.5,virginica,2023-09-03,Islamabad,Team B
+IR-00961,4.5,2.3,1.3,0.3cm,stosa,2023-11-27,Karachi,Team B
+IR-01571,7.6,3.0,6.6,2.2,virginica,06-29-2024,Lahore,Team C
+IR-00726,5.8,N/A,4.0,1.3,versicolor,2024-05-30,Lahore,Team C
+IR-01896,6.4,3.3,5.1,2.0,Iris-virginica,2023-06-09,Islamabad,Team C
+IR-00684,7.3,2.8,6.0,1.9,virginica,2023-03-19,Lahore,Team B
+IR-00099,6.7,3.1,5.5,2.4,virginica,2023-01-20,Lahore,Team C
+IR-00805,6.7cm,3.0,5.5,2.1,virginica,2024-08-04,Karachi,Team B
+IR-01752,5.7,2.7,4.9,2.0,virginica,2023-06-01,Quetta,Team C
+IR-01598,7.8,3.7,6.8,2.2,virginica,09-13-2023,KHI ,Team B
+IR-00407,6.4,2.9,4.9,1.8,virginica,2024-09-02,Lahore,Team B
+IR-00503,99.9,2.4,3.6,1.0,versicolor,2023-03-31,Karachi,Team B
+IR-01072,?,2.7,4.9,18.0,virginica,2023-06-06,Karachi,Team C
+IR-01057,7.1,?,5.7,2.3,,2023-07-25,Quetta,Team A
+IR-00930,6.3,2.7,5.0,1.8,Iris-virginica,2023-10-25,Lahore,Team C
+IR-00780,5.2,3.6,N/A,0.4,setosa,2024-08-16,Islamabad,Team C
+IR-01864,6.6,3.4,5.7,2.5,virginica,2023-06-30,Quetta,Team A
+IR-00201,6.2,3.4,5.3,2.3,VIRGINICA,07-09-2024,Islamabad,Team B
+IR-00135,6.1,2.7,5.1,1.6,versicolor,,Islamabad,Team B
+IR-01052,6.0,2.9,4.9,1.9,virginica,2024-07-15,Lahore,Team A
+IR-00041,4.5,3.6,0.9,0.2,setosa,2023-02-25,Karachi,Team C
+IR-01018,7.6,2.6,7.0,2.3,virginica,2023-08-29,Lahore,Team B
+IR-00231,7.0,3.0,5.8,1.6,VIRGINICA,2024-08-01,Peshawar,Team C
+IR-01514,4.5,2.3,1.3,0.3,setosa,2023-12-17,Islamabad,Team B
+IR-01797,5.3,3.7,1.5,0.2,setosa,2024-10-27,ISB,Team A
+IR-00379,6.7,2.9,5.0,2.2,virginica,2024-02-21,,Team A
+IR-00289,5.6,4.1,1.4,0.2,setosa,,Islamabad,Team C
+IR-00419,5.0,3.5,1.6,,setosa,2024-04-26,Lahore,Team C
+IR-01699,5.0,3.5,1.6,0.4,setosa,11/01/2023,Karachi,Team B
+IR-00392,6.1,2.9,4.9,1.8,virginica,2024-04-13,Karachi,Team B
+IR-00593,6.5,3.3,5.1,2.0,virginica,13/01/2024,karachi,Team C
+IR-01523,5.5,2.4,3.8,1.0,vercicolor,,Peshawar,Team B
+IR-01163,6.2,2.4,5.0,1.5,versicolor,2023-12-21,Islamabad,Team C
+IR-01087,5.0,3.6,1.4,0.2,setosa,2023-01-27,Peshawar,Team C
+IR-01496,6.2,2.8,4.8,1.2,versicolor,2023-02-18,Peshawar,Team A
+IR-00648,4.7,3.2,1.6,0.2,setosa,,Lahore,Team A
+IR-00965,7.6,2.6,7.0,2.4,virginica,2023-06-09,Islamabad,Team A
+IR-01153,5.2,2.6,3.8,1.5,versicolor,2023-07-08,,Team A
+IR-01368,5.0,3.5,1.5,0.2,setosa,2023-05-01,Peshawar,
+IR-00521,nan,2.7,5.4,1.8,virginica,2023-12-18,Karachi,Team B
+IR-01863,5.8,2.7,3.8,1.1,versicolor,01/05/2024,Lahore,Team C
+IR-01881,5.6,2.5,3.9,1.2,versicolor,2023-10-15,Karachi,Team A
+IR-00065,6.5,3.3,5.0,2.1,virginica,2023-04-20,Karachi,Team C
+IR-01837,4.8,3.4,1.9,0.2,setosa,2024-07-08,Lahore,Team A
+IR-00015,4.6,3.5,1.0,0.2,setosa,2024-08-16,Islamabad,Team C
+IR-01181,6.1,2.9,4.8,1.4 cm,versicolor,2023-04-06,Peshawar,Team B
+IR-01065,5.5,2.3,4.0,1.3,versicolor,2024-04-17,Quetta,Team C
+IR-00493,6.2,2.8,4.8,1.7,virginica,2024-04-20,Peshawar,Team A
+IR-00380,6.0,2.8,5.1,2.5,virginica,2023-05-01,Lahore,Team B
+IR-00764,6.3,3.4,5.7,nan,virginica,2023-01-16,Karachi,Team B
+IR-00792,nan,3.1,5.1,2.4,virginica,2024-01-03,peshawar,Team B
+IR-01077,5.2,0.0,1.5,0.2,setosa,06-04-2024,Peshawar,Team B
+IR-00879,5.4,3.7,1.5,0.2,setosa,2023-11-20,Peshawar,Team A
+IR-00338,52.0,3.6,1.4,0.2,setosa,2023-09-19,Quetta,Team A
+IR-01017,5.1,4.0,1.5,0.1,setosa,2024-05-04,Karachi,Team C
+IR-01276,5.5,3.4,1.5,0.4,setosa,2023-03-05,Lahore,Team B
+IR-00456,5.5cm,2.8,5.0,2.0,Virginica,2024-04-04,Peshawar,Team B
+IR-00816,6.2,2.8,5.6,2.2,virginica,2023-07-29,Islamabad,Team A
+IR-00996,4.8,3.5,1.6,0.2,setosa,2023-01-09,Quetta,Team A
+IR-01982,6.5,3.0,5.9,2.2,virginica,,Karachi,Team B
+IR-00202,5.4,99.9,1.5,0.4,,2023-10-18,,Team C
+IR-00162,5.7,3.0,4.1,1.2,versicolor,2023-09-18,Quetta,Team B
+IR-01580,8.0,3.8,6.4,2.0,virginica,2024-02-22,Lahore,
+IR-00703,5.4,3.9,1.3,0.4,setosa,2024-08-25,Peshawar,
+IR-01501,6.6,2.5,5.8,1.8,virginica,2023-12-14,lahore,Team B
+IR-01130,5.5,2.9,4.4,1.5,versicolor,2023-05-16,LHR,Team B
+IR-01022,4.9,3.1,1.5,0.1,setosa,2023-10-22,Islamabad,Team B
+IR-01586,6.1,2.8,4.5,1.5,versicolor,2024-11-14,Karchi,Team A
+IR-01956,5.1,2.5,,1.1,versicolor,2023-01-18,Lahore,Team A
+IR-00035,6.5,2.9,4.5,1.3,versicolor,2024-06-12,,Team C
+IR-00776,4.4,3.3,1.3,0.2,setosa,2024-01-10,Islamabad,
+IR-01479,5.4,2.3,4.1,1.3,versicolor,14/03/2024,Peshawar,Team C
+IR-01391,4.8,3.0,1.4,0.1,setosa,31/02/2023,,Team A
+IR-01364,5.6,2.8,5.0,2.0,virginica,2024-09-07,Peshawar,Team C
+IR-01928,?,3.1,1.5,0.2,setosa,2023-06-11,Islamabad,
+IR-00242,7.1,3.1,5.2,2.2,virginica,2024-01-19,Lahore,Team A
+IR-00679,5.7,2.8,4.0,1.3,versicolor,2023-01-14,LHR,Team A
+IR-00601,6.2,3.3,4.7,N/A,versicolor,2024-03-15,Islamabad,Team C
+IR-01298,6.0,2.2,5.0,1.5,virginica,2024-02-24,Quetta,Team B
+IR-00112,5.5,2.5,5.0,2.0,virginica,2023-10-04,Peshawar,Team B
+IR-00647,5.0,3.5,1.3,0.3, Iris-setosa,2024-11-30,Lahore,Team B
+IR-01529,5.4,4.1,1.4,0.2,setosa,2024-03-22,Lahore,
+IR-01268,5.9,3.2,4.8,N/Acm,versicolor,2023-05-06,Lahore,Team A
+IR-01900,5.8,4.0,1.2,0.2,setosa,2023-02-04,Lahore,Team B
+IR-00563,5.8,3.1,4.2,1.5,versicolor,25.12.2023,Karachi,Team C
+IR-00190,6.2,3.2,4.5,1.5,versicolor,2023-06-24,Karachi,Team A
+IR-01807,5.8,unknown,1.2,0.2,setosa,05-20-2023,Lahore,Team A
+IR-00976,4.8,3.0,1.4,0.3, Iris-setosa,2024-06-27,Karachi,Team C
+IR-00890,4.3,3.0,1.1,0.1,setosa,2023-01-11,Islamabad,Team C
+IR-01083,4.8,3.7 cm,1.4,0.1,setosa,2024-06-11,Karachi,Team A
+IR-00475,4.8,2.5,4.5,1.7,virginica,2023-11-13,Peshawar,Team B
+IR-00748,6.0,2.9,4.6,1.5,versicolor,2024-05-01,Peshawar,Team B
+IR-00022,6.3,2.7,5.0,1.7,virginica,2023-09-17,Quetta,Team A
+IR-00460,5.0,N/A,1.6,null,setosa,28/08/2023,,Team A
+IR-01185,5.5,2.4,3.8,1.0,vercicolor,2023-02-27,Lahore,Team B
+IR-00956,7.1,3.0,5.7,1.6,virginica,2024-11-20,Karachi,Team B
+IR-01216,5.6,2.3,4.0,1.3,versicolor,03-31-2023,Karachi,Team C
+IR-01516,5.2,2.2,3.3 cm,1.0,versicolor,2023-08-19,Peshawar,Team A
+IR-00770,5.7,2.7,3.5,1.0,versicolor,2023-04-20,Lahore,Team B
+IR-01686,4.2,3.0,1.1,0.1,setosa,28.01.2024,Lahore,Team B
+IR-00131,unknown,2.8,4.9,2.0,,31/02/2023,Karachi,Team C
+IR-01483,6.3,2.7,5.0,1.7,virginica,20.10.2024,Peshawar,Team A
+IR-00331,5.0,3.4,1.5,0.2,setosa,2024-07-16,Islamabad,Team C
+IR-01239,5.4,3.0 cm,4.5,1.5,versicolor,2024-02-19,Karachi,Team A
+IR-00467,5.2,4.1cm,1.5,0.1,Setosa,2024-01-31,Peshawar,Team A
+IR-01639,60.0,2.5,5.0,1.8,virginica,2023-06-01,Islamabad,Team B
+IR-01096,6.4,2.7,5.7,2.1,virginica,30.04.2023,Karachi,Team C
+IR-01131,4.9,3.2,1.5,null,setosa,2024-09-30,Lahore,Team C
+IR-01295,6.9 cm,3.2,5.1,60.0,virginica,2023-09-06,Islamabad,Team C
+IR-00861,5.0,2.7,4.0,1.4,versicolor,2024-07-28,Lahore,Team A
