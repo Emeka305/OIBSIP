@@ -1,0 +1,24 @@
+{
+  "title": "Iris Dirty 2000 - Messy Data for Cleaning Practice",
+  "id": "devyanand/iris-dirty-2000",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "subtitle": "2,110 noisy Iris rows with missing values, typos, duplicates and bad dates",
+  "keywords": [
+    "beginner",
+    "data cleaning",
+    "classification",
+    "tabular data",
+    "biology",
+    "education"
+  ],
+  "resources": [
+    {
+      "path": "iris_dirty_2000.csv",
+      "description": "Raw messy Iris data (2,110 rows, 9 columns)"
+    }
+  ]
+}
